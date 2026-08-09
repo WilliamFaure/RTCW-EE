@@ -1,0 +1,27 @@
+default
+{
+	castShadows 1
+	receiveShadows 1
+	sampleSize 16
+	ambientColor ( 0.000000 0.000000 0.000000 )
+	longestCurve 0.000000
+}
+
+0 // ESurfaceType::Triangles V: 94 I: 162 
+{
+	shader models/mapobjects/vehicles/wood_m02a
+	sampleSize 0
+}
+
+1 // ESurfaceType::Triangles V: 48 I: 132 
+{
+	shader models/mapobjects/vehicles/wagon/wag_whl
+	sampleSize 0
+}
+
+2 // ESurfaceType::Triangles V: 48 I: 132 
+{
+	shader models/mapobjects/vehicles/wagon/wag_whl
+	sampleSize 0
+}
+
