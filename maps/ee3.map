@@ -70756,7 +70756,7 @@ brushDef
 "spawnflags" "2"
 "targetname" "t2body"
 "scriptname" "t2body"
-"model2" "models/mapobjects/vehicles/truck_xbox/truckn2.md3"
+"model2" "models/mapobjects/vehicles/truck/truckn2.md3"
 // brush 0
 {
 brushDef
@@ -71208,7 +71208,7 @@ brushDef
 // entity 24
 {
 "classname" "script_mover"
-"model2" "models/mapobjects/vehicles/truck_xbox/truckn2.md3"
+"model2" "models/mapobjects/vehicles/truck/truckn2.md3"
 "scriptname" "t1body"
 "spawnflags" "2"
 "targetname" "t1body"
@@ -71494,7 +71494,7 @@ brushDef
 "classname" "script_mover"
 "targetname" "t1lwheel"
 "scriptname" "t1lwheel"
-"model2" "models/mapobjects/vehicles/truck_xbox/truck_lwheel.md3"
+"model2" "models/mapobjects/vehicles/truck/truck_lwheel.md3"
 "spawnflags" "0"
 // brush 0
 {
@@ -71525,7 +71525,7 @@ brushDef
 {
 "classname" "script_mover"
 "targetname" "t1rwheel"
-"model2" "models/mapobjects/vehicles/truck_xbox/truck_rwheel.md3"
+"model2" "models/mapobjects/vehicles/truck/truck_rwheel.md3"
 "scriptname" "t1rwheel"
 "spawnflags" "0"
 // brush 0
@@ -71557,7 +71557,7 @@ brushDef
 {
 "classname" "script_mover"
 "targetname" "t1bwheels"
-"model2" "models/mapobjects/vehicles/truck_xbox/truck_4wheels.md3"
+"model2" "models/mapobjects/vehicles/truck/truck_4wheels.md3"
 "scriptname" "t1bwheels"
 "spawnflags" "0"
 // brush 0
@@ -72464,7 +72464,7 @@ brushDef
 {
 "classname" "script_mover"
 "spawnflags" "2"
-"model2" "models/mapobjects/vehicles/truck_xbox/truck_lwheel.md3"
+"model2" "models/mapobjects/vehicles/truck/truck_lwheel.md3"
 "scriptname" "t2lwheel"
 "targetname" "t2lwheel"
 // brush 0
@@ -72497,7 +72497,7 @@ brushDef
 "classname" "script_mover"
 "spawnflags" "2"
 "scriptname" "t2rwheel"
-"model2" "models/mapobjects/vehicles/truck_xbox/truck_rwheel.md3"
+"model2" "models/mapobjects/vehicles/truck/truck_rwheel.md3"
 "targetname" "t2rwheel"
 // brush 0
 {
@@ -72529,7 +72529,7 @@ brushDef
 "classname" "script_mover"
 "spawnflags" "2"
 "scriptname" "t2bwheels"
-"model2" "models/mapobjects/vehicles/truck_xbox/truck_4wheels.md3"
+"model2" "models/mapobjects/vehicles/truck/truck_4wheels.md3"
 "targetname" "t2bwheels"
 // brush 0
 {
@@ -72561,7 +72561,7 @@ brushDef
 "classname" "script_mover"
 "scriptname" "t2door"
 "spawnflags" "2"
-"model2" "models/mapobjects/vehicles/truck_xbox/truckn_door.md3"
+"model2" "models/mapobjects/vehicles/truck/truckn_door.md3"
 "targetname" "t2door"
 // brush 0
 {
@@ -79452,7 +79452,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-257 -1216 -97"
 "angle" "360"
-"model" "models/mapobjects/vehicles/truck_xbox/truckn.md3"
+"model" "models/mapobjects/vehicles/truck/truckn.md3"
 }
 // entity 745
 {
@@ -79823,7 +79823,7 @@ brushDef
 {
 "classname" "script_mover"
 "targetname" "t1door"
-"model2" "models/mapobjects/vehicles/truck_xbox/truckn_door.md3"
+"model2" "models/mapobjects/vehicles/truck/truckn_door.md3"
 "spawnflags" "0"
 "scriptname" "t1door"
 // brush 0
@@ -79946,19 +79946,19 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-256 -1216 -96"
-"model" "models/mapobjects/vehicles/truck_xbox/truck_4wheels.md3"
+"model" "models/mapobjects/vehicles/truck/truck_4wheels.md3"
 }
 // entity 800
 {
 "classname" "misc_model"
 "origin" "-26 -1263 -71"
-"model" "models/mapobjects/vehicles/truck_xbox/truck_rwheel.md3"
+"model" "models/mapobjects/vehicles/truck/truck_rwheel.md3"
 }
 // entity 801
 {
 "classname" "misc_model"
 "origin" "-26 -1169 -71"
-"model" "models/mapobjects/vehicles/truck_xbox/truck_lwheel.md3"
+"model" "models/mapobjects/vehicles/truck/truck_lwheel.md3"
 }
 // entity 802
 {
