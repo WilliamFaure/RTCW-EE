@@ -3,11 +3,8 @@
 // entity 0
 {
 "classname" "worldspawn"
-"_color" "1.0 1.0 1.0"
+"_color" "1 1 1"
 "ambient" "10"
-"ModelAmbientColor" "100 100 100"
-"ModelAmbientDir" "0 0 1"
-"ModelAmbientFalloff" "300"
 // brush 0
 {
 brushDef
@@ -68659,4 +68656,23 @@ brushDef
 "ainame" "zombie4aa"
 "targetname" "zombie4aa"
 "origin" "-704 544 216"
+}
+// entity 1472
+{
+"classname" "trigger_deathCheck"
+"targetname" "nazi2a_deathcheck"
+"ainame" "nazi2a"
+"target" "t886"
+// brush 0
+{
+brushDef
+{
+( -416 448 272 ) ( -416 448 192 ) ( -416 480 192 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( -352 480 272 ) ( -352 480 192 ) ( -352 448 192 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( -352 448 192 ) ( -416 448 192 ) ( -416 448 272 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( -352 480 272 ) ( -416 480 272 ) ( -416 480 192 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( -416 480 192 ) ( -416 448 192 ) ( -352 448 192 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( -352 480 272 ) ( -352 448 272 ) ( -416 448 272 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+}
+}
 }

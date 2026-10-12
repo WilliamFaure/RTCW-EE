@@ -5,7 +5,6 @@
 "classname" "worldspawn"
 "_color" "1 1 1"
 "ambient" "8"
-"spawnflags" "20"
 // brush 0
 {
 brushDef
@@ -98072,13 +98071,6 @@ brushDef
 }
 // entity 783
 {
-"classname" "target_relay"
-"target" "t1214"
-"origin" "804 1588 88"
-"targetname" "t1213"
-}
-// entity 784
-{
 "classname" "target_effect"
 "target" "t2024"
 "targetname" "t1214"
@@ -98088,13 +98080,13 @@ brushDef
 "spawnflags" "8"
 "origin" "805 1538 82"
 }
-// entity 785
+// entity 784
 {
 "classname" "info_notnull"
 "targetname" "t2024"
 "origin" "805 1560 80"
 }
-// entity 786
+// entity 785
 {
 "classname" "func_explosive"
 "cursorhint" "HINT_NONE"
@@ -98126,21 +98118,14 @@ brushDef
 }
 }
 }
-// entity 787
+// entity 786
 {
 "classname" "ai_marker"
 "origin" "544 1312 88"
 "targetname" "nazi1c_spot2"
 "angle" "180"
 }
-// entity 788
-{
-"classname" "target_relay"
-"targetname" "t2099"
-"origin" "460 1312 88"
-"target" "t2025"
-}
-// entity 789
+// entity 787
 {
 "classname" "target_effect"
 "origin" "510 1313 82"
@@ -98151,34 +98136,34 @@ brushDef
 "targetname" "t2025"
 "target" "t2028"
 }
-// entity 790
+// entity 788
 {
 "classname" "info_notnull"
 "origin" "488 1313 80"
 "targetname" "t2028"
 }
-// entity 791
+// entity 789
 {
 "classname" "ai_marker"
 "origin" "804 1392 88"
 "targetname" "nazi1c_spot0"
 "angle" "90"
 }
-// entity 792
+// entity 790
 {
 "classname" "ai_marker"
 "angle" "90"
 "origin" "2240 1856 -72"
 "targetname" "nazi2b_spot1"
 }
-// entity 793
+// entity 791
 {
 "classname" "ai_marker"
 "targetname" "nazi2b_spot2"
 "origin" "2240 1968 -56"
 "angle" "225"
 }
-// entity 794
+// entity 792
 {
 "classname" "ai_trigger"
 "target" "action2c"
@@ -98196,56 +98181,56 @@ brushDef
 }
 }
 }
-// entity 795
+// entity 793
 {
 "classname" "ai_marker"
 "origin" "2496 1506 -72"
 "targetname" "nazi2d_spot4"
 "angle" "90"
 }
-// entity 796
+// entity 794
 {
 "classname" "ai_marker"
 "angle" "90"
 "origin" "2270 1198 -8"
 "targetname" "nazi2d_spot5"
 }
-// entity 797
+// entity 795
 {
 "classname" "ai_marker"
 "angle" "180"
 "targetname" "nazi2a_spot3"
 "origin" "896 1984 -64"
 }
-// entity 798
+// entity 796
 {
 "classname" "ai_marker"
 "angle" "360"
 "origin" "-30 1874 -72"
 "targetname" "nazi1a_spot2"
 }
-// entity 799
+// entity 797
 {
 "classname" "ai_marker"
 "targetname" "nazi1a_spot3"
 "origin" "-30 2034 -72"
 "angle" "360"
 }
-// entity 800
+// entity 798
 {
 "classname" "ai_marker"
 "angle" "360"
 "origin" "-30 2242 -72"
 "targetname" "nazi1a_spot4"
 }
-// entity 801
+// entity 799
 {
 "classname" "ai_marker"
 "targetname" "nazi1a_spot5"
 "origin" "-30 2386 -72"
 "angle" "360"
 }
-// entity 802
+// entity 800
 {
 "classname" "ai_soldier"
 "angle" "180"
@@ -98256,7 +98241,7 @@ brushDef
 "skin" "infantryss/prologue1"
 "head" "prologue5"
 }
-// entity 803
+// entity 801
 {
 "classname" "ai_soldier"
 "origin" "2880 768 -8"
@@ -98267,20 +98252,20 @@ brushDef
 "skin" "infantryss/prologue1"
 "head" "prologue1"
 }
-// entity 804
+// entity 802
 {
 "classname" "ai_marker"
 "targetname" "nazi2d_spot0"
 "origin" "2542 768 0"
 "angle" "180"
 }
-// entity 805
+// entity 803
 {
 "classname" "info_notnull"
 "targetname" "nazi5a_fire"
 "origin" "2240 2032 -28"
 }
-// entity 806
+// entity 804
 {
 "classname" "ai_trigger"
 "ainame" "player"
@@ -98298,65 +98283,65 @@ brushDef
 }
 }
 }
-// entity 807
+// entity 805
 {
 "classname" "ai_marker"
 "angle" "225"
 "origin" "2240 2016 -56"
 "targetname" "nazi5b_spot1"
 }
-// entity 808
+// entity 806
 {
 "classname" "ai_marker"
 "targetname" "nazi5b_spot2"
 "origin" "2240 2144 -72"
 "angle" "225"
 }
-// entity 809
+// entity 807
 {
 "classname" "ai_marker"
 "angle" "225"
 "origin" "2320 2176 -72"
 "targetname" "nazi5b_spot3"
 }
-// entity 810
+// entity 808
 {
 "classname" "info_notnull"
 "origin" "2240 2320 -28"
 "targetname" "nazi5b_fire"
 }
-// entity 811
+// entity 809
 {
 "classname" "ai_marker"
 "targetname" "nazi5a_spot1"
 "origin" "2240 1760 -56"
 "angle" "90"
 }
-// entity 812
+// entity 810
 {
 "classname" "ai_marker"
 "targetname" "nazi4a_spot1"
 "origin" "2384 2280 -72"
 }
-// entity 813
+// entity 811
 {
 "classname" "info_notnull"
 "targetname" "nazi4a_fire"
 "origin" "2240 2144 -28"
 }
-// entity 814
+// entity 812
 {
 "classname" "ai_marker"
 "origin" "2432 2464 -72"
 "targetname" "nazi4b_spot1"
 }
-// entity 815
+// entity 813
 {
 "classname" "ai_marker"
 "targetname" "nazi4b_spot2"
 "origin" "2656 2464 -72"
 }
-// entity 816
+// entity 814
 {
 "classname" "ai_trigger"
 "target" "action4c"
@@ -98374,21 +98359,21 @@ brushDef
 }
 }
 }
-// entity 817
+// entity 815
 {
 "classname" "ai_marker"
 "angle" "90"
 "targetname" "nazi5c_spot1"
 "origin" "2592 1354 217"
 }
-// entity 818
+// entity 816
 {
 "classname" "ai_marker"
 "targetname" "nazi6a_spot2"
 "origin" "1792 2830 -128"
 "angle" "315"
 }
-// entity 819
+// entity 817
 {
 "classname" "misc_model"
 "modelscale_vec" "1 1.7 1"
@@ -98396,7 +98381,7 @@ brushDef
 "origin" "356 1540 -80"
 "angle" "360"
 }
-// entity 820
+// entity 818
 {
 "classname" "misc_model"
 "angle" "360"
@@ -98404,20 +98389,20 @@ brushDef
 "model" "models/mapobjects/tw/wood_desk2.md3"
 "modelscale_vec" "0.6 1.7 0.9"
 }
-// entity 821
+// entity 819
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/wood_desk2.md3"
 "origin" "2836 2440 -96"
 }
-// entity 822
+// entity 820
 {
 "classname" "misc_model"
 "origin" "3104 2308 -96"
 "model" "models/mapobjects/tw/wood_desk2.md3"
 "angle" "90"
 }
-// entity 823
+// entity 821
 {
 "classname" "misc_model"
 "angle" "360"
@@ -98425,7 +98410,7 @@ brushDef
 "model" "models/mapobjects/tw/wood_desk2.md3"
 "modelscale_vec" "1 1.7 1"
 }
-// entity 824
+// entity 822
 {
 "classname" "misc_model"
 "modelscale_vec" "1 1.7 1"
@@ -98433,19 +98418,19 @@ brushDef
 "origin" "2732 2466 -96"
 "angle" "360"
 }
-// entity 825
+// entity 823
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/wood_bench.md3"
 "origin" "2144 2866 -96"
 }
-// entity 826
+// entity 824
 {
 "classname" "misc_model"
 "origin" "1792 3659 -152"
 "model" "models/mapobjects/tw/wood_bench.md3"
 }
-// entity 827
+// entity 825
 {
 "classname" "misc_model"
 "modelscale_vec" "1 1.7 1"
@@ -98453,7 +98438,7 @@ brushDef
 "origin" "3308 1696 96"
 "angle" "360"
 }
-// entity 828
+// entity 826
 {
 "classname" "misc_model"
 "angle" "90"
@@ -98461,55 +98446,55 @@ brushDef
 "model" "models/mapobjects/tw/wood_desk2.md3"
 "modelscale_vec" "1 1.7 1"
 }
-// entity 829
+// entity 827
 {
 "classname" "misc_model"
 "origin" "960 1375 64"
 "model" "models/mapobjects/tw/wood_desk.md3"
 "angle" "90"
 }
-// entity 830
+// entity 828
 {
 "classname" "misc_model"
 "angle" "90"
 "origin" "-1136 1665 32"
 "model" "models/mapobjects/tw/wood_bench.md3"
 }
-// entity 831
+// entity 829
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/wood_bench.md3"
 "origin" "2670 722 -24"
 }
-// entity 832
+// entity 830
 {
 "classname" "ai_marker"
 "origin" "2410 418 -8"
 "targetname" "agent1_spot0"
 "angle" "360"
 }
-// entity 833
+// entity 831
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/stone_bench.md3"
 "angle" "180"
 "origin" "2112 1376 -96"
 }
-// entity 834
+// entity 832
 {
 "classname" "misc_model"
 "origin" "2096 1696 -96"
 "angle" "270"
 "model" "models/mapobjects/tw/stone_bench.md3"
 }
-// entity 835
+// entity 833
 {
 "classname" "lightJunior"
 "origin" "1792 3024 16"
 "light" "200"
 "_color" "1.000000 0.792157 0.584314"
 }
-// entity 836
+// entity 834
 {
 "classname" "lightJunior"
 "light" "150"
@@ -98517,7 +98502,7 @@ brushDef
 "origin" "1280 1984 0"
 "fade" "0.5"
 }
-// entity 837
+// entity 835
 {
 "classname" "lightJunior"
 "fade" "0.5"
@@ -98525,7 +98510,7 @@ brushDef
 "_color" "0.873877 0.955595 1.000000"
 "light" "150"
 }
-// entity 838
+// entity 836
 {
 "classname" "light"
 "spawnflags" "0"
@@ -98534,7 +98519,7 @@ brushDef
 "light" "20"
 "_color" "0.756863 0.839216 1.000000"
 }
-// entity 839
+// entity 837
 {
 "classname" "lightJunior"
 "fade" "0.5"
@@ -98542,7 +98527,7 @@ brushDef
 "_color" "0.894426 0.919315 1.000000"
 "light" "150"
 }
-// entity 840
+// entity 838
 {
 "classname" "lightJunior"
 "light" "150"
@@ -98550,7 +98535,7 @@ brushDef
 "origin" "250 2362 0"
 "fade" "0.5"
 }
-// entity 841
+// entity 839
 {
 "classname" "lightJunior"
 "fade" "0.5"
@@ -98558,21 +98543,21 @@ brushDef
 "_color" "0.894426 0.919315 1.000000"
 "light" "150"
 }
-// entity 842
+// entity 840
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "192 2056 12"
 }
-// entity 843
+// entity 841
 {
 "classname" "lightJunior"
 "origin" "246 1878 -36"
 "light" "200"
 "_color" "1.000000 0.792157 0.584314"
 }
-// entity 844
+// entity 842
 {
 "classname" "func_button"
 "targetname" "usedat"
@@ -98593,19 +98578,19 @@ brushDef
 }
 }
 }
-// entity 845
+// entity 843
 {
 "classname" "item_armor_body"
 "angle" "270"
 "origin" "2651 2576 -62"
 }
-// entity 846
+// entity 844
 {
 "classname" "ammo_9mm"
 "angle" "250"
 "origin" "2660 2576 -16"
 }
-// entity 847
+// entity 845
 {
 "classname" "script_mover"
 "scriptname" "secret3door"
@@ -98636,7 +98621,7 @@ brushDef
 }
 }
 }
-// entity 848
+// entity 846
 {
 "classname" "script_mover"
 "scriptname" "secret3door2"
@@ -98667,19 +98652,19 @@ brushDef
 }
 }
 }
-// entity 849
+// entity 847
 {
 "classname" "path_corner"
 "targetname" "sbooks1_spot2"
 "origin" "2560 2552 -32"
 }
-// entity 850
+// entity 848
 {
 "classname" "path_corner"
 "targetname" "sbooks2_spot2"
 "origin" "2752 2552 -32"
 }
-// entity 851
+// entity 849
 {
 "classname" "func_explosive"
 "spawnflags" "20"
@@ -98744,13 +98729,13 @@ brushDef
 }
 }
 }
-// entity 852
+// entity 850
 {
 "classname" "ammo_792mm_small"
 "origin" "2144 676 -14"
 "target" "t2126"
 }
-// entity 853
+// entity 851
 {
 "classname" "target_script_trigger"
 "origin" "2112 632 39"
@@ -98758,7 +98743,7 @@ brushDef
 "ainame" "player"
 "targetname" "t2126"
 }
-// entity 854
+// entity 852
 {
 "classname" "script_mover"
 "scriptname" "dsound"
@@ -98787,20 +98772,20 @@ brushDef
 }
 }
 }
-// entity 855
+// entity 853
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "2104 2236 20"
 }
-// entity 856
+// entity 854
 {
 "classname" "info_null"
 "targetname" "dw_first"
 "origin" "2256 2096 12"
 }
-// entity 857
+// entity 855
 {
 "classname" "func_explosive"
 "type" "metal"
@@ -98822,7 +98807,7 @@ brushDef
 }
 }
 }
-// entity 858
+// entity 856
 {
 "classname" "ai_trigger"
 "target" "action1a"
@@ -98840,14 +98825,14 @@ brushDef
 }
 }
 }
-// entity 859
+// entity 857
 {
 "classname" "target_relay"
 "origin" "2320 1968 40"
 "targetname" "wagon_enable"
 "target" "flipwagon_e"
 }
-// entity 860
+// entity 858
 {
 "classname" "script_mover"
 "model2" "models/mapobjects/vehicles/wagon/wagon3.md3"
@@ -98927,27 +98912,27 @@ brushDef
 }
 }
 }
-// entity 861
+// entity 859
 {
 "classname" "path_corner"
 "targetname" "wagon_spot1"
 "origin" "2516 1644 -64"
 }
-// entity 862
+// entity 860
 {
 "classname" "ai_marker"
 "angle" "90"
 "targetname" "nazi1b_spot4"
 "origin" "784 1136 88"
 }
-// entity 863
+// entity 861
 {
 "classname" "ai_marker"
 "angle" "360"
 "origin" "335 850 -8"
 "targetname" "nazi1b_spot1b"
 }
-// entity 864
+// entity 862
 {
 "classname" "item_clipboard"
 "origin" "938 1390 114"
@@ -98956,14 +98941,14 @@ brushDef
 "angle" "180"
 "spawnflags" "4"
 }
-// entity 865
+// entity 863
 {
 "classname" "target_kill"
 "origin" "2640 2512 -32"
 "target" "t2119"
 "targetname" "usedat"
 }
-// entity 866
+// entity 864
 {
 "classname" "func_invisible_user"
 "cursorhint" "hint_door_locked"
@@ -98981,7 +98966,7 @@ brushDef
 }
 }
 }
-// entity 867
+// entity 865
 {
 "classname" "func_invisible_user"
 "cursorhint" "hint_door_locked"
@@ -98999,32 +98984,32 @@ brushDef
 }
 }
 }
-// entity 868
+// entity 866
 {
 "classname" "misc_vis_dummy"
 "target" "t900"
 "origin" "200 2168 8"
 }
-// entity 869
+// entity 867
 {
 "classname" "misc_vis_dummy"
 "origin" "232 1496 8"
 "target" "t900"
 }
-// entity 870
+// entity 868
 {
 "classname" "info_notnull"
 "targetname" "nazi5b_fire3"
 "origin" "2240 2016 -12"
 }
-// entity 871
+// entity 869
 {
 "classname" "misc_model"
 "origin" "310 2406 20"
 "angle" "360"
 "model" "models/mapobjects/light/bel_lamp_arm.md3"
 }
-// entity 872
+// entity 870
 {
 "classname" "misc_model"
 "modelscale" "0.5"
@@ -99032,14 +99017,14 @@ brushDef
 "model" "models/mapobjects/light/bel_lamp_2k.md3"
 "origin" "310 2406 18"
 }
-// entity 873
+// entity 871
 {
 "classname" "corona"
 "scale" "2"
 "_color" "1.000000 0.666667 0.329412"
 "origin" "310 2407 24"
 }
-// entity 874
+// entity 872
 {
 "classname" "light"
 "light" "75"
@@ -99048,20 +99033,20 @@ brushDef
 "spawnflags" "0"
 "target" "t2122"
 }
-// entity 875
+// entity 873
 {
 "classname" "info_null"
 "targetname" "t2122"
 "origin" "310 2406 -92"
 }
-// entity 876
+// entity 874
 {
 "classname" "misc_model"
 "angle" "135"
 "model" "models/mapobjects/sky/dome_sunsetsky.md3"
 "origin" "2432 -480 -480"
 }
-// entity 877
+// entity 875
 {
 "classname" "props_skyportal"
 "fov" "90"
@@ -99070,73 +99055,73 @@ brushDef
 "fognear" "40"
 "fogfar" "300"
 }
-// entity 878
+// entity 876
 {
 "classname" "ai_marker"
 "angle" "90"
 "targetname" "agent1b_spot3"
 "origin" "2508 1314 217"
 }
-// entity 879
+// entity 877
 {
 "classname" "lightJunior"
 "origin" "2112 744 84"
 "light" "200"
 "_color" "1.000000 0.792157 0.584314"
 }
-// entity 880
+// entity 878
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "1856 704 84"
 }
-// entity 881
+// entity 879
 {
 "classname" "misc_model"
 "model" "models/mapobjects/light/bel_lamp_top40.md3"
 "angle" "45"
 "origin" "3000 1713 32"
 }
-// entity 882
+// entity 880
 {
 "classname" "lightJunior"
 "origin" "3000 1712 20"
 "light" "200"
 "_color" "1.000000 0.792157 0.584314"
 }
-// entity 883
+// entity 881
 {
 "classname" "misc_model"
 "origin" "3008 1485 32"
 "angle" "45"
 "model" "models/mapobjects/light/bel_lamp_top40.md3"
 }
-// entity 884
+// entity 882
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "3008 1484 20"
 }
-// entity 885
+// entity 883
 {
 "classname" "item_health_breadandmeat"
 "origin" "2988 1700 -24"
 }
-// entity 886
+// entity 884
 {
 "classname" "ai_marker"
 "targetname" "nrv_spot2"
 "origin" "2674 1668 -48"
 }
-// entity 887
+// entity 885
 {
 "classname" "ai_marker"
 "origin" "2674 1490 -64"
 "targetname" "nrv_spot3"
 }
-// entity 888
+// entity 886
 {
 "classname" "light"
 "fade" "0.2"
@@ -99145,7 +99130,7 @@ brushDef
 "_color" "1.000000 0.731183 0.505376"
 "spawnflags" "0"
 }
-// entity 889
+// entity 887
 {
 "classname" "light"
 "spawnflags" "0"
@@ -99154,19 +99139,19 @@ brushDef
 "light" "40"
 "fade" "0.2"
 }
-// entity 890
+// entity 888
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "2880 1600 20"
 }
-// entity 891
+// entity 889
 {
 "classname" "ai_marker"
 "origin" "2930 1594 -40"
 }
-// entity 892
+// entity 890
 {
 "classname" "ai_trigger"
 "target" "checkpoint"
@@ -99184,7 +99169,7 @@ brushDef
 }
 }
 }
-// entity 893
+// entity 891
 {
 "classname" "func_explosive"
 "health" "10"
@@ -99228,14 +99213,7 @@ brushDef
 }
 }
 }
-// entity 894
-{
-"classname" "target_relay"
-"targetname" "t2102"
-"origin" "2312 1380 -8"
-"target" "t2103"
-}
-// entity 895
+// entity 892
 {
 "classname" "target_effect"
 "origin" "2312 1346 -14"
@@ -99246,13 +99224,13 @@ brushDef
 "targetname" "t2103"
 "target" "t2104"
 }
-// entity 896
+// entity 893
 {
 "classname" "info_notnull"
 "origin" "2313 1368 -16"
 "targetname" "t2104"
 }
-// entity 897
+// entity 894
 {
 "classname" "target_effect"
 "target" "t2106"
@@ -99263,13 +99241,13 @@ brushDef
 "spawnflags" "8"
 "origin" "2593 1394 210"
 }
-// entity 898
+// entity 895
 {
 "classname" "info_notnull"
 "targetname" "t2106"
 "origin" "2593 1416 208"
 }
-// entity 899
+// entity 896
 {
 "classname" "func_explosive"
 "type" "metal"
@@ -99301,7 +99279,7 @@ brushDef
 }
 }
 }
-// entity 900
+// entity 897
 {
 "classname" "func_explosive"
 "targetname" "t2103"
@@ -99369,14 +99347,7 @@ brushDef
 }
 }
 }
-// entity 901
-{
-"classname" "target_relay"
-"targetname" "t2107"
-"origin" "2593 1428 216"
-"target" "t2105"
-}
-// entity 902
+// entity 898
 {
 "classname" "ai_soldier"
 "head" "red"
@@ -99387,7 +99358,7 @@ brushDef
 "angle" "135"
 "skin" "merc/red"
 }
-// entity 903
+// entity 899
 {
 "classname" "ai_soldier"
 "skin" "merc/black"
@@ -99398,7 +99369,7 @@ brushDef
 "origin" "2592 1616 -72"
 "head" "black"
 }
-// entity 904
+// entity 900
 {
 "classname" "ai_soldier"
 "head" "black"
@@ -99409,7 +99380,7 @@ brushDef
 "angle" "90"
 "skin" "merc/black"
 }
-// entity 905
+// entity 901
 {
 "classname" "ai_soldier"
 "head" "red"
@@ -99420,7 +99391,7 @@ brushDef
 "origin" "2240 1880 -72"
 "skin" "merc/red"
 }
-// entity 906
+// entity 902
 {
 "classname" "ai_soldier"
 "head" "black"
@@ -99431,7 +99402,7 @@ brushDef
 "origin" "2592 1222 217"
 "skin" "merc/black"
 }
-// entity 907
+// entity 903
 {
 "classname" "ai_soldier"
 "head" "black"
@@ -99442,7 +99413,7 @@ brushDef
 "angle" "180"
 "skin" "merc/black"
 }
-// entity 908
+// entity 904
 {
 "classname" "ai_soldier"
 "skin" "merc/red"
@@ -99453,7 +99424,7 @@ brushDef
 "origin" "2986 1620 -52"
 "head" "red"
 }
-// entity 909
+// entity 905
 {
 "classname" "ai_soldier"
 "skin" "merc/black"
@@ -99464,14 +99435,14 @@ brushDef
 "origin" "2978 1536 -52"
 "head" "black"
 }
-// entity 910
+// entity 906
 {
 "classname" "target_kill"
 "target" "t2022"
 "targetname" "t2020"
 "origin" "136 900 58"
 }
-// entity 911
+// entity 907
 {
 "classname" "target_speaker"
 "spawnflags" "1"
@@ -99479,7 +99450,7 @@ brushDef
 "targetname" "t2022"
 "origin" "136 864 26"
 }
-// entity 912
+// entity 908
 {
 "classname" "target_effect"
 "spawnflags" "2"
@@ -99487,7 +99458,7 @@ brushDef
 "origin" "132 840 14"
 "dmg" "5"
 }
-// entity 913
+// entity 909
 {
 "classname" "target_effect"
 "dmg" "5"
@@ -99495,14 +99466,14 @@ brushDef
 "targetname" "t2021"
 "spawnflags" "2"
 }
-// entity 914
+// entity 910
 {
 "classname" "target_kill"
 "origin" "198 890 58"
 "targetname" "t2021"
 "target" "t2023"
 }
-// entity 915
+// entity 911
 {
 "classname" "target_speaker"
 "origin" "198 846 26"
@@ -99510,7 +99481,7 @@ brushDef
 "noise" "sound/world/amb_radio_01.wav"
 "spawnflags" "1"
 }
-// entity 916
+// entity 912
 {
 "classname" "func_explosive"
 "target" "t2020"
@@ -99554,7 +99525,7 @@ brushDef
 }
 }
 }
-// entity 917
+// entity 913
 {
 "classname" "func_explosive"
 "target" "t2021"
@@ -99574,7 +99545,7 @@ brushDef
 }
 }
 }
-// entity 918
+// entity 914
 {
 "classname" "func_explosive"
 "mass" "10"
@@ -99635,7 +99606,7 @@ brushDef
 }
 }
 }
-// entity 919
+// entity 915
 {
 "classname" "func_explosive"
 "spawnflags" "20"
@@ -99717,6 +99688,82 @@ brushDef
 ( 116 853 12 ) ( 116 851 12 ) ( 116 851 10 ) ( ( -0.078125 0 -0.546875 ) ( 0 0.078125 -0.078125 ) ) metal_misc/ametal_m03 134217728 0 0
 ( 116 851 10 ) ( 117 851 10 ) ( 117 853 10 ) ( ( 0 0.0625 -0.75 ) ( -0.0625 0 0.5 ) ) common/caulk 134217728 0 0
 ( 116 853 12 ) ( 117 853 12 ) ( 117 851 12 ) ( ( 0.078125 0 -0.546875 ) ( 0 0.078125 0.046875 ) ) metal_misc/ametal_m03 134217728 0 0
+}
+}
+}
+// entity 916
+{
+"classname" "trigger_deathCheck"
+"target" "t1214"
+"ainame" "nazi1c"
+"targetname" "nazi1c_deathcheck"
+// brush 0
+{
+brushDef
+{
+( 776 1500 144 ) ( 776 1500 64 ) ( 776 1536 64 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 832 1536 144 ) ( 832 1536 64 ) ( 832 1500 64 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 832 1500 64 ) ( 776 1500 64 ) ( 776 1500 144 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 832 1536 144 ) ( 776 1536 144 ) ( 776 1536 64 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 776 1536 64 ) ( 776 1500 64 ) ( 832 1500 64 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 832 1536 144 ) ( 832 1500 144 ) ( 776 1500 144 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+}
+}
+}
+// entity 917
+{
+"classname" "trigger_deathCheck"
+"targetname" "nazi1c_deathcheck"
+"ainame" "nazi1c"
+"target" "t2025"
+// brush 0
+{
+brushDef
+{
+( 512 1288 144 ) ( 512 1288 64 ) ( 512 1336 64 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 608 1336 144 ) ( 608 1336 64 ) ( 608 1288 64 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 608 1288 64 ) ( 512 1288 64 ) ( 512 1288 144 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 608 1336 144 ) ( 512 1336 144 ) ( 512 1336 64 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 512 1336 64 ) ( 512 1288 64 ) ( 608 1288 64 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 608 1336 144 ) ( 608 1288 144 ) ( 512 1288 144 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+}
+}
+}
+// entity 918
+{
+"classname" "trigger_deathCheck"
+"targetname" "nazi2c_deathcheck"
+"ainame" "nazi2c"
+"target" "t2103"
+// brush 0
+{
+brushDef
+{
+( 2280 1284 48 ) ( 2280 1284 -32 ) ( 2280 1340 -32 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2344 1340 48 ) ( 2344 1340 -32 ) ( 2344 1284 -32 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2344 1284 -32 ) ( 2280 1284 -32 ) ( 2280 1284 48 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2344 1340 48 ) ( 2280 1340 48 ) ( 2280 1340 -32 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2280 1340 -32 ) ( 2280 1284 -32 ) ( 2344 1284 -32 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2344 1340 48 ) ( 2344 1284 48 ) ( 2280 1284 48 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+}
+}
+}
+// entity 919
+{
+"classname" "trigger_deathCheck"
+"target" "t2105"
+"ainame" "nazi5c"
+"targetname" "nazi5c_deathcheck"
+// brush 0
+{
+brushDef
+{
+( 2568 1324 272 ) ( 2568 1324 192 ) ( 2568 1392 192 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2616 1392 272 ) ( 2616 1392 192 ) ( 2616 1324 192 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2616 1324 192 ) ( 2568 1324 192 ) ( 2568 1324 272 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2616 1392 272 ) ( 2568 1392 272 ) ( 2568 1392 192 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2568 1392 192 ) ( 2568 1324 192 ) ( 2616 1324 192 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
+( 2616 1392 272 ) ( 2616 1324 272 ) ( 2568 1324 272 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
 }
 }
 }

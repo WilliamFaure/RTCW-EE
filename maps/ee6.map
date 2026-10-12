@@ -5,9 +5,6 @@
 "classname" "worldspawn"
 "ambient" "8"
 "_color" "1 1 1"
-"ModelAmbientFalloff" "300"
-"ModelAmbientDir" "0 0 1"
-"ModelAmbientColor" "100 100 100"
 // brush 0
 {
 brushDef

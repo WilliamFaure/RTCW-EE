@@ -3,10 +3,8 @@
 // entity 0
 {
 "classname" "worldspawn"
-"angle" "180"
 "ambient" "10"
-"_color" "1.000000 0.639216 0.368627"
-"message" "Ruins"
+"_color" "1 .639216 .368627"
 // brush 0
 {
 brushDef
