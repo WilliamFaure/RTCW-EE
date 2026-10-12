@@ -12,12 +12,12 @@
 *MATERIAL_LIST	{
 	*MATERIAL_COUNT	4
 	*MATERIAL	0	{
-		*MATERIAL_NAME	"textures/tw_models/log"
+		*MATERIAL_NAME	"textures/tw/log"
 		*MATERIAL_CLASS	"Standard"
 		*MATERIAL_DIFFUSE	1.000000	0.854607	0.682510
 		*MATERIAL_SHADING Phong
 		*MAP_DIFFUSE	{
-			*MAP_NAME	"textures/tw_models/log"
+			*MAP_NAME	"textures/tw/log"
 			*MAP_CLASS	"Bitmap"
 			*MAP_SUBNO	1
 			*MAP_AMOUNT	1.0
