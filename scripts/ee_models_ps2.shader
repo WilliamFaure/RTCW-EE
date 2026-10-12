@@ -163,54 +163,7 @@ models/mapobjects/egypt_colossus_sd/light_bulb_glass
 	}
 }
 
-//
-
-models/mapobjects/plants/flowers2
-{
-	qer_alphafunc gequal 0.5
-	qer_editorimage models/mapobjects/plants/flowers1.tga
-	
-	surfaceparm alphashadow
-	
-	cull twosided
-	{
-		map models/mapobjects/plants/flowers1.tga
-		blendFunc blend
-		rgbGen identity
-	}
-}
-
-models/mapobjects/plants/pot
-{
-	q3map_clipmodel
-	
-	surfaceparm nomarks
-	{
-		map models/mapobjects/plants/pot.tga
-	}
-}
-
-//
-
-models/mapobjects/raster/moto
-{
-	cull twosided
-	{
-		map models/mapobjects/raster/moto.tga
-		blendfunc GL_ONE GL_ZERO
-		alphaFunc GE128
-		depthWrite
-		rgbGen identity
-	}
-	{
-		map $lightmap
-		rgbGen identity
-		blendFunc GL_DST_COLOR GL_ZERO
-		depthFunc equal
-	}
-}
-
-//
+// wagon
 
 metal_m05 // models/mapobjects/vehicles/wagon
 {

@@ -1,23 +1,6 @@
 // ee_models.shader
 // created by William Faure on Sun Jan 18 02:53:27 2026
 
-models/mapobjects/raster/torch_ember
-{
-	qer_editorimage models/mapobjects/raster/torch_ash.tga
-	
-	surfaceparm woodsteps
-	{
-		map models/mapobjects/raster/torch_ember_glow.tga
-	//	tcmod rotate 3
-		rgbGen wave sin 1 0.5 0 0.5
-	}
-	{
-		map models/mapobjects/raster/torch_ember_a.tga
-		blendfunc blend
-		rgbGen lightingdiffuse
-	}
-}
-
 models/mapobjects/siwa_props_sd/siwa_cushion1
 {
 	qer_editorimage textures/tw_ext/siwa_cushion1_copy1x.tga
@@ -83,7 +66,7 @@ models/mapobjects/tw/fork
 	}
 }
 
-textures/tw_models/log // models/mapobjects/tw
+textures/tw/log // models/mapobjects/tw/log
 {
 	qer_editorimage models/mapobjects/tw/log.tga
 	
@@ -111,6 +94,35 @@ models/mapobjects/vehicles/truckside5
 		rgbGen identity
 	}
 }
+
+// flowers
+
+models/mapobjects/plants/flowers2
+{
+	qer_alphafunc gequal 0.5
+	qer_editorimage models/mapobjects/plants/flowers1.tga
+	
+	surfaceparm alphashadow
+	
+	cull twosided
+	{
+		map models/mapobjects/plants/flowers1.tga
+		blendFunc blend
+		rgbGen identity
+	}
+}
+
+models/mapobjects/plants/pot
+{
+	q3map_clipmodel
+	
+	surfaceparm nomarks
+	{
+		map models/mapobjects/plants/pot.tga
+	}
+}
+
+// wagon
 
 models/mapobjects/vehicles/wagon/metal_m0x
 {

@@ -1,8 +1,8 @@
 ee_doors
 ee_models
 ee_models_ps2
+ee_raster
 ee_skies
-r_skies
 tw_ext
 tw_misc
 tw_tomb
