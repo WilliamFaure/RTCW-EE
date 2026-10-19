@@ -24,11 +24,12 @@ textures/tw_village/layered_rock_256_btrim_lowres
 {
 	qer_editorimage textures/tw_village/layered_rock_01_btrim_256.tga
 	{
-		map textures/tw_village/layered_rock_01_btrim_256.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/layered_rock_01_btrim_256.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -37,11 +38,12 @@ textures/tw_village/layered_rock_256_btrim_phg
 {
 	qer_editorimage textures/tw_village/layered_rock_01_btrim_256.tga
 	{
-		map textures/tw_village/layered_rock_01_btrim_256.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/layered_rock_01_btrim_256.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -50,11 +52,12 @@ textures/tw_village/layered_rock_256_btrim_lowres2
 {
 	qer_editorimage textures/tw_village/layered_rock_01_btrim_256.tga
 	{
-		map textures/tw_village/layered_rock_01_btrim_256.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/layered_rock_01_btrim_256.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -63,11 +66,12 @@ textures/tw_village/layered_rock_256_lowres
 {
 	qer_editorimage textures/tw_village/layered_rock_256.tga
 	{
-		map textures/tw_village/layered_rock_256.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/layered_rock_256.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -76,11 +80,12 @@ textures/tw_village/layered_rock_256_phg
 {
 	qer_editorimage textures/tw_village/layered_rock_256.tga
 	{
-		map textures/tw_village/layered_rock_256.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/layered_rock_256.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -91,11 +96,12 @@ textures/tw_village/path_edge_lowres
 	
 	surfaceparm gravelsteps
 	{
-		map textures/tw_village/sandy_dirt_edge.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/sandy_dirt_edge.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -106,11 +112,12 @@ textures/tw_village/path_lowres
 	
 	surfaceparm gravelsteps
 	{
-		map textures/tw_village/sandy_dirt.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/sandy_dirt.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -121,11 +128,12 @@ textures/tw_village/path_trim1_lowres
 	
 	surfaceparm gravelsteps
 	{
-		map textures/tw_village/sandy_dirt_trim1.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/sandy_dirt_trim1.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -134,11 +142,12 @@ textures/tw_village/rock_trim_256_lowres
 {
 	qer_editorimage textures/tw_village/rock_trim_256.tga
 	{
-		map textures/tw_village/rock_trim_256.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/rock_trim_256.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -147,11 +156,12 @@ textures/tw_village/rock_trim_256_phg
 {
 	qer_editorimage textures/tw_village/rock_trim_256.tga
 	{
-		map textures/tw_village/rock_trim_256.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/rock_trim_256.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -160,11 +170,12 @@ textures/tw_village/roughbrick01_lowres
 {
 	qer_editorimage textures/tw_ext/roughbrick01.tga
 	{
-		map textures/tw_ext/roughbrick01.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/roughbrick01.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -175,11 +186,12 @@ textures/tw_village/scanpath_lowres
 	
 	surfaceparm gravelsteps
 	{
-		map textures/tw_village/sandy_dirt.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/sandy_dirt.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -198,11 +210,12 @@ textures/tw_village/siwa_canvas3
 	
 	tessSize 64
 	{
-		map textures/tw_ext/siwa_canvas1.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_canvas1.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -217,11 +230,12 @@ textures/tw_village/siwa_canvas3shad_nomove
 	surfaceparm nomarks
 	surfaceparm trans
 	{
-		map textures/tw_ext/siwa_canvas1.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_canvas1.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -240,11 +254,12 @@ textures/tw_village/siwa_canvas3shad
 	
 	tessSize 64
 	{
-		map textures/tw_ext/siwa_canvas1.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_canvas1.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -369,11 +384,12 @@ textures/tw_village/siwa_floor_4_lowres
 {
 	qer_editorimage textures/tw_ext/siwa_floor_4.tga
 	{
-		map textures/tw_ext/siwa_floor_4.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_floor_4.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -384,11 +400,12 @@ textures/tw_village/siwa_sandy2lighter_lowres
 	
 	surfaceparm gravelsteps
 	{
-		map textures/tw_village/siwa_sandy2lighter.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/siwa_sandy2lighter.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -399,11 +416,12 @@ textures/tw_village/siwa_sandy2lighter_lowres2
 	
 	surfaceparm gravelsteps
 	{
-		map textures/tw_village/siwa_sandy2lighter.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_village/siwa_sandy2lighter.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -412,11 +430,12 @@ textures/tw_village/siwa_stucco_stone2_lowres
 {
 	qer_editorimage textures/tw_ext/siwa_stucco_stone2.tga
 	{
-		map textures/tw_ext/siwa_stucco_stone2.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_stucco_stone2.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -425,11 +444,12 @@ textures/tw_village/siwa_stucco1_lowres
 {
 	qer_editorimage textures/tw_ext/siwa_stucco1.tga
 	{
-		map textures/tw_ext/siwa_stucco1.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_stucco1.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -438,11 +458,12 @@ textures/tw_village/siwa_wall1_lowres
 {
 	qer_editorimage textures/tw_ext/siwa_wall1.tga
 	{
-		map textures/tw_ext/siwa_wall1.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_wall1.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -451,11 +472,12 @@ textures/tw_village/siwa_wall2_lowres
 {
 	qer_editorimage textures/tw_ext/siwa_wall2_new.tga
 	{
-		map textures/tw_ext/siwa_wall2_new.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_wall2_new.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -464,11 +486,12 @@ textures/tw_village/siwa_wallstone1_lowres
 {
 	qer_editorimage textures/tw_ext/siwa_wallstone1.tga
 	{
-		map textures/tw_ext/siwa_wallstone1.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_wallstone1.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -477,11 +500,12 @@ textures/tw_village/siwa_wallstone2_lowres
 {
 	qer_editorimage textures/tw_ext/siwa_wallstone2.tga
 	{
-		map textures/tw_ext/siwa_wallstone2.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_wallstone2.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -494,11 +518,12 @@ textures/tw_village/siwa_window6_d
 	
 	polygonOffset
 	{
-		map textures/tw_ext/siwa_windows6.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_windows6.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -511,11 +536,12 @@ textures/tw_village/siwa_window7_d
 	
 	polygonOffset
 	{
-		map textures/tw_ext/siwa_windows7.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_windows7.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -528,11 +554,12 @@ textures/tw_village/siwa_windows7_lowres
 	
 	polygonOffset
 	{
-		map textures/tw_ext/siwa_windows7.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/siwa_windows7.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -541,11 +568,12 @@ textures/tw_village/stucco02_blend_lowres
 {
 	qer_editorimage textures/tw_ext/stucco02_04blend.tga
 	{
-		map textures/tw_ext/stucco02_04blend.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/stucco02_04blend.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -554,11 +582,12 @@ textures/tw_village/stucco02_lowres
 {
 	qer_editorimage textures/tw_ext/stucco02.tga
 	{
-		map textures/tw_ext/stucco02.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/stucco02.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -567,11 +596,12 @@ textures/tw_village/stucco03_lowres
 {
 	qer_editorimage textures/tw_ext/stucco03.tga
 	{
-		map textures/tw_ext/stucco03.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/stucco03.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -580,11 +610,12 @@ textures/tw_village/stucco03b_lowres
 {
 	qer_editorimage textures/tw_ext/stucco03b.tga
 	{
-		map textures/tw_ext/stucco03b.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/stucco03b.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -593,11 +624,12 @@ textures/tw_village/stucco04_lowres
 {
 	qer_editorimage textures/tw_ext/stucco04.tga
 	{
-		map textures/tw_ext/stucco04.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/stucco04.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -606,11 +638,12 @@ textures/tw_village/trim_c03b_lowres
 {
 	qer_editorimage textures/tw_ext/trim_c03b.tga
 	{
-		map textures/tw_ext/trim_c03b.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/trim_c03b.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -665,11 +698,12 @@ textures/tw_village/window01b_d
 	
 	polygonOffset
 	{
-		map textures/tw_ext/window01b.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_ext/window01b.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }

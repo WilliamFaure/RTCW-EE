@@ -1,6 +1,5 @@
 ee_doors
 ee_models
-ee_models_ps2
 ee_raster
 ee_skies
 tw_ext

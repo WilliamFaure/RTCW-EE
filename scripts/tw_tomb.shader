@@ -5,11 +5,12 @@ textures/tw_tomb/dk1_stucco1_lowres
 {
 	qer_editorimage textures/tw_tomb/dk1_stucco1.tga
 	{
-		map textures/tw_tomb/dk1_stucco1.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_tomb/dk1_stucco1.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -118,11 +119,12 @@ textures/tw_tomb/sandy_dirt_01b
 {
 	surfaceparm gravelsteps
 	{
-		map textures/tw_tomb/sandy_dirt_01b.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_tomb/sandy_dirt_01b.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }
@@ -159,11 +161,12 @@ textures/tw_tomb/tomb_block_01_lowres
 {
 	qer_editorimage textures/tw_tomb/tomb_block_01.tga
 	{
-		map textures/tw_tomb/tomb_block_01.tga
+		map $lightmap
+		rgbGen identity
 	}
 	{
-		map $lightmap
-		blendFunc filter
+		map textures/tw_tomb/tomb_block_01.tga
+		blendFunc GL_DST_COLOR GL_ZERO
 		rgbGen identity
 	}
 }

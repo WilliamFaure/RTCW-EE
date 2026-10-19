@@ -376,13 +376,8 @@ textures/tw_misc/rope1_vtx
 {
 	qer_editorimage textures/tw_misc/rope1.tga
 	{
-		map $lightmap
-		rgbGen identity
-	}
-	{
 		map textures/tw_misc/rope1.tga
-		blendFunc GL_DST_COLOR GL_ZERO
-		rgbGen identity
+		rgbGen vertex
 	}
 }
 
