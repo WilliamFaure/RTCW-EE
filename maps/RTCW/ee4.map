@@ -61939,12 +61939,12 @@ brushDef
 "classname" "misc_model"
 "origin" "-752 32 402"
 "angle" "270"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 }
 // entity 124
 {
 "classname" "misc_model"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 "angle" "270"
 "origin" "-752 288 402"
 }
@@ -61953,7 +61953,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-64 880 400"
 "angle" "180"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 }
 // entity 126
 {
@@ -62123,7 +62123,7 @@ brushDef
 // entity 145
 {
 "classname" "misc_model"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 "angle" "90"
 "origin" "960 232 176"
 }
@@ -62132,7 +62132,7 @@ brushDef
 "classname" "misc_model"
 "origin" "960 600 176"
 "angle" "90"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 }
 // entity 147
 {
@@ -62958,7 +62958,7 @@ brushDef
 // entity 235
 {
 "classname" "misc_model"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 "angle" "90"
 "origin" "640 1024 368"
 }
@@ -62967,12 +62967,12 @@ brushDef
 "classname" "misc_model"
 "origin" "1744 1632 256"
 "angle" "180"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 }
 // entity 237
 {
 "classname" "misc_model"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 "angle" "90"
 "origin" "1884 1024 240"
 }
@@ -62981,12 +62981,12 @@ brushDef
 "classname" "misc_model"
 "origin" "-832 160 112"
 "angle" "270"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 }
 // entity 239
 {
 "classname" "misc_model"
-"model" "models/mapobjects/raster/torch.md3"
+"model" "models/mapobjects/raster/torch.obj"
 "angle" "180"
 "origin" "208 580 176"
 }
@@ -64094,7 +64094,7 @@ brushDef
 // entity 369
 {
 "classname" "misc_model"
-"model" "models/mapobjects/light/worklamp.md3"
+"model" "models/mapobjects/light/worklamp.obj"
 "angle" "315"
 "origin" "2547 1914 56"
 }
@@ -65729,7 +65729,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-225 -1401 12"
 "angle" "45"
-"model" "models/mapobjects/lamps/desklamp.md3"
+"model" "models/mapobjects/lamps/desklamp.obj"
 }
 // entity 554
 {
