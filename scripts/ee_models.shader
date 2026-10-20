@@ -91,11 +91,11 @@ models/mapobjects/tw/fork
 	}
 }
 
-models/mapobjects/vehicles/truckside5
+models/mapobjects/vehicles/nrv_truckside4
 {
 	cull twosided
 	{
-		map models/mapobjects/vehicles/truckside5.tga
+		map models/mapobjects/vehicles/nrv_truckside4.tga
 		alphaFunc GE128
 		depthWrite
 	//	rgbGen vertex
