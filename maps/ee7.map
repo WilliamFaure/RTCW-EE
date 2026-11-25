@@ -68475,6 +68475,17 @@ brushDef
 }
 // entity 1453
 {
+"classname" "ai_soldier"
+"ainame" "nazi4b"
+"targetname" "nazi4b"
+"spawnflags" "1"
+"origin" "160 352 152"
+"angle" "90"
+"skin" "infantryss/prologue1"
+"head" "prologue2"
+}
+// entity 1454
+{
 "classname" "ai_eliteguard"
 "spawnflags" "1"
 "ainame" "nazi4c"
@@ -68484,7 +68495,7 @@ brushDef
 "skin" "eliteguard/desert"
 "angle" "180"
 }
-// entity 1454
+// entity 1455
 {
 "classname" "ai_eliteguard"
 "spawnflags" "1"
@@ -68495,7 +68506,7 @@ brushDef
 "head" "desert2"
 "angle" "180"
 }
-// entity 1455
+// entity 1456
 {
 "classname" "ai_eliteguard"
 "targetname" "nazi5a"
@@ -68506,7 +68517,7 @@ brushDef
 "skin" "eliteguard/desert"
 "head" "desert5"
 }
-// entity 1456
+// entity 1457
 {
 "classname" "ai_eliteguard"
 "ainame" "nazi5b"
@@ -68517,9 +68528,9 @@ brushDef
 "origin" "1552 368 -168"
 "spawnflags" "1"
 }
-// entity 1457
+// entity 1458
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "targetname" "nazi3b"
 "ainame" "nazi3b"
 "spawnflags" "1"
@@ -68528,9 +68539,9 @@ brushDef
 "head" "red"
 "skin" "merc/red"
 }
-// entity 1458
+// entity 1459
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "ainame" "nazi3c"
 "targetname" "nazi3c"
 "spawnflags" "1"
@@ -68538,17 +68549,6 @@ brushDef
 "angle" "360"
 "skin" "merc/black"
 "head" "black"
-}
-// entity 1459
-{
-"classname" "ai_soldier"
-"ainame" "nazi4b"
-"targetname" "nazi4b"
-"spawnflags" "1"
-"origin" "160 352 152"
-"angle" "90"
-"skin" "infantryss/prologue1"
-"head" "prologue2"
 }
 // entity 1460
 {
@@ -68686,4 +68686,29 @@ brushDef
 "origin" "-1688 504 120"
 "targetname" "t910"
 "target" "t911"
+}
+// entity 1474
+{
+"classname" "func_static"
+"0" "{"
+"targetname" "portcullis1_clip"
+// brush 0
+{
+brushDef
+{
+( -1480 442 174 ) ( -1480 442 0 ) ( -1480 582 0 ) ( ( 0.0625 0 -0 ) ( -0 0.0625 0 ) ) common/clip_player 134217728 0 0
+( -1464 581 174 ) ( -1464 581 0 ) ( -1464 441 0 ) ( ( 0.0625 0 -0 ) ( -0 0.0625 0 ) ) common/clip_player 134217728 0 0
+( -1474 450 0 ) ( -1482 450 0 ) ( -1482 450 174 ) ( ( 0.0625 0 -0 ) ( -0 0.0625 0 ) ) common/clip_player 134217728 0 0
+( -1466 574 174 ) ( -1474 574 174 ) ( -1474 574 0 ) ( ( 0.0625 0 -0 ) ( -0 0.0625 0 ) ) common/clip_player 134217728 0 0
+( -1476 582 0 ) ( -1476 442 0 ) ( -1468 442 0 ) ( ( 0.0625 0 -0 ) ( -0 0.0625 0 ) ) common/clip_player 134217728 0 0
+( -1468 582 174 ) ( -1468 442 174 ) ( -1476 442 174 ) ( ( 0.0625 0 -0 ) ( -0 0.0625 0 ) ) common/clip_player 134217728 0 0
+}
+}
+}
+// entity 1475
+{
+"classname" "target_relay"
+"origin" "-1528 512 87"
+"target" "portcullis1_clip"
+"targetname" "kill_portcullis1_clip"
 }

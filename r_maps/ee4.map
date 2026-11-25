@@ -69976,23 +69976,23 @@ brushDef
 }
 // entity 1003
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "angle" "90"
 "targetname" "nazi2f"
 "ainame" "nazi2f"
 "origin" "1152 288 152"
 "spawnflags" "1"
-"skin" "merc2/merc1"
-"head" "merc1"
+"skin" "merc/black"
+"head" "black"
 }
 // entity 1004
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "spawnflags" "1"
 "origin" "-608 -192 76"
 "ainame" "nazi2e"
 "targetname" "nazi2e"
 "angle" "90"
-"head" "merc2"
-"skin" "merc2/merc2"
+"head" "red"
+"skin" "merc/red"
 }

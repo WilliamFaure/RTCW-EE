@@ -70124,7 +70124,7 @@ brushDef
 }
 // entity 988
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "head" "black"
 "origin" "-3136 464 1096"
 "spawnflags" "1"
@@ -70135,7 +70135,7 @@ brushDef
 }
 // entity 989
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "head" "black"
 "skin" "merc/black"
 "angle" "360"
@@ -70146,7 +70146,7 @@ brushDef
 }
 // entity 990
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "head" "black"
 "skin" "merc/black"
 "angle" "180"
@@ -70157,7 +70157,7 @@ brushDef
 }
 // entity 991
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "targetname" "n4"
 "ainame" "n4"
 "spawnflags" "1"
@@ -70168,7 +70168,7 @@ brushDef
 }
 // entity 992
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "angle" "360"
 "origin" "-2464 3904 1080"
 "spawnflags" "1"
@@ -70179,7 +70179,7 @@ brushDef
 }
 // entity 993
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "origin" "-2736 992 1048"
 "spawnflags" "1"
 "targetname" "nazi1a"
@@ -70190,7 +70190,7 @@ brushDef
 }
 // entity 994
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "targetname" "n2"
 "ainame" "n2"
 "spawnflags" "1"
@@ -70200,7 +70200,7 @@ brushDef
 }
 // entity 995
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "origin" "-1792 3040 1048"
 "spawnflags" "1"
 "targetname" "nazi1cc"

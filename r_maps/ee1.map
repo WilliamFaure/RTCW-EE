@@ -115911,7 +115911,7 @@ brushDef
 }
 // entity 1041
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "head" "merc1"
 "skin" "merc2/merc1"
 "origin" "-932 1700 280"

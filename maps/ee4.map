@@ -69826,7 +69826,7 @@ brushDef
 }
 // entity 1001
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "angle" "90"
 "targetname" "nazi2f"
 "ainame" "nazi2f"
@@ -69837,7 +69837,7 @@ brushDef
 }
 // entity 1002
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "spawnflags" "1"
 "origin" "-608 -192 76"
 "ainame" "nazi2e"

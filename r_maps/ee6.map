@@ -85524,9 +85524,9 @@ tw_ext/trim_c03
 }
 // entity 1828
 {
-"classname" "ai_soldier"
-"skin" "merc2/merc2"
-"head" "merc2"
+"classname" "ai_mercenary"
+"skin" "merc/red"
+"head" "red"
 "origin" "2944 736 -232"
 "targetname" "elite1"
 "ainame" "elite1"
@@ -85534,9 +85534,9 @@ tw_ext/trim_c03
 }
 // entity 1829
 {
-"classname" "ai_soldier"
-"skin" "merc2/merc1"
-"head" "merc1"
+"classname" "ai_mercenary"
+"skin" "merc/black"
+"head" "black"
 "spawnflags" "1"
 "ainame" "zombie6g"
 "targetname" "zombie6g"
@@ -85556,8 +85556,8 @@ tw_ext/trim_c03
 // entity 1831
 {
 "classname" "ai_soldier"
-"head" "prologue3"
 "skin" "infantryss/prologue2"
+"head" "prologue3"
 "origin" "664 608 -8"
 "ainame" "nazi4a"
 "targetname" "nazi4a"
@@ -85567,8 +85567,8 @@ tw_ext/trim_c03
 // entity 1832
 {
 "classname" "ai_soldier"
-"head" "prologue4"
 "skin" "infantryss/prologue2"
+"head" "prologue4"
 "angle" "180"
 "spawnflags" "1"
 "ainame" "nazi4c"
@@ -85577,9 +85577,9 @@ tw_ext/trim_c03
 }
 // entity 1833
 {
-"classname" "ai_soldier"
-"skin" "merc2/merc2"
-"head" "merc2"
+"classname" "ai_mercenary"
+"skin" "merc/black"
+"head" "black"
 "origin" "2880 648 -232"
 "targetname" "zombie6f"
 "ainame" "zombie6f"
@@ -85598,10 +85598,10 @@ tw_ext/trim_c03
 }
 // entity 1835
 {
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "targetname" "nazi5a"
-"head" "merc1"
-"skin" "merc2/merc1"
+"head" "red"
+"skin" "merc/red"
 "angle" "360"
 "spawnflags" "1"
 "origin" "641 -992 24"
@@ -85610,8 +85610,8 @@ tw_ext/trim_c03
 // entity 1836
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "origin" "-288 -1720 -336"
 "targetname" "zombie2c"
 "ainame" "zombie2c"
@@ -85621,8 +85621,8 @@ tw_ext/trim_c03
 // entity 1837
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy2"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "origin" "3080 304 -232"
 "targetname" "zombie6b"
 "ainame" "zombie6b"
@@ -85632,8 +85632,8 @@ tw_ext/trim_c03
 // entity 1838
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy2"
+"head" "crypt3"
+"skin" "zombie/crypt3"
 "angle" "360"
 "spawnflags" "1"
 "ainame" "zombie6d"
@@ -85643,8 +85643,8 @@ tw_ext/trim_c03
 // entity 1839
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy2"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "origin" "2432 944 -232"
 "targetname" "zombie6c"
 "ainame" "zombie6c"
@@ -85654,8 +85654,8 @@ tw_ext/trim_c03
 // entity 1840
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy2"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "angle" "270"
 "spawnflags" "1"
 "ainame" "zombie6a"
@@ -85665,8 +85665,8 @@ tw_ext/trim_c03
 // entity 1841
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt3"
+"skin" "zombie/crypt3"
 "angle" "270"
 "targetname" "zombie3d"
 "ainame" "zombie3d"
@@ -85676,8 +85676,8 @@ tw_ext/trim_c03
 // entity 1842
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy2"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "spawnflags" "1"
 "angle" "90"
 "ainame" "zombie4eat"
@@ -85687,8 +85687,8 @@ tw_ext/trim_c03
 // entity 1843
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "spawnflags" "1"
 "targetname" "zombie2b"
 "ainame" "zombie2b"
@@ -85698,8 +85698,8 @@ tw_ext/trim_c03
 // entity 1844
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt3"
+"skin" "zombie/crypt3"
 "spawnflags" "1"
 "angle" "270"
 "targetname" "zombie2d"
@@ -85709,8 +85709,8 @@ tw_ext/trim_c03
 // entity 1845
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "spawnflags" "1"
 "origin" "1760 -1252 -164"
 "ainame" "zombie3c"
@@ -85720,8 +85720,8 @@ tw_ext/trim_c03
 // entity 1846
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "angle" "270"
 "ainame" "zombie3cc"
 "targetname" "zombie3cc"
@@ -85731,8 +85731,8 @@ tw_ext/trim_c03
 // entity 1847
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt3"
+"skin" "zombie/crypt3"
 "spawnflags" "1"
 "ainame" "zombie5a"
 "targetname" "zombie5a"
@@ -85741,8 +85741,8 @@ tw_ext/trim_c03
 // entity 1848
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "origin" "-132 224 -8"
 "spawnflags" "1"
 "targetname" "zombie4c"
@@ -85751,8 +85751,8 @@ tw_ext/trim_c03
 // entity 1849
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "origin" "16 -976 -264"
 "ainame" "zombie3a"
 "targetname" "zombie3a"
@@ -85762,8 +85762,8 @@ tw_ext/trim_c03
 // entity 1850
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy2"
+"head" "crypt3"
+"skin" "zombie/crypt3"
 "origin" "2992 512 -232"
 "targetname" "zombie6e"
 "ainame" "zombie6e"
@@ -85777,14 +85777,14 @@ tw_ext/trim_c03
 "ainame" "zombie2a"
 "spawnflags" "1"
 "targetname" "zombie2a"
-"skin" "zombie/mummy1"
-"head" "mummy1"
+"skin" "zombie/crypt5"
+"head" "crypt5"
 }
 // entity 1852
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "spawnflags" "1"
 "targetname" "zombie3b"
 "ainame" "zombie3b"
@@ -85794,8 +85794,8 @@ tw_ext/trim_c03
 // entity 1853
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "ainame" "zombie4a"
 "targetname" "zombie4a"
 "spawnflags" "1"
@@ -85804,8 +85804,8 @@ tw_ext/trim_c03
 // entity 1854
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy1"
+"head" "crypt3"
+"skin" "zombie/crypt3"
 "ainame" "zombie4b"
 "targetname" "zombie4b"
 "spawnflags" "1"
@@ -85814,8 +85814,8 @@ tw_ext/trim_c03
 // entity 1855
 {
 "classname" "ai_zombie"
-"head" "mummy1"
-"skin" "zombie/mummy2"
+"head" "crypt5"
+"skin" "zombie/crypt5"
 "spawnflags" "1"
 "origin" "174 487 2"
 "targetname" "zombie4d"
@@ -85830,6 +85830,6 @@ tw_ext/trim_c03
 "targetname" "zombie5b"
 "origin" "513 -992 34"
 "spawnflags" "1"
-"skin" "zombie/mummy2"
-"head" "mummy1"
+"skin" "zombie/crypt5"
+"head" "crypt5"
 }

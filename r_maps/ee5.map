@@ -67899,83 +67899,7 @@ brushDef
 }
 // entity 975
 {
-"classname" "ai_soldier"
-"head" "merc2"
-"origin" "-3136 464 1096"
-"spawnflags" "1"
-"targetname" "merc1"
-"ainame" "merc1"
-"angle" "90"
-"skin" "merc2/merc2"
-}
-// entity 976
-{
-"classname" "ai_soldier"
-"head" "merc2"
-"skin" "merc2/merc2"
-"angle" "360"
-"origin" "-3552 2720 1272"
-"spawnflags" "1"
-"ainame" "n7"
-"targetname" "n7"
-}
-// entity 977
-{
-"classname" "ai_soldier"
-"head" "merc2"
-"skin" "merc2/merc2"
-"angle" "180"
-"ainame" "nazi1bb"
-"targetname" "nazi1bb"
-"spawnflags" "1"
-"origin" "-1324 1328 1064"
-}
-// entity 978
-{
-"classname" "ai_soldier"
-"targetname" "n4"
-"ainame" "n4"
-"spawnflags" "1"
-"origin" "-3296 2032 1048"
-"angle" "90"
-"skin" "merc2/merc1"
-"head" "merc1"
-}
-// entity 979
-{
-"classname" "ai_soldier"
-"angle" "360"
-"origin" "-2464 3904 1080"
-"spawnflags" "1"
-"ainame" "n1"
-"targetname" "n1"
-"skin" "merc2/merc2"
-"head" "merc2"
-}
-// entity 980
-{
-"classname" "ai_soldier"
-"origin" "-2736 992 1048"
-"spawnflags" "1"
-"targetname" "nazi1a"
-"ainame" "nazi1a"
-"angle" "90"
-"head" "merc1"
-"skin" "merc2/merc1"
-}
-// entity 981
-{
-"classname" "ai_soldier"
-"targetname" "n2"
-"ainame" "n2"
-"spawnflags" "1"
-"origin" "-3392 3264 1048"
-"skin" "merc2/merc1"
-"head" "merc1"
-}
-// entity 982
-{
-"classname" "ai_soldier"
+"classname" "ai_mercenary"
 "origin" "-1792 3040 1048"
 "spawnflags" "1"
 "targetname" "nazi1cc"
@@ -67984,7 +67908,7 @@ brushDef
 "skin" "merc2/merc1"
 "head" "merc1"
 }
-// entity 983
+// entity 976
 {
 "classname" "ai_soldier"
 "head" "prologue4"
@@ -67995,7 +67919,7 @@ brushDef
 "spawnflags" "1"
 "origin" "-1312 3040 920"
 }
-// entity 984
+// entity 977
 {
 "classname" "ai_soldier"
 "angle" "360"
@@ -68006,9 +67930,85 @@ brushDef
 "scriptname" "nazi4"
 "ainame" "nazi4"
 }
-// entity 985
+// entity 978
 {
 "classname" "ai_marker"
 "origin" "-2656 3200 152"
 "targetname" "nazi4_spot1"
+}
+// entity 979
+{
+"classname" "ai_mercenary"
+"head" "black"
+"origin" "-3136 464 1096"
+"spawnflags" "1"
+"targetname" "merc1"
+"ainame" "merc1"
+"angle" "90"
+"skin" "merc/black"
+}
+// entity 980
+{
+"classname" "ai_mercenary"
+"head" "black"
+"skin" "merc/black"
+"angle" "360"
+"origin" "-3552 2720 1272"
+"spawnflags" "1"
+"ainame" "n7"
+"targetname" "n7"
+}
+// entity 981
+{
+"classname" "ai_mercenary"
+"head" "black"
+"skin" "merc/black"
+"angle" "180"
+"ainame" "nazi1bb"
+"targetname" "nazi1bb"
+"spawnflags" "1"
+"origin" "-1324 1328 1064"
+}
+// entity 982
+{
+"classname" "ai_mercenary"
+"targetname" "n4"
+"ainame" "n4"
+"spawnflags" "1"
+"origin" "-3296 2032 1048"
+"angle" "90"
+"skin" "merc/red"
+"head" "red"
+}
+// entity 983
+{
+"classname" "ai_mercenary"
+"angle" "360"
+"origin" "-2464 3904 1080"
+"spawnflags" "1"
+"ainame" "n1"
+"targetname" "n1"
+"skin" "merc/red"
+"head" "red"
+}
+// entity 984
+{
+"classname" "ai_mercenary"
+"origin" "-2736 992 1048"
+"spawnflags" "1"
+"targetname" "nazi1a"
+"ainame" "nazi1a"
+"angle" "90"
+"head" "red"
+"skin" "merc/red"
+}
+// entity 985
+{
+"classname" "ai_mercenary"
+"targetname" "n2"
+"ainame" "n2"
+"spawnflags" "1"
+"origin" "-3392 3264 1048"
+"skin" "merc/black"
+"head" "black"
 }
