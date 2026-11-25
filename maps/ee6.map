@@ -74675,7 +74675,7 @@ brushDef
 "classname" "misc_model"
 "origin" "2798 652 -448"
 "angle" "135"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 }
 // entity 708
 {
@@ -77467,7 +77467,7 @@ brushDef
 "classname" "misc_model"
 "origin" "2747 -734 -224"
 "angle" "225"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 }
 // entity 1050
 {
@@ -79429,7 +79429,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-787 204 -192"
 "angle" "360"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 }
 // entity 1283
 {
@@ -79486,7 +79486,7 @@ brushDef
 // entity 1290
 {
 "classname" "misc_model"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 "angle" "135"
 "origin" "-1089 -738 -192"
 }
@@ -79572,7 +79572,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-337 -434 0"
 "angle" "230"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 }
 // entity 1303
 {
@@ -79998,7 +79998,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-225 200 -32"
 "angle" "135"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 }
 // entity 1359
 {

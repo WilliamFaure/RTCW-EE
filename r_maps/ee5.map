@@ -58735,7 +58735,7 @@ brushDef
 ( -2644 3148 1152 ) ( -2668 3148 1152 ) ( -2668 3252 1152 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/clip 134217728 0 0
 ( -2668 3148 1152 ) ( -2708 3148 1124 ) ( -2708 3252 1124 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/clip 134217728 0 0
 ( -2604 3252 1124 ) ( -2604 3148 1124 ) ( -2644 3148 1152 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/clip 134217728 0 0
-( -2604 3252 1124 ) ( -2612 3252 1124 ) ( -2604 3244 1124 ) ( ( 0.0625 0 -0 ) ( -0 0.0625 0 ) ) common/clip 134217728 0 0
+( -2616 3252 1124 ) ( -2620 3252 1124 ) ( -2616 3248 1124 ) ( ( 0.0625 0 -0 ) ( -0 0.0625 0 ) ) common/clip 134217728 0 0
 }
 }
 // brush 26
@@ -61877,7 +61877,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-2841 2638 1024"
 "angle" "135"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 }
 // entity 323
 {
@@ -62021,7 +62021,7 @@ brushDef
 // entity 341
 {
 "classname" "misc_model"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 "angle" "200"
 "origin" "-2877 3145 1024"
 }
@@ -62062,7 +62062,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-2907 2118 1024"
 "angle" "205"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 }
 // entity 347
 {
@@ -62172,7 +62172,7 @@ brushDef
 // entity 361
 {
 "classname" "misc_model"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 "angle" "225"
 "origin" "-2265 2910 1024"
 }
@@ -62611,7 +62611,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-2287 2388 1024"
 "angle" "225"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 }
 // entity 417
 {
@@ -62671,7 +62671,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-1815 1602 1024"
 "angle" "45"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 }
 // entity 425
 {
@@ -62799,7 +62799,7 @@ brushDef
 // entity 439
 {
 "classname" "misc_model"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 "angle" "315"
 "origin" "-719 1872 1024"
 }
@@ -67854,82 +67854,6 @@ brushDef
 }
 // entity 972
 {
-"classname" "ai_soldier"
-"head" "merc2"
-"origin" "-3136 464 1096"
-"spawnflags" "1"
-"targetname" "merc1"
-"ainame" "merc1"
-"angle" "90"
-"skin" "merc2/merc2"
-}
-// entity 973
-{
-"classname" "ai_soldier"
-"head" "merc2"
-"skin" "merc2/merc2"
-"angle" "360"
-"origin" "-3552 2720 1272"
-"spawnflags" "1"
-"ainame" "n7"
-"targetname" "n7"
-}
-// entity 974
-{
-"classname" "ai_soldier"
-"head" "merc2"
-"skin" "merc2/merc2"
-"angle" "180"
-"ainame" "nazi1bb"
-"targetname" "nazi1bb"
-"spawnflags" "1"
-"origin" "-1324 1328 1064"
-}
-// entity 975
-{
-"classname" "ai_soldier"
-"targetname" "n4"
-"ainame" "n4"
-"spawnflags" "1"
-"origin" "-3296 2032 1048"
-"angle" "90"
-"skin" "merc2/merc1"
-"head" "merc1"
-}
-// entity 976
-{
-"classname" "ai_soldier"
-"angle" "360"
-"origin" "-2464 3904 1080"
-"spawnflags" "1"
-"ainame" "n1"
-"targetname" "n1"
-"skin" "merc2/merc2"
-"head" "merc2"
-}
-// entity 977
-{
-"classname" "ai_soldier"
-"origin" "-2736 992 1048"
-"spawnflags" "1"
-"targetname" "nazi1a"
-"ainame" "nazi1a"
-"angle" "90"
-"head" "merc1"
-"skin" "merc2/merc1"
-}
-// entity 978
-{
-"classname" "ai_soldier"
-"targetname" "n2"
-"ainame" "n2"
-"spawnflags" "1"
-"origin" "-3392 3264 1048"
-"skin" "merc2/merc1"
-"head" "merc1"
-}
-// entity 979
-{
 "classname" "trigger_deathCheck"
 "target" "t913"
 "ainame" "n7"
@@ -67947,7 +67871,7 @@ brushDef
 }
 }
 }
-// entity 980
+// entity 973
 {
 "classname" "trigger_deathCheck"
 "targetname" "nazi3a_deathcheck"
@@ -67966,10 +67890,125 @@ brushDef
 }
 }
 }
-// entity 981
+// entity 974
 {
 "classname" "misc_model"
 "origin" "-2613 709 1040"
 "model" "models/mapobjects/toolshed/pickax.md3"
 "angle" "35"
+}
+// entity 975
+{
+"classname" "ai_soldier"
+"head" "merc2"
+"origin" "-3136 464 1096"
+"spawnflags" "1"
+"targetname" "merc1"
+"ainame" "merc1"
+"angle" "90"
+"skin" "merc2/merc2"
+}
+// entity 976
+{
+"classname" "ai_soldier"
+"head" "merc2"
+"skin" "merc2/merc2"
+"angle" "360"
+"origin" "-3552 2720 1272"
+"spawnflags" "1"
+"ainame" "n7"
+"targetname" "n7"
+}
+// entity 977
+{
+"classname" "ai_soldier"
+"head" "merc2"
+"skin" "merc2/merc2"
+"angle" "180"
+"ainame" "nazi1bb"
+"targetname" "nazi1bb"
+"spawnflags" "1"
+"origin" "-1324 1328 1064"
+}
+// entity 978
+{
+"classname" "ai_soldier"
+"targetname" "n4"
+"ainame" "n4"
+"spawnflags" "1"
+"origin" "-3296 2032 1048"
+"angle" "90"
+"skin" "merc2/merc1"
+"head" "merc1"
+}
+// entity 979
+{
+"classname" "ai_soldier"
+"angle" "360"
+"origin" "-2464 3904 1080"
+"spawnflags" "1"
+"ainame" "n1"
+"targetname" "n1"
+"skin" "merc2/merc2"
+"head" "merc2"
+}
+// entity 980
+{
+"classname" "ai_soldier"
+"origin" "-2736 992 1048"
+"spawnflags" "1"
+"targetname" "nazi1a"
+"ainame" "nazi1a"
+"angle" "90"
+"head" "merc1"
+"skin" "merc2/merc1"
+}
+// entity 981
+{
+"classname" "ai_soldier"
+"targetname" "n2"
+"ainame" "n2"
+"spawnflags" "1"
+"origin" "-3392 3264 1048"
+"skin" "merc2/merc1"
+"head" "merc1"
+}
+// entity 982
+{
+"classname" "ai_soldier"
+"origin" "-1792 3040 1048"
+"spawnflags" "1"
+"targetname" "nazi1cc"
+"ainame" "nazi1cc"
+"angle" "360"
+"skin" "merc2/merc1"
+"head" "merc1"
+}
+// entity 983
+{
+"classname" "ai_soldier"
+"head" "prologue4"
+"skin" "infantryss/prologue2"
+"angle" "180"
+"ainame" "nazi1c"
+"targetname" "nazi1c"
+"spawnflags" "1"
+"origin" "-1312 3040 920"
+}
+// entity 984
+{
+"classname" "ai_soldier"
+"angle" "360"
+"origin" "-2656 3200 152"
+"spawnflags" "1"
+"head" "prologue4"
+"skin" "infantryss/prologue1"
+"scriptname" "nazi4"
+"ainame" "nazi4"
+}
+// entity 985
+{
+"classname" "ai_marker"
+"origin" "-2656 3200 152"
+"targetname" "nazi4_spot1"
 }

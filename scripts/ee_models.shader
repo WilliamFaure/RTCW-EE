@@ -12,6 +12,11 @@ models/mapobjects/plants/flowers2
 	{
 		map models/mapobjects/plants/flowers1.tga
 		blendFunc blend
+		rgbGen vertex // identity
+	}
+	{
+		map $lightmap
+		blendFunc filter
 		rgbGen identity
 	}
 }
@@ -23,6 +28,12 @@ models/mapobjects/plants/pot_sq
 	surfaceparm nomarks
 	{
 		map models/mapobjects/plants/pot_sq.tga
+		rgbGen vertex
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
 	}
 }
 
@@ -95,16 +106,153 @@ models/mapobjects/vehicles/nrv_truckside4
 {
 	cull twosided
 	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
 		map models/mapobjects/vehicles/nrv_truckside4.tga
-		alphaFunc GE128
-		depthWrite
-	//	rgbGen vertex
-	//	rgbGen lightingdiffuse
+		blendfunc blend
+		rgbGen vertex
+	}
+	{
+		map $lightmap
+		blendFunc filter
 		rgbGen identity
 	}
 }
 
-models/mapobjects/vehicles/wagon/metal_m0x
+models/mapobjects/vehicles/nrv_truckside4_ld
+{
+	qer_editorimage models/mapobjects/vehicles/nrv_truckside4.tga
+	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
+		map models/mapobjects/vehicles/nrv_truckside4.tga
+		blendfunc blend
+		rgbGen lightingdiffuse
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/nrv_truckside4l
+{
+	cull twosided
+	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
+		map models/mapobjects/vehicles/nrv_truckside4.tga
+		blendfunc blend
+		rgbGen vertex
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/nrv_truckside4l_ld
+{
+	qer_editorimage models/mapobjects/vehicles/nrv_truckside4l.tga
+	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
+		map models/mapobjects/vehicles/nrv_truckside4l.tga
+		blendfunc blend
+		rgbGen lightingdiffuse
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/r_truckside2
+{
+	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
+		map models/mapobjects/vehicles/r_truckside2.tga
+		blendfunc blend
+		rgbGen vertex
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/r_truckside2_ld
+{
+	qer_editorimage models/mapobjects/vehicles/r_truckside2.tga
+	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
+		map models/mapobjects/vehicles/r_truckside2.tga
+		blendfunc blend
+		rgbGen lightingdiffuse
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/truckside2
+{
+	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
+		map models/mapobjects/vehicles/truckside2.tga
+		blendfunc blend
+		rgbGen vertex
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/truckside2_ld
+{
+	qer_editorimage models/mapobjects/vehicles/truckside2.tga
+	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
+		map models/mapobjects/vehicles/truckside2.tga
+		blendfunc blend
+		rgbGen lightingdiffuse
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/wagon/metal_m0x // wagon3.mdc
 {
 	{
 		map models/mapobjects/vehicles/wagon/metal_m05.tga
@@ -112,7 +260,7 @@ models/mapobjects/vehicles/wagon/metal_m0x
 	}
 }
 
-models/mapobjects/vehicles/wagon/wag_sidx
+models/mapobjects/vehicles/wagon/wag_sidx // wagon3.mdc
 {
 	{
 		map models/mapobjects/vehicles/wagon/wag_side.tga
@@ -120,7 +268,7 @@ models/mapobjects/vehicles/wagon/wag_sidx
 	}
 }
 
-models/mapobjects/vehicles/wagon/wag_whx
+models/mapobjects/vehicles/wagon/wag_whx // wagon3.mdc
 {
 	cull twosided
 	{
@@ -312,24 +460,46 @@ models/mapobjects/egypt_colossus_sd/light_bulb_glass
 	}
 }
 
-models/mapobjects/vehicles/wagon/metal_m05
+models/mapobjects/vehicles/wagon/metal_m05 // wagon2.md3
 {
+	surfaceparm metalsteps
+	{
+		map models/mapobjects/vehicles/wagon/metal_m05.tga
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/wagon/metal_m05_vtx // wagon*.obj
+{
+	qer_editorimage models/mapobjects/vehicles/wagon/metal_m05.tga
+	
 	q3map_clipmodel
 	
 	surfaceparm metalsteps
 	{
 		map models/mapobjects/vehicles/wagon/metal_m05.tga
-		rgbGen lightingdiffuse // rgbGen vertex
+		rgbGen vertex
 	}
 }
 
-models/mapobjects/vehicles/wagon/wag_wood
+models/mapobjects/vehicles/wagon/wag_wood // wagon2.md3
 {
+	surfaceparm woodsteps
+	{
+		map models/mapobjects/vehicles/wagon/wag_wood.tga
+		rgbGen lightingdiffuse
+	}
+}
+
+models/mapobjects/vehicles/wagon/wag_wood_vtx // wagon*.obj
+{
+	qer_editorimage models/mapobjects/vehicles/wagon/wag_wood.tga
+	
 	q3map_clipmodel
 	
 	surfaceparm woodsteps
 	{
 		map models/mapobjects/vehicles/wagon/wag_wood.tga
-		rgbGen lightingdiffuse // rgbGen vertex
+		rgbGen vertex
 	}
 }

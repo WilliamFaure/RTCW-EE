@@ -64094,7 +64094,7 @@ brushDef
 // entity 369
 {
 "classname" "misc_model"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 "angle" "315"
 "origin" "2547 1914 56"
 }
@@ -65729,7 +65729,7 @@ brushDef
 "classname" "misc_model"
 "origin" "-225 -1401 12"
 "angle" "45"
-"model" "models/mapobjects/lamps/desklamp.obj"
+"model" "models/mapobjects/lamps/desklamp.md3"
 }
 // entity 554
 {

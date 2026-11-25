@@ -62930,7 +62930,7 @@ brushDef
 // entity 1101
 {
 "classname" "misc_model"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 "angle" "225"
 "origin" "968 223 -32"
 }
@@ -68409,17 +68409,6 @@ brushDef
 }
 // entity 1448
 {
-"classname" "ai_soldier"
-"head" "prologue2"
-"skin" "infantryss/prologue1"
-"origin" "160 320 152"
-"ainame" "nazi4b"
-"targetname" "nazi4b"
-"spawnflags" "1"
-"angle" "90"
-}
-// entity 1449
-{
 "classname" "ai_trigger"
 "target" "checkpoint"
 "ainame" "player"
@@ -68436,228 +68425,14 @@ brushDef
 }
 }
 }
-// entity 1450
+// entity 1449
 {
 "classname" "misc_model"
 "origin" "3064 320 -224"
 "model" "models/mapobjects/vehicles/m109_100%.md3"
 "angle" "80"
 }
-// entity 1451
-{
-"classname" "target_relay"
-"targetname" "kill_leet"
-"target" "t910"
-"origin" "-1712 528 120"
-}
-// entity 1452
-{
-"classname" "target_kill"
-"origin" "-1688 552 120"
-"targetname" "t910"
-"target" "leet1"
-}
-// entity 1453
-{
-"classname" "target_kill"
-"origin" "-1688 504 120"
-"targetname" "t910"
-"target" "t911"
-}
-// entity 1454
-{
-"classname" "ai_eliteguard"
-"head" "desert2"
-"skin" "eliteguard/desert"
-"angle" "180"
-"origin" "-1560 544 24"
-"targetname" "leet1"
-"ainame" "leet1"
-"spawnflags" "1"
-}
-// entity 1455
-{
-"classname" "ai_eliteguard"
-"head" "desert4"
-"skin" "eliteguard/desert"
-"angle" "180"
-"origin" "-1600 480 24"
-"ainame" "leet2"
-"spawnflags" "1"
-"targetname" "t911"
-}
-// entity 1456
-{
-"classname" "ai_eliteguard"
-"spawnflags" "1"
-"ainame" "nazi4c"
-"targetname" "nazi4c"
-"origin" "1040 624 -16"
-"head" "desert4"
-"skin" "eliteguard/desert"
-"angle" "180"
-}
-// entity 1457
-{
-"classname" "ai_eliteguard"
-"spawnflags" "1"
-"ainame" "nazi4d"
-"targetname" "nazi4d"
-"origin" "1064 440 -16"
-"skin" "eliteguard/desert"
-"head" "desert2"
-"angle" "180"
-}
-// entity 1458
-{
-"classname" "ai_eliteguard"
-"targetname" "nazi5a"
-"spawnflags" "1"
-"ainame" "nazi5a"
-"angle" "270"
-"origin" "1552 656 -168"
-"skin" "eliteguard/desert"
-"head" "desert5"
-}
-// entity 1459
-{
-"classname" "ai_soldier"
-"targetname" "nazi3b"
-"ainame" "nazi3b"
-"spawnflags" "1"
-"angle" "90"
-"origin" "-1120 1104 248"
-"head" "red"
-"skin" "merc/red"
-}
-// entity 1460
-{
-"classname" "ai_soldier"
-"ainame" "nazi3c"
-"targetname" "nazi3c"
-"spawnflags" "1"
-"origin" "-2184 944 248"
-"angle" "360"
-"skin" "merc/black"
-"head" "black"
-}
-// entity 1461
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"spawnflags" "1"
-"origin" "776 128 88"
-"angle" "135"
-"ainame" "zombie4c"
-"targetname" "zombie4c"
-"aiteam" "0"
-}
-// entity 1462
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"origin" "-1856 592 24"
-"ainame" "zombie1bb"
-"targetname" "zombie1bb"
-}
-// entity 1463
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"origin" "-1952 480 24"
-"ainame" "zombie1b"
-"targetname" "zombie1b"
-}
-// entity 1464
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"origin" "-904 512 -104"
-"targetname" "zombie2a"
-"ainame" "zombie2a"
-"spawnflags" "1"
-}
-// entity 1465
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"angle" "270"
-"origin" "-384 24 -104"
-"targetname" "zombie2b"
-"ainame" "zombie2b"
-"spawnflags" "1"
-}
-// entity 1466
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"ainame" "zombie3a"
-"targetname" "zombie3a"
-"spawnflags" "1"
-"origin" "-2272 704 248"
-}
-// entity 1467
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"ainame" "zombie3b"
-"targetname" "zombie3b"
-"spawnflags" "1"
-"origin" "-2272 320 248"
-}
-// entity 1468
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"targetname" "zombie2c"
-"ainame" "zombie2c"
-"spawnflags" "1"
-"angle" "270"
-"origin" "-384 40 56"
-}
-// entity 1469
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"targetname" "zombie4a"
-"ainame" "zombie4a"
-"spawnflags" "1"
-"origin" "896 896 88"
-"angle" "180"
-"aiteam" "0"
-}
-// entity 1470
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"angle" "90"
-"origin" "-2064 1168 -40"
-"targetname" "zombie1a"
-"ainame" "zombie1a"
-"spawnflags" "1"
-}
-// entity 1471
-{
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"angle" "180"
-"spawnflags" "1"
-"ainame" "zombie4aa"
-"targetname" "zombie4aa"
-"origin" "-704 544 216"
-}
-// entity 1472
+// entity 1450
 {
 "classname" "trigger_deathCheck"
 "targetname" "nazi2a_deathcheck"
@@ -68675,4 +68450,240 @@ brushDef
 ( -352 480 272 ) ( -352 448 272 ) ( -416 448 272 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/trigger 134217728 0 0
 }
 }
+}
+// entity 1451
+{
+"classname" "ai_eliteguard"
+"head" "desert2"
+"skin" "eliteguard/desert"
+"angle" "180"
+"origin" "-1560 544 24"
+"targetname" "leet1"
+"ainame" "leet1"
+"spawnflags" "1"
+}
+// entity 1452
+{
+"classname" "ai_eliteguard"
+"head" "desert4"
+"skin" "eliteguard/desert"
+"angle" "180"
+"origin" "-1600 480 24"
+"ainame" "leet2"
+"spawnflags" "1"
+"targetname" "t911"
+}
+// entity 1453
+{
+"classname" "ai_eliteguard"
+"spawnflags" "1"
+"ainame" "nazi4c"
+"targetname" "nazi4c"
+"origin" "1040 624 -16"
+"head" "desert4"
+"skin" "eliteguard/desert"
+"angle" "180"
+}
+// entity 1454
+{
+"classname" "ai_eliteguard"
+"spawnflags" "1"
+"ainame" "nazi4d"
+"targetname" "nazi4d"
+"origin" "1064 440 -16"
+"skin" "eliteguard/desert"
+"head" "desert2"
+"angle" "180"
+}
+// entity 1455
+{
+"classname" "ai_eliteguard"
+"targetname" "nazi5a"
+"spawnflags" "1"
+"ainame" "nazi5a"
+"angle" "270"
+"origin" "1552 656 -168"
+"skin" "eliteguard/desert"
+"head" "desert5"
+}
+// entity 1456
+{
+"classname" "ai_eliteguard"
+"ainame" "nazi5b"
+"targetname" "nazi5b"
+"skin" "eliteguard/desert"
+"head" "desert6"
+"angle" "90"
+"origin" "1552 368 -168"
+"spawnflags" "1"
+}
+// entity 1457
+{
+"classname" "ai_soldier"
+"targetname" "nazi3b"
+"ainame" "nazi3b"
+"spawnflags" "1"
+"angle" "90"
+"origin" "-1120 1104 248"
+"head" "red"
+"skin" "merc/red"
+}
+// entity 1458
+{
+"classname" "ai_soldier"
+"ainame" "nazi3c"
+"targetname" "nazi3c"
+"spawnflags" "1"
+"origin" "-2184 944 248"
+"angle" "360"
+"skin" "merc/black"
+"head" "black"
+}
+// entity 1459
+{
+"classname" "ai_soldier"
+"ainame" "nazi4b"
+"targetname" "nazi4b"
+"spawnflags" "1"
+"origin" "160 352 152"
+"angle" "90"
+"skin" "infantryss/prologue1"
+"head" "prologue2"
+}
+// entity 1460
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt5"
+"head" "crypt5"
+"spawnflags" "1"
+"origin" "776 128 88"
+"angle" "135"
+"ainame" "zombie4c"
+"targetname" "zombie4c"
+"aiteam" "0"
+}
+// entity 1461
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt3"
+"head" "crypt3"
+"origin" "-1856 592 24"
+"ainame" "zombie1bb"
+"targetname" "zombie1bb"
+}
+// entity 1462
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt5"
+"head" "crypt5"
+"origin" "-1952 480 24"
+"ainame" "zombie1b"
+"targetname" "zombie1b"
+}
+// entity 1463
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt3"
+"head" "crypt3"
+"origin" "-904 512 -104"
+"targetname" "zombie2a"
+"ainame" "zombie2a"
+"spawnflags" "1"
+}
+// entity 1464
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt5"
+"head" "crypt5"
+"angle" "270"
+"origin" "-384 24 -104"
+"targetname" "zombie2b"
+"ainame" "zombie2b"
+"spawnflags" "1"
+}
+// entity 1465
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt3"
+"head" "crypt3"
+"ainame" "zombie3a"
+"targetname" "zombie3a"
+"spawnflags" "1"
+"origin" "-2272 704 248"
+}
+// entity 1466
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt5"
+"head" "crypt5"
+"ainame" "zombie3b"
+"targetname" "zombie3b"
+"spawnflags" "1"
+"origin" "-2272 320 248"
+}
+// entity 1467
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt3"
+"head" "crypt3"
+"targetname" "zombie2c"
+"ainame" "zombie2c"
+"spawnflags" "1"
+"angle" "270"
+"origin" "-384 40 56"
+}
+// entity 1468
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt5"
+"head" "crypt5"
+"targetname" "zombie4a"
+"ainame" "zombie4a"
+"spawnflags" "1"
+"origin" "896 896 88"
+"angle" "180"
+"aiteam" "0"
+}
+// entity 1469
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt3"
+"head" "crypt3"
+"angle" "90"
+"origin" "-2064 1168 -40"
+"targetname" "zombie1a"
+"ainame" "zombie1a"
+"spawnflags" "1"
+}
+// entity 1470
+{
+"classname" "ai_zombie"
+"skin" "zombie/crypt5"
+"head" "crypt5"
+"angle" "180"
+"spawnflags" "1"
+"ainame" "zombie4aa"
+"targetname" "zombie4aa"
+"origin" "-704 544 216"
+}
+// entity 1471
+{
+"classname" "target_relay"
+"targetname" "kill_leet"
+"target" "t910"
+"origin" "-1712 528 120"
+}
+// entity 1472
+{
+"classname" "target_kill"
+"origin" "-1688 552 120"
+"targetname" "t910"
+"target" "leet1"
+}
+// entity 1473
+{
+"classname" "target_kill"
+"origin" "-1688 504 120"
+"targetname" "t910"
+"target" "t911"
 }

@@ -3,7 +3,7 @@
 // entity 0
 {
 "classname" "worldspawn"
-"_color" "1 1 1"
+"_color" "1.0 1.0 1.0"
 "ambient" "10"
 // brush 0
 {
@@ -63159,7 +63159,7 @@ brushDef
 // entity 1091
 {
 "classname" "misc_model"
-"model" "models/mapobjects/light/worklamp.obj"
+"model" "models/mapobjects/light/worklamp.md3"
 "angle" "225"
 "origin" "968 223 -32"
 }
@@ -68264,17 +68264,6 @@ brushDef
 }
 // entity 1420
 {
-"classname" "ai_soldier"
-"head" "prologue2"
-"skin" "infantryss/prologue1"
-"origin" "160 320 152"
-"ainame" "nazi4b"
-"targetname" "nazi4b"
-"spawnflags" "1"
-"angle" "90"
-}
-// entity 1421
-{
 "classname" "ai_trigger"
 "target" "checkpoint"
 "ainame" "player"
@@ -68291,7 +68280,7 @@ brushDef
 }
 }
 }
-// entity 1422
+// entity 1421
 {
 "classname" "script_mover"
 "scriptname" "gate1"
@@ -68901,7 +68890,7 @@ brushDef
 }
 }
 }
-// entity 1423
+// entity 1422
 {
 "classname" "script_mover"
 "targetname" "gate2"
@@ -69511,7 +69500,7 @@ brushDef
 }
 }
 }
-// entity 1424
+// entity 1423
 {
 "classname" "func_static"
 "targetname" "t1238"
@@ -69528,7 +69517,7 @@ brushDef
 }
 }
 }
-// entity 1425
+// entity 1424
 {
 "classname" "func_explosive"
 "mass" "25.5"
@@ -69549,7 +69538,7 @@ brushDef
 }
 }
 }
-// entity 1426
+// entity 1425
 {
 "classname" "func_explosive"
 "mass" "600"
@@ -69606,7 +69595,7 @@ brushDef
 }
 }
 }
-// entity 1427
+// entity 1426
 {
 "classname" "func_invisible_user"
 "offnoise" "sound/movers/doors/door2_locked.wav"
@@ -69626,7 +69615,7 @@ brushDef
 }
 }
 }
-// entity 1428
+// entity 1427
 {
 "classname" "func_button"
 "angle" "270"
@@ -69645,7 +69634,7 @@ brushDef
 }
 }
 }
-// entity 1429
+// entity 1428
 {
 "classname" "func_button"
 "angle" "270"
@@ -69664,7 +69653,7 @@ brushDef
 }
 }
 }
-// entity 1430
+// entity 1429
 {
 "classname" "func_button"
 "angle" "270"
@@ -69683,7 +69672,7 @@ brushDef
 }
 }
 }
-// entity 1431
+// entity 1430
 {
 "classname" "func_button"
 "angle" "270"
@@ -69702,7 +69691,7 @@ brushDef
 }
 }
 }
-// entity 1432
+// entity 1431
 {
 "classname" "target_delay"
 "origin" "-1352 994 392"
@@ -69710,7 +69699,7 @@ brushDef
 "target" "t3"
 "targetname" "stop_fire"
 }
-// entity 1433
+// entity 1432
 {
 "classname" "target_script_trigger"
 "target" "secret_c"
@@ -69718,13 +69707,13 @@ brushDef
 "targetname" "t1235"
 "origin" "-1332 924 288"
 }
-// entity 1434
+// entity 1433
 {
 "classname" "item_treasure"
 "model" "models/mapobjects/egypt_colossus_sd/cat_gold.md3"
 "origin" "-1354 1072 208"
 }
-// entity 1435
+// entity 1434
 {
 "classname" "target_script_trigger"
 "targetname" "t1234"
@@ -69732,7 +69721,7 @@ brushDef
 "target" "secret_a"
 "origin" "-1304 924 288"
 }
-// entity 1436
+// entity 1435
 {
 "classname" "script_mover"
 "scriptname" "block8"
@@ -69763,7 +69752,7 @@ brushDef
 }
 }
 }
-// entity 1437
+// entity 1436
 {
 "classname" "script_mover"
 "spawnflags" "2"
@@ -69794,7 +69783,7 @@ brushDef
 }
 }
 }
-// entity 1438
+// entity 1437
 {
 "classname" "script_mover"
 "scriptname" "block5"
@@ -69825,7 +69814,7 @@ brushDef
 }
 }
 }
-// entity 1439
+// entity 1438
 {
 "classname" "script_mover"
 "scriptname" "block4"
@@ -69856,7 +69845,7 @@ brushDef
 }
 }
 }
-// entity 1440
+// entity 1439
 {
 "classname" "script_mover"
 "scriptname" "block3"
@@ -69887,7 +69876,7 @@ brushDef
 }
 }
 }
-// entity 1441
+// entity 1440
 {
 "classname" "script_mover"
 "scriptname" "block2"
@@ -69918,7 +69907,7 @@ brushDef
 }
 }
 }
-// entity 1442
+// entity 1441
 {
 "classname" "script_mover"
 "targetname" "block1"
@@ -69949,7 +69938,7 @@ brushDef
 }
 }
 }
-// entity 1443
+// entity 1442
 {
 "classname" "target_rumble"
 "targetname" "t1233"
@@ -69961,14 +69950,14 @@ brushDef
 "spawnflags" "1"
 "startnoise" "sound/scenaric/ee/low_rumble.wav"
 }
-// entity 1444
+// entity 1443
 {
 "classname" "target_relay"
 "target" "t1233"
 "targetname" "trap_rumble"
 "origin" "-1264 1000 392"
 }
-// entity 1445
+// entity 1444
 {
 "classname" "trigger_hurt"
 "life" "5"
@@ -69988,25 +69977,25 @@ brushDef
 }
 }
 }
-// entity 1446
+// entity 1445
 {
 "classname" "path_corner"
 "origin" "-1222 960 386"
 "targetname" "gate1_up"
 }
-// entity 1447
+// entity 1446
 {
 "classname" "path_corner"
 "origin" "-1222 960 232"
 "targetname" "gate1_down"
 }
-// entity 1448
+// entity 1447
 {
 "classname" "info_notnull"
 "targetname" "t2"
 "origin" "-1360 958 324"
 }
-// entity 1449
+// entity 1448
 {
 "classname" "props_flamethrower"
 "targetname" "t3"
@@ -70014,20 +70003,20 @@ brushDef
 "target" "t2"
 "duration" "10"
 }
-// entity 1450
+// entity 1449
 {
 "classname" "target_relay"
 "target" "stop_fire"
 "targetname" "fireon"
 "origin" "-1374 994 392"
 }
-// entity 1451
+// entity 1450
 {
 "classname" "info_notnull"
 "targetname" "t1"
 "origin" "-1448 958 324"
 }
-// entity 1452
+// entity 1451
 {
 "classname" "props_flamethrower"
 "origin" "-1448 958 384"
@@ -70035,13 +70024,13 @@ brushDef
 "duration" "10"
 "targetname" "t3"
 }
-// entity 1453
+// entity 1452
 {
 "classname" "info_notnull"
 "targetname" "t1229"
 "origin" "-1272 958 316"
 }
-// entity 1454
+// entity 1453
 {
 "classname" "props_flamethrower"
 "origin" "-1272 958 384"
@@ -70049,25 +70038,25 @@ brushDef
 "duration" "10"
 "targetname" "t3"
 }
-// entity 1455
+// entity 1454
 {
 "classname" "path_corner"
 "targetname" "gate2_up"
 "origin" "-1496 960 386"
 }
-// entity 1456
+// entity 1455
 {
 "classname" "path_corner"
 "targetname" "gate2_down"
 "origin" "-1496 960 232"
 }
-// entity 1457
+// entity 1456
 {
 "classname" "path_corner"
 "targetname" "secret_lift_up"
 "origin" "-1354 1072 248"
 }
-// entity 1458
+// entity 1457
 {
 "classname" "target_script_trigger"
 "target" "secret_d"
@@ -70075,7 +70064,7 @@ brushDef
 "targetname" "t1236"
 "origin" "-1362 924 288"
 }
-// entity 1459
+// entity 1458
 {
 "classname" "target_script_trigger"
 "target" "secret_b"
@@ -70083,7 +70072,7 @@ brushDef
 "targetname" "t1237"
 "origin" "-1392 924 288"
 }
-// entity 1460
+// entity 1459
 {
 "classname" "script_mover"
 "spawnflags" "2"
@@ -70114,7 +70103,7 @@ brushDef
 }
 }
 }
-// entity 1461
+// entity 1460
 {
 "classname" "script_mover"
 "scriptname" "block7"
@@ -70145,45 +70134,45 @@ brushDef
 }
 }
 }
-// entity 1462
+// entity 1461
 {
 "classname" "target_kill"
 "origin" "-1376 958 324"
 "target" "fire_secret_hint"
 "targetname" "fire_secret_hint_kill"
 }
-// entity 1463
+// entity 1462
 {
 "classname" "target_kill"
 "origin" "-1344 958 324"
 "target" "stop_fire"
 "targetname" "stop_fire_kill"
 }
-// entity 1464
+// entity 1463
 {
 "classname" "target_relay"
 "origin" "-1376 958 356"
 "target" "fire_secret_hint_kill"
 "targetname" "fire_secret_hint_kill_relay"
 }
-// entity 1465
+// entity 1464
 {
 "classname" "target_relay"
 "origin" "-1344 958 356"
 "target" "stop_fire_kill"
 "targetname" "stop_fire_kill_relay"
 }
-// entity 1466
+// entity 1465
 {
 "classname" "item_treasure"
 "origin" "-1080 -112 -136"
 }
-// entity 1467
+// entity 1466
 {
 "classname" "item_treasure"
 "origin" "-1032 -112 -136"
 }
-// entity 1468
+// entity 1467
 {
 "classname" "misc_model"
 "origin" "-864.25 -248.5 -128"
@@ -70191,7 +70180,44 @@ brushDef
 "angle" "90"
 "modelscale_vec" "1 -1 1"
 }
+// entity 1468
+{
+"classname" "misc_model"
+"origin" "-1245.85 -248.5 -128"
+"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
+"angle" "90"
+}
 // entity 1469
+{
+"classname" "misc_model"
+"origin" "-1079.75 577.05 96"
+"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
+"angle" "180"
+"modelscale" "0.5"
+}
+// entity 1470
+{
+"classname" "misc_model"
+"origin" "-1079.75 451.875 96"
+"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
+"angle" "180"
+"modelscale_vec" "0.5 -0.5 0.5"
+}
+// entity 1471
+{
+"classname" "misc_model"
+"origin" "-1032.25 450.92 144"
+"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
+"modelscale" "0.5"
+}
+// entity 1472
+{
+"classname" "misc_model"
+"origin" "-1032.25 572.13 144"
+"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
+"modelscale_vec" "0.5 -0.5 0.5"
+}
+// entity 1473
 {
 "classname" "target_speaker"
 "origin" "-896 -189 114"
@@ -70199,7 +70225,7 @@ brushDef
 "spawnflags" "1"
 "angle" "180"
 }
-// entity 1470
+// entity 1474
 {
 "classname" "light"
 "fade" ".25"
@@ -70207,7 +70233,7 @@ brushDef
 "_color" "1.000000 0.686275 0.454902"
 "origin" "-896 -189 106"
 }
-// entity 1471
+// entity 1475
 {
 "classname" "target_speaker"
 "origin" "-1214 -187 114"
@@ -70215,7 +70241,7 @@ brushDef
 "spawnflags" "1"
 "angle" "180"
 }
-// entity 1472
+// entity 1476
 {
 "classname" "light"
 "fade" ".25"
@@ -70223,7 +70249,7 @@ brushDef
 "_color" "1.000000 0.686275 0.454902"
 "origin" "-1214 -187 106"
 }
-// entity 1473
+// entity 1477
 {
 "classname" "target_speaker"
 "origin" "-1118 592 224"
@@ -70231,7 +70257,7 @@ brushDef
 "spawnflags" "1"
 "angle" "-90"
 }
-// entity 1474
+// entity 1478
 {
 "classname" "light"
 "fade" ".25"
@@ -70239,7 +70265,7 @@ brushDef
 "_color" "1.000000 0.686275 0.454902"
 "origin" "-1118 592 216"
 }
-// entity 1475
+// entity 1479
 {
 "classname" "target_speaker"
 "origin" "-1118 436 224"
@@ -70247,7 +70273,7 @@ brushDef
 "spawnflags" "1"
 "angle" "-90"
 }
-// entity 1476
+// entity 1480
 {
 "classname" "light"
 "fade" ".25"
@@ -70255,7 +70281,7 @@ brushDef
 "_color" "1.000000 0.686275 0.454902"
 "origin" "-1118 436 216"
 }
-// entity 1477
+// entity 1481
 {
 "classname" "target_speaker"
 "origin" "-994 434 280"
@@ -70263,7 +70289,7 @@ brushDef
 "spawnflags" "1"
 "angle" "90"
 }
-// entity 1478
+// entity 1482
 {
 "classname" "light"
 "fade" ".25"
@@ -70271,7 +70297,7 @@ brushDef
 "_color" "1.000000 0.686275 0.454902"
 "origin" "-994 434 272"
 }
-// entity 1479
+// entity 1483
 {
 "classname" "target_speaker"
 "origin" "-994 588 280"
@@ -70279,7 +70305,7 @@ brushDef
 "spawnflags" "1"
 "angle" "90"
 }
-// entity 1480
+// entity 1484
 {
 "classname" "light"
 "fade" ".25"
@@ -70287,12 +70313,12 @@ brushDef
 "_color" "1.000000 0.686275 0.454902"
 "origin" "-994 588 272"
 }
-// entity 1481
+// entity 1485
 {
 "classname" "item_health"
 "origin" "-1280 8 -112"
 }
-// entity 1482
+// entity 1486
 {
 "classname" "item_clipboard"
 "origin" "-1756 764 40"
@@ -70300,54 +70326,54 @@ brushDef
 "popup" "clip_ee7_1"
 "spawnflags" "4"
 }
-// entity 1483
+// entity 1487
 {
 "classname" "ammo_9mm"
 "origin" "834 294 14"
 "angle" "135"
 }
-// entity 1484
+// entity 1488
 {
 "classname" "ammo_9mm_large"
 "origin" "176 512 144"
 "angle" "200"
 }
-// entity 1485
+// entity 1489
 {
 "classname" "item_health"
 "origin" "1708 564 -132"
 "angle" "130"
 }
-// entity 1486
+// entity 1490
 {
 "classname" "item_health"
 "origin" "722 648 88"
 "angle" "220"
 }
-// entity 1487
+// entity 1491
 {
 "classname" "ammo_9mm_large"
 "angle" "40"
 "origin" "-1820 720 128"
 }
-// entity 1488
+// entity 1492
 {
 "classname" "item_health"
 "angle" "270"
 "origin" "-2686 1096 48"
 }
-// entity 1489
+// entity 1493
 {
 "classname" "item_health_large"
 "origin" "-2152 1000 240"
 }
-// entity 1490
+// entity 1494
 {
 "classname" "item_health"
 "angle" "90"
 "origin" "882 292 14"
 }
-// entity 1491
+// entity 1495
 {
 "classname" "item_treasure"
 "model" "models/mapobjects/egypt_colossus_sd/king_tut.md3"
@@ -70355,7 +70381,7 @@ brushDef
 "angle" "270"
 "origin" "-2576 992 56"
 }
-// entity 1492
+// entity 1496
 {
 "classname" "light"
 "spawnflags" "1"
@@ -70363,228 +70389,14 @@ brushDef
 "origin" "-1156 512 180"
 "_color" "1.000000 0.686275 0.454902"
 }
-// entity 1493
+// entity 1497
 {
 "classname" "misc_model"
 "origin" "3064 320 -224"
 "model" "models/mapobjects/vehicles/m109_100%.md3"
 "angle" "80"
 }
-// entity 1494
-{
-"classname" "target_relay"
-"targetname" "kill_leet"
-"target" "t910"
-"origin" "-1712 528 120"
-}
-// entity 1495
-{
-"classname" "target_kill"
-"origin" "-1688 552 120"
-"targetname" "t910"
-"target" "leet1"
-}
-// entity 1496
-{
-"classname" "target_kill"
-"origin" "-1688 504 120"
-"targetname" "t910"
-"target" "t911"
-}
-// entity 1497
-{
-"classname" "ai_eliteguard"
-"head" "desert2"
-"skin" "eliteguard/desert1"
-"angle" "180"
-"origin" "-1560 544 24"
-"targetname" "leet1"
-"ainame" "leet1"
-"spawnflags" "1"
-}
 // entity 1498
-{
-"classname" "ai_eliteguard"
-"head" "desert4"
-"skin" "eliteguard/desert1"
-"angle" "180"
-"origin" "-1600 480 24"
-"ainame" "leet2"
-"spawnflags" "1"
-"targetname" "t911"
-}
-// entity 1499
-{
-"classname" "ai_eliteguard"
-"spawnflags" "1"
-"ainame" "nazi4c"
-"targetname" "nazi4c"
-"origin" "1040 624 -16"
-"head" "desert4"
-"skin" "eliteguard/desert1"
-"angle" "180"
-}
-// entity 1500
-{
-"classname" "ai_eliteguard"
-"spawnflags" "1"
-"ainame" "nazi4d"
-"targetname" "nazi4d"
-"origin" "1064 440 -16"
-"skin" "eliteguard/desert1"
-"head" "desert2"
-"angle" "180"
-}
-// entity 1501
-{
-"classname" "ai_eliteguard"
-"targetname" "nazi5a"
-"spawnflags" "1"
-"ainame" "nazi5a"
-"angle" "270"
-"origin" "1552 656 -168"
-"skin" "eliteguard/desert1"
-"head" "desert5"
-}
-// entity 1502
-{
-"classname" "ai_soldier"
-"targetname" "nazi3b"
-"ainame" "nazi3b"
-"spawnflags" "1"
-"angle" "90"
-"origin" "-1120 1104 248"
-"head" "merc2"
-"skin" "merc2/merc2"
-}
-// entity 1503
-{
-"classname" "ai_soldier"
-"ainame" "nazi3c"
-"targetname" "nazi3c"
-"spawnflags" "1"
-"origin" "-2184 944 248"
-"angle" "360"
-"skin" "merc2/merc1"
-"head" "merc1"
-}
-// entity 1504
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy1"
-"head" "mummy1"
-"spawnflags" "1"
-"origin" "776 128 88"
-"angle" "135"
-"ainame" "zombie4c"
-"targetname" "zombie4c"
-"aiteam" "0"
-}
-// entity 1505
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy2"
-"head" "mummy1"
-"origin" "-1856 592 24"
-"ainame" "zombie1bb"
-"targetname" "zombie1bb"
-}
-// entity 1506
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy2"
-"head" "mummy1"
-"origin" "-1952 480 24"
-"ainame" "zombie1b"
-"targetname" "zombie1b"
-}
-// entity 1507
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy1"
-"head" "mummy1"
-"origin" "-904 512 -104"
-"targetname" "zombie2a"
-"ainame" "zombie2a"
-"spawnflags" "1"
-}
-// entity 1508
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy1"
-"head" "mummy1"
-"angle" "270"
-"origin" "-384 24 -104"
-"targetname" "zombie2b"
-"ainame" "zombie2b"
-"spawnflags" "1"
-}
-// entity 1509
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy2"
-"head" "mummy1"
-"ainame" "zombie3a"
-"targetname" "zombie3a"
-"spawnflags" "1"
-"origin" "-2272 704 248"
-}
-// entity 1510
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy2"
-"head" "mummy1"
-"ainame" "zombie3b"
-"targetname" "zombie3b"
-"spawnflags" "1"
-"origin" "-2272 320 248"
-}
-// entity 1511
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy2"
-"head" "mummy1"
-"targetname" "zombie2c"
-"ainame" "zombie2c"
-"spawnflags" "1"
-"angle" "270"
-"origin" "-384 40 56"
-}
-// entity 1512
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy1"
-"head" "mummy1"
-"targetname" "zombie4a"
-"ainame" "zombie4a"
-"spawnflags" "1"
-"origin" "896 896 88"
-"angle" "180"
-"aiteam" "0"
-}
-// entity 1513
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy2"
-"head" "mummy1"
-"angle" "90"
-"origin" "-2064 1168 -40"
-"targetname" "zombie1a"
-"ainame" "zombie1a"
-"spawnflags" "1"
-}
-// entity 1514
-{
-"classname" "ai_zombie"
-"skin" "zombie/mummy2"
-"head" "mummy1"
-"angle" "180"
-"spawnflags" "1"
-"ainame" "zombie4aa"
-"targetname" "zombie4aa"
-"origin" "-704 544 216"
-}
-// entity 1515
 {
 "classname" "trigger_deathCheck"
 "targetname" "nazi2a_deathcheck"
@@ -70603,82 +70415,281 @@ brushDef
 }
 }
 }
-// entity 1516
-{
-"classname" "misc_model"
-"origin" "-1245.85 -248.5 -128"
-"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
-"angle" "90"
-}
-// entity 1517
-{
-"classname" "misc_model"
-"origin" "-1079.75 577.05 96"
-"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
-"angle" "180"
-"modelscale" "0.5"
-}
-// entity 1518
-{
-"classname" "misc_model"
-"origin" "-1079.75 451.875 96"
-"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
-"angle" "180"
-"modelscale_vec" "0.5 -0.5 0.5"
-}
-// entity 1519
-{
-"classname" "misc_model"
-"origin" "-1032.25 450.92 144"
-"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
-"modelscale" "0.5"
-}
-// entity 1520
-{
-"classname" "misc_model"
-"origin" "-1032.25 572.13 144"
-"model" "models/mapobjects/egypt_colossus_sd/anubis.obj"
-"modelscale_vec" "0.5 -0.5 0.5"
-}
-// entity 1521
+// entity 1499
 {
 "classname" "corona"
 "noise" "ee7_floor_torch"
 "_color" "1.000000 1.000000 0.430000"
 "origin" "-896.125 -201.25 103"
 }
-// entity 1522
+// entity 1500
 {
 "classname" "corona"
 "noise" "ee7_floor_torch"
 "origin" "-1214 -201.25 103"
 "_color" "1.000000 1.000000 0.430000"
 }
-// entity 1523
+// entity 1501
 {
 "classname" "corona"
 "noise" "ee7_floor_torch"
 "_color" "1.000000 1.000000 0.430000"
 "origin" "-1103.36 435.875 213"
 }
-// entity 1524
+// entity 1502
 {
 "classname" "corona"
 "noise" "ee7_floor_torch"
 "origin" "-1103.36 593 213"
 "_color" "1.000000 1.000000 0.430000"
 }
-// entity 1525
+// entity 1503
 {
 "classname" "corona"
 "noise" "ee7_floor_torch"
 "_color" "1.000000 1.000000 0.430000"
 "origin" "-1008.64 588.125 269"
 }
-// entity 1526
+// entity 1504
 {
 "classname" "corona"
 "noise" "ee7_floor_torch"
 "origin" "-1008.64 435 269"
 "_color" "1.000000 1.000000 0.430000"
+}
+// entity 1505
+{
+"classname" "ai_eliteguard"
+"head" "desert2"
+"skin" "eliteguard/desert1"
+"angle" "180"
+"origin" "-1560 544 24"
+"targetname" "leet1"
+"ainame" "leet1"
+"spawnflags" "1"
+}
+// entity 1506
+{
+"classname" "ai_eliteguard"
+"head" "desert4"
+"skin" "eliteguard/desert1"
+"angle" "180"
+"origin" "-1600 480 24"
+"ainame" "leet2"
+"spawnflags" "1"
+"targetname" "t911"
+}
+// entity 1507
+{
+"classname" "ai_eliteguard"
+"spawnflags" "1"
+"ainame" "nazi4c"
+"targetname" "nazi4c"
+"origin" "1040 624 -16"
+"head" "desert4"
+"skin" "eliteguard/desert1"
+"angle" "180"
+}
+// entity 1508
+{
+"classname" "ai_eliteguard"
+"spawnflags" "1"
+"ainame" "nazi4d"
+"targetname" "nazi4d"
+"origin" "1064 440 -16"
+"skin" "eliteguard/desert1"
+"head" "desert2"
+"angle" "180"
+}
+// entity 1509
+{
+"classname" "ai_eliteguard"
+"targetname" "nazi5a"
+"spawnflags" "1"
+"ainame" "nazi5a"
+"angle" "270"
+"origin" "1552 656 -168"
+"skin" "eliteguard/desert1"
+"head" "desert5"
+}
+// entity 1510
+{
+"classname" "ai_soldier"
+"targetname" "nazi3b"
+"ainame" "nazi3b"
+"spawnflags" "1"
+"angle" "90"
+"origin" "-1120 1104 248"
+"head" "merc2"
+"skin" "merc2/merc2"
+}
+// entity 1511
+{
+"classname" "ai_soldier"
+"ainame" "nazi3c"
+"targetname" "nazi3c"
+"spawnflags" "1"
+"origin" "-2184 944 248"
+"angle" "360"
+"skin" "merc2/merc1"
+"head" "merc1"
+}
+// entity 1512
+{
+"classname" "ai_soldier"
+"ainame" "nazi4b"
+"targetname" "nazi4b"
+"spawnflags" "1"
+"origin" "160 352 152"
+"angle" "90"
+"skin" "merc2/merc1"
+"head" "merc1"
+}
+// entity 1513
+{
+"classname" "ai_eliteguard"
+"ainame" "nazi5b"
+"targetname" "nazi5b"
+"skin" "eliteguard/desert1"
+"head" "desert6"
+"angle" "90"
+"origin" "1552 368 -168"
+"spawnflags" "1"
+}
+// entity 1514
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy1"
+"head" "mummy1"
+"spawnflags" "1"
+"origin" "776 128 88"
+"angle" "135"
+"ainame" "zombie4c"
+"targetname" "zombie4c"
+"aiteam" "0"
+}
+// entity 1515
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy2"
+"head" "mummy1"
+"origin" "-1856 592 24"
+"ainame" "zombie1bb"
+"targetname" "zombie1bb"
+}
+// entity 1516
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy2"
+"head" "mummy1"
+"origin" "-1952 480 24"
+"ainame" "zombie1b"
+"targetname" "zombie1b"
+}
+// entity 1517
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy1"
+"head" "mummy1"
+"origin" "-904 512 -104"
+"targetname" "zombie2a"
+"ainame" "zombie2a"
+"spawnflags" "1"
+}
+// entity 1518
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy1"
+"head" "mummy1"
+"angle" "270"
+"origin" "-384 24 -104"
+"targetname" "zombie2b"
+"ainame" "zombie2b"
+"spawnflags" "1"
+}
+// entity 1519
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy2"
+"head" "mummy1"
+"ainame" "zombie3a"
+"targetname" "zombie3a"
+"spawnflags" "1"
+"origin" "-2272 704 248"
+}
+// entity 1520
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy2"
+"head" "mummy1"
+"ainame" "zombie3b"
+"targetname" "zombie3b"
+"spawnflags" "1"
+"origin" "-2272 320 248"
+}
+// entity 1521
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy2"
+"head" "mummy1"
+"targetname" "zombie2c"
+"ainame" "zombie2c"
+"spawnflags" "1"
+"angle" "270"
+"origin" "-384 40 56"
+}
+// entity 1522
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy1"
+"head" "mummy1"
+"targetname" "zombie4a"
+"ainame" "zombie4a"
+"spawnflags" "1"
+"origin" "896 896 88"
+"angle" "180"
+"aiteam" "0"
+}
+// entity 1523
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy2"
+"head" "mummy1"
+"angle" "90"
+"origin" "-2064 1168 -40"
+"targetname" "zombie1a"
+"ainame" "zombie1a"
+"spawnflags" "1"
+}
+// entity 1524
+{
+"classname" "ai_zombie"
+"skin" "zombie/mummy2"
+"head" "mummy1"
+"angle" "180"
+"spawnflags" "1"
+"ainame" "zombie4aa"
+"targetname" "zombie4aa"
+"origin" "-704 544 216"
+}
+// entity 1525
+{
+"classname" "target_relay"
+"targetname" "kill_leet"
+"target" "t910"
+"origin" "-1712 528 120"
+}
+// entity 1526
+{
+"classname" "target_kill"
+"origin" "-1688 552 120"
+"targetname" "t910"
+"target" "leet1"
+}
+// entity 1527
+{
+"classname" "target_kill"
+"origin" "-1688 504 120"
+"targetname" "t910"
+"target" "t911"
 }

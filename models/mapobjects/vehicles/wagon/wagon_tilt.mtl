@@ -1,6 +1,6 @@
 # Material file for wagon_tilt.obj
 
-newmtl models/mapobjects/vehicles/wagon/metal_m05
+newmtl models/mapobjects/vehicles/wagon/metal_m05_vtx
 	Ns 0
 	d 1
 	illum 2
@@ -8,7 +8,7 @@ newmtl models/mapobjects/vehicles/wagon/metal_m05
 	Ks 0.0 0.0 0.0
 	Ka 1.0 1.0 1.0
 
-newmtl models/mapobjects/vehicles/wagon/wag_wood
+newmtl models/mapobjects/vehicles/wagon/wag_wood_vtx
 	Ns 0
 	d 1
 	illum 2
