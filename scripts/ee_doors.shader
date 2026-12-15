@@ -16,13 +16,11 @@ textures/doors/door_m05
 
 textures/doors/door_m05side
 {
-	qer_editorimage textures/doors/door_m05_side.tga
-	
 	surfaceparm metalsteps
 	
 	cull none
 	{
-		map textures/doors/door_m05_side.tga
+		map textures/doors/door_m05side.tga
 	//	blendFunc GL_SRC_ALPHA GL_ONE_MINUS_SRC_ALPHA
 		alphaFunc GE128
 		rgbGen vertex

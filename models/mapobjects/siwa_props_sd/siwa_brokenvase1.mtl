@@ -1,0 +1,10 @@
+# Material file for siwa_brokenvase1.obj
+
+newmtl models/mapobjects/siwa_props_sd/siwa_pitcher1
+	Ns 10
+	d 1
+	illum 2
+	Kd 0.85 0.85 0.85
+	Ks 0.05 0.05 0.05
+	Ka 0.2 0.2 0.2
+
