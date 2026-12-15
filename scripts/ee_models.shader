@@ -132,6 +132,26 @@ models/mapobjects/tw/log
 
 models/mapobjects/vehicles/nrv_truckside4
 {
+	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
+		map models/mapobjects/vehicles/nrv_truckside4.tga
+		blendfunc blend
+		rgbGen lightingdiffuse
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/nrv_truckside4_vtx
+{
+	qer_editorimage models/mapobjects/vehicles/nrv_truckside4.tga
+
 	cull twosided
 	{
 		map textures/effects/tinfx.tga
@@ -141,25 +161,6 @@ models/mapobjects/vehicles/nrv_truckside4
 		map models/mapobjects/vehicles/nrv_truckside4.tga
 		blendfunc blend
 		rgbGen vertex
-	}
-	{
-		map $lightmap
-		blendFunc filter
-		rgbGen identity
-	}
-}
-
-models/mapobjects/vehicles/nrv_truckside4_ld
-{
-	qer_editorimage models/mapobjects/vehicles/nrv_truckside4.tga
-	{
-		map textures/effects/tinfx.tga
-		tcGen environment
-	}
-	{
-		map models/mapobjects/vehicles/nrv_truckside4.tga
-		blendfunc blend
-		rgbGen lightingdiffuse
 	}
 	{
 		map $lightmap
@@ -170,6 +171,25 @@ models/mapobjects/vehicles/nrv_truckside4_ld
 
 models/mapobjects/vehicles/nrv_truckside4l
 {
+	{
+		map textures/effects/tinfx.tga
+		tcGen environment
+	}
+	{
+		map models/mapobjects/vehicles/nrv_truckside4l.tga
+		blendfunc blend
+		rgbGen lightingdiffuse
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/nrv_truckside4l_vtx
+{
+	qer_editorimage models/mapobjects/vehicles/nrv_truckside4l.tga
 	cull twosided
 	{
 		map textures/effects/tinfx.tga
@@ -179,25 +199,6 @@ models/mapobjects/vehicles/nrv_truckside4l
 		map models/mapobjects/vehicles/nrv_truckside4.tga
 		blendfunc blend
 		rgbGen vertex
-	}
-	{
-		map $lightmap
-		blendFunc filter
-		rgbGen identity
-	}
-}
-
-models/mapobjects/vehicles/nrv_truckside4l_ld
-{
-	qer_editorimage models/mapobjects/vehicles/nrv_truckside4l.tga
-	{
-		map textures/effects/tinfx.tga
-		tcGen environment
-	}
-	{
-		map models/mapobjects/vehicles/nrv_truckside4l.tga
-		blendfunc blend
-		rgbGen lightingdiffuse
 	}
 	{
 		map $lightmap
@@ -215,7 +216,7 @@ models/mapobjects/vehicles/r_truckside2
 	{
 		map models/mapobjects/vehicles/r_truckside2.tga
 		blendfunc blend
-		rgbGen vertex
+		rgbGen lightingdiffuse
 	}
 	{
 		map $lightmap
@@ -224,7 +225,7 @@ models/mapobjects/vehicles/r_truckside2
 	}
 }
 
-models/mapobjects/vehicles/r_truckside2_ld
+models/mapobjects/vehicles/r_truckside2_vtx
 {
 	qer_editorimage models/mapobjects/vehicles/r_truckside2.tga
 	{
@@ -234,7 +235,7 @@ models/mapobjects/vehicles/r_truckside2_ld
 	{
 		map models/mapobjects/vehicles/r_truckside2.tga
 		blendfunc blend
-		rgbGen lightingdiffuse
+		rgbGen vertex
 	}
 	{
 		map $lightmap
@@ -253,25 +254,6 @@ models/mapobjects/vehicles/truckside2
 		map models/mapobjects/vehicles/truckside2.tga
 		blendfunc blend
 		rgbGen vertex
-	}
-	{
-		map $lightmap
-		blendFunc filter
-		rgbGen identity
-	}
-}
-
-models/mapobjects/vehicles/truckside2_ld
-{
-	qer_editorimage models/mapobjects/vehicles/truckside2.tga
-	{
-		map textures/effects/tinfx.tga
-		tcGen environment
-	}
-	{
-		map models/mapobjects/vehicles/truckside2.tga
-		blendfunc blend
-		rgbGen lightingdiffuse
 	}
 	{
 		map $lightmap
@@ -504,12 +486,12 @@ models/mapobjects/egypt_colossus_sd/light_bulb_glass
 	}
 }
 
-models/mapobjects/vehicles/wagon/metal_m05 // wagon2.md3
+models/mapobjects/vehicles/wagon/wag_metal // wagon2.md3
 {
 	surfaceparm metalsteps
 	{
 		map models/mapobjects/vehicles/wagon/metal_m05.tga
-		rgbGen lightingdiffuse // rgbGen identity
+		rgbGen lightingdiffuse
 	}
 }
 
