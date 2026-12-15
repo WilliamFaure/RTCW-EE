@@ -236,6 +236,7 @@ textures/tw_ext/siwa_box7
 	{
 		map textures/tw_ext/siwa_box7.tga
 		blendFunc GL_DST_COLOR GL_ZERO
+	//	tcMod scale 2 1
 		rgbGen identity
 	}
 }

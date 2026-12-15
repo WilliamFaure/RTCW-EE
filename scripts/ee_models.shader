@@ -1,6 +1,20 @@
 // ee_models.shader
 // created by William Faure on Sun Jan 18 02:53:27 2026
 
+models/mapobjects/egypt_colossus_sd/colossus
+{
+	qer_editorimage models/mapobjects/egypt_colossus_sd/egypt_colossus.tga
+	{
+		map models/mapobjects/egypt_colossus_sd/egypt_colossus.tga
+		rgbGen vertex
+	}
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
+	}
+}
+
 models/mapobjects/plants/flowers2
 {
 	qer_alphafunc gequal 0.5
@@ -99,6 +113,20 @@ models/mapobjects/tw/fork
 		map textures/effects/tinfx.tga
 		tcGen environment
 		blendfunc GL_ONE GL_ONE
+	}
+}
+
+models/mapobjects/tw/log
+{
+	surfaceparm woodsteps
+    {
+    	map models/mapobjects/tw/log.tga
+		rgbGen vertex
+    }
+	{
+		map $lightmap
+		blendFunc filter
+		rgbGen identity
 	}
 }
 
@@ -256,7 +284,7 @@ models/mapobjects/vehicles/wagon/metal_m0x // wagon3.mdc
 {
 	{
 		map models/mapobjects/vehicles/wagon/metal_m05.tga
-		rgbGen lightingdiffuse // rgbGen vertex
+		rgbGen lightingdiffuse
 	}
 }
 
@@ -264,7 +292,7 @@ models/mapobjects/vehicles/wagon/wag_sidx // wagon3.mdc
 {
 	{
 		map models/mapobjects/vehicles/wagon/wag_side.tga
-		rgbGen lightingdiffuse // rgbGen vertex
+		rgbGen lightingdiffuse
 	}
 }
 
@@ -275,25 +303,41 @@ models/mapobjects/vehicles/wagon/wag_whx // wagon3.mdc
 		map models/mapobjects/vehicles/wagon/wag_whl.tga
 		alphaFunc GE128
 		depthWrite
-		rgbGen lightingdiffuse // rgbGen vertex
+		rgbGen lightingdiffuse
 	}
 }
 
-textures/tw/log // models/mapobjects/tw/log
+models/mapobjects/vehicles/wagon/metal_m0x // wagon*.obj
 {
-	qer_editorimage models/mapobjects/tw/log.tga
-	
-	surfaceparm woodsteps
-    {
-    	map models/mapobjects/tw/log.tga
-		rgbGen vertex
-    }
+	qer_editorimage models/mapobjects/vehicles/wagon/metal_m05.tga
 	{
-		map $lightmap
-		blendFunc filter
-		rgbGen identity
+		map models/mapobjects/vehicles/wagon/metal_m05.tga
+		rgbGen vertex
 	}
 }
+
+models/mapobjects/vehicles/wagon/wag_sidx_vtx // wagon*.obj
+{
+	qer_editorimage models/mapobjects/vehicles/wagon/wag_side.tga
+	{
+		map models/mapobjects/vehicles/wagon/wag_side.tga
+		rgbGen vertex
+	}
+}
+
+models/mapobjects/vehicles/wagon/wag_whx_vtx // wagon*.obj
+{
+	qer_editorimage models/mapobjects/vehicles/wagon/wag_whl.tga
+	
+	cull twosided
+	{
+		map models/mapobjects/vehicles/wagon/wag_whl.tga
+		alphaFunc GE128
+		depthWrite
+		rgbGen vertex
+	}
+}
+
 
 
 // PS2
@@ -465,7 +509,16 @@ models/mapobjects/vehicles/wagon/metal_m05 // wagon2.md3
 	surfaceparm metalsteps
 	{
 		map models/mapobjects/vehicles/wagon/metal_m05.tga
-		rgbGen identity
+		rgbGen lightingdiffuse // rgbGen identity
+	}
+}
+
+models/mapobjects/vehicles/wagon/wag_wood // wagon2.md3
+{
+	surfaceparm woodsteps
+	{
+		map models/mapobjects/vehicles/wagon/wag_wood.tga
+		rgbGen lightingdiffuse
 	}
 }
 
@@ -479,15 +532,6 @@ models/mapobjects/vehicles/wagon/metal_m05_vtx // wagon*.obj
 	{
 		map models/mapobjects/vehicles/wagon/metal_m05.tga
 		rgbGen vertex
-	}
-}
-
-models/mapobjects/vehicles/wagon/wag_wood // wagon2.md3
-{
-	surfaceparm woodsteps
-	{
-		map models/mapobjects/vehicles/wagon/wag_wood.tga
-		rgbGen lightingdiffuse
 	}
 }
 
