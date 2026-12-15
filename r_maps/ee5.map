@@ -9185,9 +9185,9 @@ brushDef
 {
 ( -764 1636 800 ) ( -764 1636 784 ) ( -764 1700 784 ) ( ( -0.015625 0 0.4375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -732 1700 800 ) ( -732 1700 784 ) ( -732 1636 784 ) ( ( 0.015625 0 0.4375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
-( -732 1636 784 ) ( -764 1636 784 ) ( -764 1636 800 ) ( ( 0.015625 0 0.4375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
-( -732 1700 800 ) ( -764 1700 800 ) ( -764 1700 784 ) ( ( -0.015625 0 0.4375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
-( -764 1700 784 ) ( -764 1636 784 ) ( -732 1636 784 ) ( ( 0 -0.03125 0.875 ) ( -0.0625 0 0.25 ) ) tw_ext/siwa_box7 134217728 0 0
+( -732 1636 784 ) ( -764 1636 784 ) ( -764 1636 800 ) ( ( 0.03125 0 0.875 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -732 1700 800 ) ( -764 1700 800 ) ( -764 1700 784 ) ( ( -0.03125 0 0.875 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -764 1700 784 ) ( -764 1636 784 ) ( -732 1636 784 ) ( ( 0 -0.03125 0.875 ) ( -0.015625 0 0.5625 ) ) tw_ext/siwa_box7 134217728 0 0
 ( -732 1700 800 ) ( -732 1636 800 ) ( -764 1636 800 ) ( ( 0.015625 0 0.4296875 ) ( 0 0.03125 0.859375 ) ) tw_ext/siwa_box5 134217728 0 0
 }
 }
@@ -28318,8 +28318,8 @@ brushDef
 {
 ( -760 1632 784 ) ( -760 1632 768 ) ( -760 1696 768 ) ( ( -0.015625 0 0.5 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -728 1696 784 ) ( -728 1696 768 ) ( -728 1632 768 ) ( ( 0.015625 0 0.5 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
-( -728 1632 768 ) ( -760 1632 768 ) ( -760 1632 784 ) ( ( 0.015625 0 0.375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
-( -728 1696 784 ) ( -760 1696 784 ) ( -760 1696 768 ) ( ( -0.015625 0 0.375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -728 1632 768 ) ( -760 1632 768 ) ( -760 1632 784 ) ( ( 0.03125 0 0.75 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -728 1696 784 ) ( -760 1696 784 ) ( -760 1696 768 ) ( ( -0.03125 0 0.75 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
 ( -760 1696 768 ) ( -760 1632 768 ) ( -728 1632 768 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/caulk 134217728 0 0
 ( -728 1696 784 ) ( -728 1632 784 ) ( -760 1632 784 ) ( ( 0.015625 0 0.4921875 ) ( 0 0.03125 0.734375 ) ) tw_ext/siwa_box5 134217728 0 0
 }
@@ -45011,8 +45011,8 @@ brushDef
 {
 brushDef
 {
-( -2480 2676 1096 ) ( -2480 2676 1080 ) ( -2480 2708 1080 ) ( ( 0.015625 0 -0.1875 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
-( -2416 2708 1096 ) ( -2416 2708 1080 ) ( -2416 2676 1080 ) ( ( -0.015625 0 -0.1875 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( -2480 2676 1096 ) ( -2480 2676 1080 ) ( -2480 2708 1080 ) ( ( 0.03125 0 0.625 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( -2416 2708 1096 ) ( -2416 2708 1080 ) ( -2416 2676 1080 ) ( ( -0.03125 0 0.625 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
 ( -2416 2676 1080 ) ( -2480 2676 1080 ) ( -2480 2676 1096 ) ( ( -0.015625 0 0.25 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -2416 2708 1096 ) ( -2480 2708 1096 ) ( -2480 2708 1080 ) ( ( 0.015625 0 0.25 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -2480 2708 1080 ) ( -2480 2676 1080 ) ( -2416 2676 1080 ) ( ( 0 0.015625 0.25 ) ( -0.03125 0 0.625 ) ) tw_ext/siwa_box5 134217728 0 0
@@ -67695,8 +67695,9 @@ brushDef
 {
 "classname" "misc_model"
 "origin" "-1088 -864 -480"
-"model" "models/mapobjects/sky/dome_sunsetsky.md3"
+"model" "models/mapobjects/sky/dome_sunsetsky.obj"
 "angle" "225"
+"_remap" "models/mapobjects/sky/asky_sunsetsky;textures/r_skies/ee_sky"
 }
 // entity 951
 {
@@ -67897,118 +67898,107 @@ brushDef
 "model" "models/mapobjects/toolshed/pickax.md3"
 "angle" "35"
 }
-// entity 975
 {
-"classname" "ai_mercenary"
-"origin" "-1792 3040 1048"
-"spawnflags" "1"
-"targetname" "nazi1cc"
-"ainame" "nazi1cc"
-"angle" "360"
-"skin" "merc2/merc1"
-"head" "merc1"
+	"classname" "ai_mercenary"
+	"head" "black"
+	"origin" "-3136 464 1096"
+	"spawnflags" "1"
+	"targetname" "merc1"
+	"ainame" "merc1"
+	"angle" "90"
+	"skin" "merc/black"
 }
-// entity 976
 {
-"classname" "ai_soldier"
-"head" "prologue4"
-"skin" "infantryss/prologue2"
-"angle" "180"
-"ainame" "nazi1c"
-"targetname" "nazi1c"
-"spawnflags" "1"
-"origin" "-1312 3040 920"
+	"classname" "ai_mercenary"
+	"head" "black"
+	"skin" "merc/black"
+	"angle" "360"
+	"origin" "-3552 2720 1272"
+	"spawnflags" "1"
+	"ainame" "n7"
+	"targetname" "n7"
 }
-// entity 977
 {
-"classname" "ai_soldier"
-"angle" "360"
-"origin" "-2656 3200 152"
-"spawnflags" "1"
-"head" "prologue4"
-"skin" "infantryss/prologue1"
-"scriptname" "nazi4"
-"ainame" "nazi4"
+	"classname" "ai_mercenary"
+	"head" "black"
+	"skin" "merc/black"
+	"angle" "180"
+	"ainame" "nazi1bb"
+	"targetname" "nazi1bb"
+	"spawnflags" "1"
+	"origin" "-1324 1328 1064"
 }
-// entity 978
 {
-"classname" "ai_marker"
-"origin" "-2656 3200 152"
-"targetname" "nazi4_spot1"
+	"classname" "ai_mercenary"
+	"targetname" "n4"
+	"ainame" "n4"
+	"spawnflags" "1"
+	"origin" "-3296 2032 1048"
+	"angle" "90"
+	"skin" "merc/red"
+	"head" "red"
 }
-// entity 979
 {
-"classname" "ai_mercenary"
-"head" "black"
-"origin" "-3136 464 1096"
-"spawnflags" "1"
-"targetname" "merc1"
-"ainame" "merc1"
-"angle" "90"
-"skin" "merc/black"
+	"classname" "ai_mercenary"
+	"angle" "360"
+	"origin" "-2464 3904 1080"
+	"spawnflags" "1"
+	"ainame" "n1"
+	"targetname" "n1"
+	"skin" "merc/red"
+	"head" "red"
 }
-// entity 980
 {
-"classname" "ai_mercenary"
-"head" "black"
-"skin" "merc/black"
-"angle" "360"
-"origin" "-3552 2720 1272"
-"spawnflags" "1"
-"ainame" "n7"
-"targetname" "n7"
+	"classname" "ai_mercenary"
+	"origin" "-2736 992 1048"
+	"spawnflags" "1"
+	"targetname" "nazi1a"
+	"ainame" "nazi1a"
+	"angle" "90"
+	"head" "red"
+	"skin" "merc/red"
 }
-// entity 981
 {
-"classname" "ai_mercenary"
-"head" "black"
-"skin" "merc/black"
-"angle" "180"
-"ainame" "nazi1bb"
-"targetname" "nazi1bb"
-"spawnflags" "1"
-"origin" "-1324 1328 1064"
+	"classname" "ai_mercenary"
+	"targetname" "n2"
+	"ainame" "n2"
+	"spawnflags" "1"
+	"origin" "-3392 3264 1048"
+	"skin" "merc/black"
+	"head" "black"
 }
-// entity 982
 {
-"classname" "ai_mercenary"
-"targetname" "n4"
-"ainame" "n4"
-"spawnflags" "1"
-"origin" "-3296 2032 1048"
-"angle" "90"
-"skin" "merc/red"
-"head" "red"
+	"classname" "ai_mercenary"
+	"origin" "-1792 3040 1048"
+	"spawnflags" "1"
+	"targetname" "nazi1cc"
+	"ainame" "nazi1cc"
+	"angle" "360"
+	"skin" "merc2/merc1"
+	"head" "merc1"
 }
-// entity 983
 {
-"classname" "ai_mercenary"
-"angle" "360"
-"origin" "-2464 3904 1080"
-"spawnflags" "1"
-"ainame" "n1"
-"targetname" "n1"
-"skin" "merc/red"
-"head" "red"
+	"classname" "ai_soldier"
+	"head" "desert4"
+	"skin" "infantryss/desert2"
+	"angle" "180"
+	"ainame" "nazi1c"
+	"targetname" "nazi1c"
+	"spawnflags" "1"
+	"origin" "-1312 3040 920"
 }
-// entity 984
 {
-"classname" "ai_mercenary"
-"origin" "-2736 992 1048"
-"spawnflags" "1"
-"targetname" "nazi1a"
-"ainame" "nazi1a"
-"angle" "90"
-"head" "red"
-"skin" "merc/red"
+	"classname" "ai_soldier"
+	"angle" "360"
+	"origin" "-2656 3200 152"
+	"spawnflags" "1"
+	"head" "desert4"
+	"skin" "infantryss/desert1"
+	"scriptname" "nazi4"
+	"ainame" "nazi4"
 }
-// entity 985
 {
-"classname" "ai_mercenary"
-"targetname" "n2"
-"ainame" "n2"
-"spawnflags" "1"
-"origin" "-3392 3264 1048"
-"skin" "merc/black"
-"head" "black"
+	"classname" "ai_marker"
+	"origin" "-2656 3200 152"
+	"targetname" "nazi4_spot1" // bug fix, added by William Faure
 }

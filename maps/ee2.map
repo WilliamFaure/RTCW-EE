@@ -16643,8 +16643,8 @@ brushDef
 {
 ( 516 998 48 ) ( 516 998 32 ) ( 516 1062 32 ) ( ( 0.015625 0 0.59375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 548 1062 48 ) ( 548 1062 32 ) ( 548 998 32 ) ( ( -0.015625 0 0.59375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
-( 548 998 32 ) ( 516 998 32 ) ( 516 998 48 ) ( ( -0.015625 0 0.0625 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
-( 548 1062 48 ) ( 516 1062 48 ) ( 516 1062 32 ) ( ( 0.015625 0 0.0625 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( 548 998 32 ) ( 516 998 32 ) ( 516 998 48 ) ( ( -0.03125 0 0.125 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( 548 1062 48 ) ( 516 1062 48 ) ( 516 1062 32 ) ( ( 0.03125 0 0.125 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 516 1062 32 ) ( 516 998 32 ) ( 548 998 32 ) ( ( 0 -0.015625 0.1875 ) ( -0.03125 0 0.6875 ) ) tw_ext/siwa_box5 134217728 0 0
 ( 548 1062 48 ) ( 548 998 48 ) ( 516 998 48 ) ( ( 0.015625 0 0.40625 ) ( 0 -0.03125 0.09375 ) ) tw_ext/siwa_box5 134217728 0 0
 }
@@ -17565,8 +17565,8 @@ brushDef
 {
 ( 1824 854 48 ) ( 1824 854 32 ) ( 1824 918 32 ) ( ( 0.015625 0 0.34375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 1856 918 48 ) ( 1856 918 32 ) ( 1856 854 32 ) ( ( -0.015625 0 0.34375 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
-( 1856 854 32 ) ( 1824 854 32 ) ( 1824 854 48 ) ( ( -0.015625 0 -0.5 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
-( 1856 918 48 ) ( 1824 918 48 ) ( 1824 918 32 ) ( ( 0.015625 0 -0.5 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1856 854 32 ) ( 1824 854 32 ) ( 1824 854 48 ) ( ( -0.03125 0 0 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1856 918 48 ) ( 1824 918 48 ) ( 1824 918 32 ) ( ( 0.03125 0 0 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 1824 918 32 ) ( 1824 854 32 ) ( 1856 854 32 ) ( ( 0 -0.015625 0.75 ) ( -0.03125 0 0.1875 ) ) tw_ext/siwa_box5 134217728 0 0
 ( 1856 918 48 ) ( 1856 854 48 ) ( 1824 854 48 ) ( ( 0.015625 0 0.6640625 ) ( 0 -0.03125 0.953125 ) ) tw_ext/siwa_box5 134217728 0 0
 }
@@ -17577,8 +17577,8 @@ brushDef
 {
 ( 2064 650 20 ) ( 2064 650 4 ) ( 2064 714 4 ) ( ( 0.015625 0 0.15625 ) ( 0 0.0625 0.25 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 2096 714 20 ) ( 2096 714 4 ) ( 2096 650 4 ) ( ( -0.015625 0 0.15625 ) ( 0 0.0625 0.25 ) ) tw_ext/siwa_box6 134217728 0 0
-( 2096 650 4 ) ( 2064 650 4 ) ( 2064 650 20 ) ( ( -0.015625 0 0.25 ) ( 0 0.0625 0.25 ) ) tw_ext/siwa_box7 134217728 0 0
-( 2096 714 20 ) ( 2064 714 20 ) ( 2064 714 4 ) ( ( 0.015625 0 0.25 ) ( 0 0.0625 0.25 ) ) tw_ext/siwa_box7 134217728 0 0
+( 2096 650 4 ) ( 2064 650 4 ) ( 2064 650 20 ) ( ( -0.03125 0 0.5 ) ( 0 0.0625 0.25 ) ) tw_ext/siwa_box7 134217728 0 0
+( 2096 714 20 ) ( 2064 714 20 ) ( 2064 714 4 ) ( ( 0.03125 0 0.5 ) ( 0 0.0625 0.25 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 2064 714 4 ) ( 2064 650 4 ) ( 2096 650 4 ) ( ( 0.015625 0 0.8515625 ) ( 0 0.03125 0.46875 ) ) tw_ext/siwa_box5 134217728 0 0
 ( 2096 714 20 ) ( 2096 650 20 ) ( 2064 650 20 ) ( ( 0.015625 0 0.8515625 ) ( 0 -0.03125 0.46875 ) ) tw_ext/siwa_box5 134217728 0 0
 }
@@ -18989,10 +18989,10 @@ brushDef
 {
 ( 2937.057 1819.183 -48 ) ( 2950.553 1882.248 -48 ) ( 2917.691 1889.233 -48 ) ( ( -0.0151660321 0.0032236401 0.0577545166 ) ( 0.0061896453 0.0291193817 0.2678375244 ) ) tw_ext/siwa_box5 134217728 0 0
 ( 2950.553 1882.248 -32 ) ( 2937.057 1819.183 -32 ) ( 2904.587 1826.093 -32 ) ( ( 0.0152792903 0.0032476999 0.6563339233 ) ( 0.0064953198 -0.0305585396 0.9374771118 ) ) tw_ext/siwa_box5 134217728 0 0
-( 2950.553 1882.248 -32 ) ( 2917.619 1889.249 -32 ) ( 2917.691 1889.233 -48 ) ( ( 0.0148523366 0 -0.4480468631 ) ( -0 0.0624999851 0.0065140724 ) ) tw_ext/siwa_box7 134217728 0 0
+( 2950.553 1882.248 -32 ) ( 2917.619 1889.249 -32 ) ( 2917.691 1889.233 -48 ) ( ( 0.0297046732 0 0.1038818359 ) ( -0 0.0624999925 0.006513834 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 2424.341 -500.261 11.424 ) ( 2372.605 -750.979 11.424 ) ( 2425.498 -500.5 -244.573 ) ( ( 0.0155061353 0 0.8333969116 ) ( 0 0.0624993183 0.2859971523 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 2950.553 1882.248 -48 ) ( 2937.057 1819.183 -48 ) ( 2937.057 1819.183 -32 ) ( ( -0.0156227704 0.00000009 0.3924218714 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
-( 497.556 2338.278 0 ) ( 747.95 2284.997 0 ) ( 497.556 2338.278 -256 ) ( ( 0.015063812 0 0.4291406274 ) ( 0 0.0625 -0 ) ) tw_ext/siwa_box7 134217728 0 0
+( 497.556 2338.278 0 ) ( 747.95 2284.997 0 ) ( 497.556 2338.278 -256 ) ( ( 0.0301273949 0 0.8588027954 ) ( 0 0.0625 -0 ) ) tw_ext/siwa_box7 134217728 0 0
 }
 }
 // brush 1566
@@ -19131,8 +19131,8 @@ brushDef
 {
 brushDef
 {
-( 1377 2015 -40 ) ( 1377 2015 -56 ) ( 1377 2047 -56 ) ( ( 0.015625 0 -0.5 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
-( 1457 2047 -40 ) ( 1457 2047 -56 ) ( 1457 2015 -56 ) ( ( -0.015625 0 -0.5 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1377 2015 -40 ) ( 1377 2015 -56 ) ( 1377 2047 -56 ) ( ( 0.03125 0 0.96875 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1457 2047 -40 ) ( 1457 2047 -56 ) ( 1457 2015 -56 ) ( ( -0.03125 0 0.96875 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 1457 2015 -56 ) ( 1377 2015 -56 ) ( 1377 2015 -40 ) ( ( -0.0125000002 0 0.2124996185 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 1457 2047 -40 ) ( 1377 2047 -40 ) ( 1377 2047 -56 ) ( ( 0.0125000002 0 0.1875 ) ( 0 0.0416666716 0.6406248808 ) ) tw_ext/siwa_box5 134217728 0 0
 ( 1377 2047 -56 ) ( 1377 2015 -56 ) ( 1457 2015 -56 ) ( ( 0 0.0125000002 0.1875 ) ( -0.03125 0 0.96875 ) ) tw_ext/siwa_box5 134217728 0 0
@@ -39858,8 +39858,8 @@ brushDef
 {
 brushDef
 {
-( 1372 2016 -24 ) ( 1372 2016 -40 ) ( 1372 2048 -40 ) ( ( 0.015625 0 -0.5 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
-( 1452 2048 -24 ) ( 1452 2048 -40 ) ( 1452 2016 -40 ) ( ( -0.015625 0 -0.5 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1372 2016 -24 ) ( 1372 2016 -40 ) ( 1372 2048 -40 ) ( ( 0.03125 0 0 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1452 2048 -24 ) ( 1452 2048 -40 ) ( 1452 2016 -40 ) ( ( -0.03125 0 0 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 1452 2016 -40 ) ( 1372 2016 -40 ) ( 1372 2016 -24 ) ( ( -0.0125000002 0 0.1499996185 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 1452 2048 -24 ) ( 1372 2048 -24 ) ( 1372 2048 -40 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/caulk 134217728 0 0
 ( 1372 2048 -40 ) ( 1372 2016 -40 ) ( 1452 2016 -40 ) ( ( 0 0.0125000002 0.125 ) ( -0.03125 0 0 ) ) tw_ext/siwa_box5 134217728 0 0
@@ -39870,8 +39870,8 @@ brushDef
 {
 brushDef
 {
-( 1420 2016 -56 ) ( 1420 2016 -72 ) ( 1420 2048 -72 ) ( ( 0.015625 0 -0.5 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
-( 1500 2048 -56 ) ( 1500 2048 -72 ) ( 1500 2016 -72 ) ( ( -0.015625 0 -0.5 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1420 2016 -56 ) ( 1420 2016 -72 ) ( 1420 2048 -72 ) ( ( 0.03125 0 0 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1500 2048 -56 ) ( 1500 2048 -72 ) ( 1500 2016 -72 ) ( ( -0.03125 0 0 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 1500 2016 -72 ) ( 1420 2016 -72 ) ( 1420 2016 -56 ) ( ( -0.0125000002 0 0.75 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 1500 2048 -56 ) ( 1420 2048 -56 ) ( 1420 2048 -72 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/caulk 134217728 0 0
 ( 1420 2048 -72 ) ( 1420 2016 -72 ) ( 1500 2016 -72 ) ( ( 0 0.0125000002 0.734375 ) ( -0.03125 0 0 ) ) tw_ext/siwa_box5 134217728 0 0
@@ -39882,8 +39882,8 @@ brushDef
 {
 brushDef
 {
-( 1332 2016 -56 ) ( 1332 2016 -72 ) ( 1332 2048 -72 ) ( ( 0.015625 0 -0.5 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
-( 1412 2048 -56 ) ( 1412 2048 -72 ) ( 1412 2016 -72 ) ( ( -0.015625 0 -0.53125 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1332 2016 -56 ) ( 1332 2016 -72 ) ( 1332 2048 -72 ) ( ( 0.03125 0 0 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1412 2048 -56 ) ( 1412 2048 -72 ) ( 1412 2016 -72 ) ( ( -0.03125 0 0 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 1412 2016 -72 ) ( 1332 2016 -72 ) ( 1332 2016 -56 ) ( ( -0.0125000002 0 0.6499996185 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 1412 2048 -56 ) ( 1332 2048 -56 ) ( 1332 2048 -72 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/caulk 134217728 0 0
 ( 1332 2048 -72 ) ( 1332 2016 -72 ) ( 1412 2016 -72 ) ( ( 0 0.0125000002 0.640625 ) ( -0.03125 0 0 ) ) tw_ext/siwa_box5 134217728 0 0
@@ -39894,8 +39894,8 @@ brushDef
 {
 brushDef
 {
-( 1416 2014 -72 ) ( 1416 2014 -88 ) ( 1416 2046 -88 ) ( ( 0.015625 0 -0.53125 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
-( 1496 2046 -72 ) ( 1496 2046 -88 ) ( 1496 2014 -88 ) ( ( -0.015625 0 -0.53125 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1416 2014 -72 ) ( 1416 2014 -88 ) ( 1416 2046 -88 ) ( ( 0.03125 0 0.9375 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1496 2046 -72 ) ( 1496 2046 -88 ) ( 1496 2014 -88 ) ( ( -0.03125 0 0.9375 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 1496 2014 -88 ) ( 1416 2014 -88 ) ( 1416 2014 -72 ) ( ( -0.0125000002 0 0.7000007629 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 1496 2046 -72 ) ( 1416 2046 -72 ) ( 1416 2046 -88 ) ( ( 0.0125000002 0 0.6875 ) ( 0 0.0416666716 0.3281245232 ) ) tw_ext/siwa_box5 134217728 0 0
 ( 1416 2046 -88 ) ( 1416 2014 -88 ) ( 1496 2014 -88 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/caulk 134217728 0 0
@@ -39906,8 +39906,8 @@ brushDef
 {
 brushDef
 {
-( 1328 2014 -72 ) ( 1328 2014 -88 ) ( 1328 2046 -88 ) ( ( 0.015625 0 -0.53125 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
-( 1408 2046 -72 ) ( 1408 2046 -88 ) ( 1408 2014 -88 ) ( ( -0.015625 0 -0.53125 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1328 2014 -72 ) ( 1328 2014 -88 ) ( 1328 2046 -88 ) ( ( 0.03125 0 0.9375 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
+( 1408 2046 -72 ) ( 1408 2046 -88 ) ( 1408 2014 -88 ) ( ( -0.03125 0 0.9375 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 1408 2014 -88 ) ( 1328 2014 -88 ) ( 1328 2014 -72 ) ( ( -0.0125000002 0 0.6000003815 ) ( 0 0.0625 0.5 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 1408 2046 -72 ) ( 1328 2046 -72 ) ( 1328 2046 -88 ) ( ( 0.0125000002 0 0.59375 ) ( 0 0.0416666716 0.3281245232 ) ) tw_ext/siwa_box5 134217728 0 0
 ( 1328 2046 -88 ) ( 1328 2014 -88 ) ( 1408 2014 -88 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/caulk 134217728 0 0
@@ -78716,10 +78716,10 @@ brushDef
 {
 ( 2865.057 1371.184 96 ) ( 2878.553 1434.248 96 ) ( 2845.691 1441.233 96 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box5 134217728 0 0
 ( 2878.553 1434.248 112 ) ( 2865.057 1371.184 112 ) ( 2832.587 1378.093 112 ) ( ( 0.0152793201 0.0032477099 0.7422046661 ) ( 0.0062472001 -0.0293906704 0.6249923706 ) ) tw_ext/siwa_box5 134217728 0 0
-( 2878.553 1434.248 112 ) ( 2845.619 1441.249 112 ) ( 2845.691 1441.233 96 ) ( ( 0.0148499934 0 -0.116406247 ) ( 0 0.0624999963 0.0053100586 ) ) tw_ext/siwa_box7 134217728 0 0
+( 2878.553 1434.248 112 ) ( 2845.619 1441.249 112 ) ( 2845.691 1441.233 96 ) ( ( 0.0296999868 0 0.7671737671 ) ( 0 0.0624999963 0.0053105354 ) ) tw_ext/siwa_box7 134217728 0 0
 ( 2832.659 1378.078 96 ) ( 2845.691 1441.233 96 ) ( 2845.619 1441.249 112 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( 2878.553 1434.248 96 ) ( 2865.057 1371.184 96 ) ( 2865.057 1371.184 112 ) ( ( -0.0156227704 0 0.3140354156 ) ( 0.00000001 0.0625 0.9687376022 ) ) tw_ext/siwa_box6 134217728 0 0
-( 2865.057 1371.184 96 ) ( 2832.659 1378.078 96 ) ( 2832.587 1378.093 112 ) ( ( 0.0150614819 0 0.0913281217 ) ( 0 0.0625 0.9976243973 ) ) tw_ext/siwa_box7 134217728 0 0
+( 2865.057 1371.184 96 ) ( 2832.659 1378.078 96 ) ( 2832.587 1378.093 112 ) ( ( 0.0301231928 0 0.1820526123 ) ( 0 0.0625 0.9976243973 ) ) tw_ext/siwa_box7 134217728 0 0
 }
 }
 // brush 6535
@@ -97310,23 +97310,12 @@ brushDef
 }
 // entity 723
 {
-"classname" "ai_soldier"
-"angle" "180"
-"spawnflags" "1"
-"ainame" "nazi3a"
-"targetname" "nazi3a"
-"origin" "2856 1408 136"
-"skin" "infantryss/prologue1"
-"head" "prologue4"
-}
-// entity 724
-{
 "classname" "ai_marker"
 "angle" "360"
 "targetname" "nazi3a_spot2"
 "origin" "2914 1248 120"
 }
-// entity 725
+// entity 724
 {
 "classname" "ai_trigger"
 "ainame" "player"
@@ -97344,21 +97333,21 @@ brushDef
 }
 }
 }
-// entity 726
+// entity 725
 {
 "classname" "misc_model"
 "angle" "360"
 "model" "models/mapobjects/light/cagelighta.md3"
 "origin" "1280 1984 96"
 }
-// entity 727
+// entity 726
 {
 "classname" "misc_model"
 "origin" "1472 1984 96"
 "model" "models/mapobjects/light/cagelighta.md3"
 "angle" "360"
 }
-// entity 728
+// entity 727
 {
 "classname" "light"
 "fade" "0.25"
@@ -97367,7 +97356,7 @@ brushDef
 "origin" "528 2752 136"
 "light" "35"
 }
-// entity 729
+// entity 728
 {
 "classname" "light"
 "light" "35"
@@ -97376,34 +97365,34 @@ brushDef
 "spawnflags" "0"
 "fade" "0.25"
 }
-// entity 730
+// entity 729
 {
 "classname" "lightJunior"
 "light" "200"
 "origin" "2400 464 32"
 "_color" "1.000000 0.823529 0.650980"
 }
-// entity 731
+// entity 730
 {
 "classname" "corona"
 "origin" "80 1244 38"
 "_color" "1.000000 0.811765 0.725490"
 "scale" "2"
 }
-// entity 732
+// entity 731
 {
 "classname" "misc_model"
 "model" "models/mapobjects/light/bel_lamp_arm.md3"
 "angle" "180"
 "origin" "80 1242 34"
 }
-// entity 733
+// entity 732
 {
 "classname" "misc_model"
 "model" "models/mapobjects/light/bel_lamp_7k.md3"
 "origin" "80 1244 32"
 }
-// entity 734
+// entity 733
 {
 "classname" "light"
 "spawnflags" "3"
@@ -97411,7 +97400,7 @@ brushDef
 "origin" "80 1288 -8"
 "light" "8"
 }
-// entity 735
+// entity 734
 {
 "classname" "light"
 "light" "8"
@@ -97419,34 +97408,34 @@ brushDef
 "_color" "1.000000 0.666667 0.329412"
 "spawnflags" "3"
 }
-// entity 736
+// entity 735
 {
 "classname" "misc_model"
 "origin" "840 1068 168"
 "model" "models/mapobjects/light/bel_lamp_7k.md3"
 }
-// entity 737
+// entity 736
 {
 "classname" "misc_model"
 "origin" "840 1066 170"
 "angle" "180"
 "model" "models/mapobjects/light/bel_lamp_arm.md3"
 }
-// entity 738
+// entity 737
 {
 "classname" "corona"
 "scale" "2"
 "_color" "1.000000 0.811765 0.725490"
 "origin" "840 1068 174"
 }
-// entity 739
+// entity 738
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.823529 0.650980"
 "origin" "830 1281 179"
 "light" "300"
 }
-// entity 740
+// entity 739
 {
 "classname" "lightJunior"
 "light" "250"
@@ -97454,13 +97443,13 @@ brushDef
 "origin" "-32 1952 32"
 "fade" "0.5"
 }
-// entity 741
+// entity 740
 {
 "classname" "info_null"
 "targetname" "t911"
 "origin" "288 2332 260"
 }
-// entity 742
+// entity 741
 {
 "classname" "func_button"
 "angle" "180"
@@ -97480,7 +97469,7 @@ brushDef
 }
 }
 }
-// entity 743
+// entity 742
 {
 "classname" "light"
 "angle" "0"
@@ -97490,14 +97479,14 @@ brushDef
 "spawnflags" "0"
 "target" "t932"
 }
-// entity 744
+// entity 743
 {
 "classname" "info_null"
 "angle" "0"
 "targetname" "t932"
 "origin" "2368 352 24"
 }
-// entity 745
+// entity 744
 {
 "classname" "light"
 "fade" ".25"
@@ -97505,7 +97494,7 @@ brushDef
 "_color" "1.000000 0.686275 0.454902"
 "origin" "2480 308 88"
 }
-// entity 746
+// entity 745
 {
 "classname" "lightJunior"
 "light" "250"
@@ -97513,17 +97502,17 @@ brushDef
 "origin" "2480 308 88"
 "fade" "0.5"
 }
-// entity 747
+// entity 746
 {
 "classname" "item_health"
 "origin" "588 1260 -104"
 }
-// entity 748
+// entity 747
 {
 "classname" "ammo_grenades"
 "origin" "600 1300 -104"
 }
-// entity 749
+// entity 748
 {
 "classname" "func_explosive"
 "health" "5"
@@ -97557,7 +97546,7 @@ brushDef
 }
 }
 }
-// entity 750
+// entity 749
 {
 "classname" "func_explosive"
 "spawnflags" "20"
@@ -97589,7 +97578,7 @@ brushDef
 }
 }
 }
-// entity 751
+// entity 750
 {
 "classname" "func_explosive"
 "health" "5"
@@ -97617,7 +97606,7 @@ brushDef
 }
 }
 }
-// entity 752
+// entity 751
 {
 "classname" "func_explosive"
 "spawnflags" "20"
@@ -97645,7 +97634,7 @@ brushDef
 }
 }
 }
-// entity 753
+// entity 752
 {
 "classname" "func_explosive"
 "health" "5"
@@ -97673,14 +97662,14 @@ brushDef
 }
 }
 }
-// entity 754
+// entity 753
 {
 "classname" "misc_model"
 "angle" "360"
 "origin" "1924 1882 -96"
 "model" "models/mapobjects/tree_desert_sd/tall.md3"
 }
-// entity 755
+// entity 754
 {
 "classname" "func_explosive"
 "mass" "55"
@@ -97735,7 +97724,7 @@ brushDef
 }
 }
 }
-// entity 756
+// entity 755
 {
 "classname" "func_explosive"
 "mass" "55"
@@ -97778,7 +97767,7 @@ brushDef
 }
 }
 }
-// entity 757
+// entity 756
 {
 "classname" "func_explosive"
 "mass" "55"
@@ -97821,7 +97810,7 @@ brushDef
 }
 }
 }
-// entity 758
+// entity 757
 {
 "classname" "func_explosive"
 "mass" "55"
@@ -97864,54 +97853,54 @@ brushDef
 }
 }
 }
-// entity 759
+// entity 758
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/wood_desk2.obj"
 "origin" "660 1536 -80"
 }
-// entity 760
+// entity 759
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "660 1544 -8"
 }
-// entity 761
+// entity 760
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "2836 2452 -24"
 }
-// entity 762
+// entity 761
 {
 "classname" "misc_model"
 "angle" "90"
 "origin" "3104 2308 -96"
 "model" "models/mapobjects/tw/wood_desk2.obj"
 }
-// entity 763
+// entity 762
 {
 "classname" "lightJunior"
 "origin" "3096 2308 -24"
 "light" "200"
 "_color" "1.000000 0.792157 0.584314"
 }
-// entity 764
+// entity 763
 {
 "classname" "ai_marker"
 "angle" "90"
 "origin" "-30 1378 -72"
 "targetname" "nazi1a_spot0"
 }
-// entity 765
+// entity 764
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/wood_desk.obj"
 "origin" "160 840 -32"
 }
-// entity 766
+// entity 765
 {
 "classname" "ai_trigger"
 "target" "action1c"
@@ -97929,34 +97918,34 @@ brushDef
 }
 }
 }
-// entity 767
+// entity 766
 {
 "classname" "ai_marker"
 "angle" "270"
 "targetname" "nazi1d_spot1"
 "origin" "208 1840 -56"
 }
-// entity 768
+// entity 767
 {
 "classname" "ai_marker"
 "origin" "576 1536 -56"
 "targetname" "nazi1f_spot1"
 "angle" "180"
 }
-// entity 769
+// entity 768
 {
 "classname" "ai_marker"
 "angle" "90"
 "targetname" "nazi1f_spot2"
 "origin" "416 1536 -56"
 }
-// entity 770
+// entity 769
 {
 "classname" "ai_marker"
 "origin" "910 986 88"
 "target" "t1100"
 }
-// entity 771
+// entity 770
 {
 "classname" "trigger_aidoor"
 "target" "t1030"
@@ -97974,13 +97963,13 @@ brushDef
 }
 }
 }
-// entity 772
+// entity 771
 {
 "classname" "ai_marker"
 "target" "t1222"
 "origin" "910 1062 88"
 }
-// entity 773
+// entity 772
 {
 "classname" "trigger_aidoor"
 "targetname" "t1222"
@@ -97998,13 +97987,13 @@ brushDef
 }
 }
 }
-// entity 774
+// entity 773
 {
 "classname" "ai_marker"
 "target" "t1223"
 "origin" "594 1970 -56"
 }
-// entity 775
+// entity 774
 {
 "classname" "trigger_aidoor"
 "targetname" "t1223"
@@ -98022,13 +98011,13 @@ brushDef
 }
 }
 }
-// entity 776
+// entity 775
 {
 "classname" "ai_marker"
 "origin" "670 1970 -56"
 "target" "t1224"
 }
-// entity 777
+// entity 776
 {
 "classname" "trigger_aidoor"
 "target" "t1031"
@@ -98046,42 +98035,42 @@ brushDef
 }
 }
 }
-// entity 778
+// entity 777
 {
 "classname" "ai_marker"
 "origin" "144 2072 -56"
 "targetname" "nazi1e_spot1"
 "angle" "45"
 }
-// entity 779
+// entity 778
 {
 "classname" "ai_marker"
 "angle" "45"
 "targetname" "nazi1e_spot2"
 "origin" "264 2176 -56"
 }
-// entity 780
+// entity 779
 {
 "classname" "ai_marker"
 "origin" "416 2176 -56"
 "targetname" "nazi1e_spot3"
 "angle" "270"
 }
-// entity 781
+// entity 780
 {
 "classname" "ai_marker"
 "angle" "270"
 "targetname" "nazi1e_spot4"
 "origin" "416 2112 -56"
 }
-// entity 782
+// entity 781
 {
 "classname" "ai_marker"
 "angle" "90"
 "targetname" "nazi1c_spot1"
 "origin" "804 1504 88"
 }
-// entity 783
+// entity 782
 {
 "classname" "target_effect"
 "target" "t2024"
@@ -98092,13 +98081,13 @@ brushDef
 "spawnflags" "8"
 "origin" "805 1538 82"
 }
-// entity 784
+// entity 783
 {
 "classname" "info_notnull"
 "targetname" "t2024"
 "origin" "805 1560 80"
 }
-// entity 785
+// entity 784
 {
 "classname" "func_explosive"
 "cursorhint" "HINT_NONE"
@@ -98130,14 +98119,14 @@ brushDef
 }
 }
 }
-// entity 786
+// entity 785
 {
 "classname" "ai_marker"
 "origin" "544 1312 88"
 "targetname" "nazi1c_spot2"
 "angle" "180"
 }
-// entity 787
+// entity 786
 {
 "classname" "target_effect"
 "origin" "510 1313 82"
@@ -98148,34 +98137,34 @@ brushDef
 "targetname" "t2025"
 "target" "t2028"
 }
-// entity 788
+// entity 787
 {
 "classname" "info_notnull"
 "origin" "488 1313 80"
 "targetname" "t2028"
 }
-// entity 789
+// entity 788
 {
 "classname" "ai_marker"
 "origin" "804 1392 88"
 "targetname" "nazi1c_spot0"
 "angle" "90"
 }
-// entity 790
+// entity 789
 {
 "classname" "ai_marker"
 "angle" "90"
 "origin" "2240 1856 -72"
 "targetname" "nazi2b_spot1"
 }
-// entity 791
+// entity 790
 {
 "classname" "ai_marker"
 "targetname" "nazi2b_spot2"
 "origin" "2240 1968 -56"
 "angle" "225"
 }
-// entity 792
+// entity 791
 {
 "classname" "ai_trigger"
 "target" "action2c"
@@ -98193,56 +98182,56 @@ brushDef
 }
 }
 }
-// entity 793
+// entity 792
 {
 "classname" "ai_marker"
 "origin" "2496 1506 -72"
 "targetname" "nazi2d_spot4"
 "angle" "90"
 }
-// entity 794
+// entity 793
 {
 "classname" "ai_marker"
 "angle" "90"
 "origin" "2270 1198 -8"
 "targetname" "nazi2d_spot5"
 }
-// entity 795
+// entity 794
 {
 "classname" "ai_marker"
 "angle" "180"
 "targetname" "nazi2a_spot3"
 "origin" "896 1984 -64"
 }
-// entity 796
+// entity 795
 {
 "classname" "ai_marker"
 "angle" "360"
 "origin" "-30 1874 -72"
 "targetname" "nazi1a_spot2"
 }
-// entity 797
+// entity 796
 {
 "classname" "ai_marker"
 "targetname" "nazi1a_spot3"
 "origin" "-30 2034 -72"
 "angle" "360"
 }
-// entity 798
+// entity 797
 {
 "classname" "ai_marker"
 "angle" "360"
 "origin" "-30 2242 -72"
 "targetname" "nazi1a_spot4"
 }
-// entity 799
+// entity 798
 {
 "classname" "ai_marker"
 "targetname" "nazi1a_spot5"
 "origin" "-30 2386 -72"
 "angle" "360"
 }
-// entity 800
+// entity 799
 {
 "classname" "ai_soldier"
 "angle" "180"
@@ -98253,7 +98242,7 @@ brushDef
 "skin" "infantryss/prologue1"
 "head" "prologue5"
 }
-// entity 801
+// entity 800
 {
 "classname" "ai_soldier"
 "origin" "2880 768 -8"
@@ -98264,78 +98253,78 @@ brushDef
 "skin" "infantryss/prologue1"
 "head" "prologue1"
 }
-// entity 802
+// entity 801
 {
 "classname" "ai_marker"
 "targetname" "nazi2d_spot0"
 "origin" "2542 768 0"
 "angle" "180"
 }
-// entity 803
+// entity 802
 {
 "classname" "info_notnull"
 "targetname" "nazi5a_fire"
 "origin" "2240 2032 -28"
 }
-// entity 804
+// entity 803
 {
 "classname" "ai_marker"
 "angle" "225"
 "origin" "2240 2016 -56"
 "targetname" "nazi5b_spot1"
 }
-// entity 805
+// entity 804
 {
 "classname" "ai_marker"
 "targetname" "nazi5b_spot2"
 "origin" "2240 2144 -72"
 "angle" "225"
 }
-// entity 806
+// entity 805
 {
 "classname" "ai_marker"
 "angle" "225"
 "origin" "2320 2176 -72"
 "targetname" "nazi5b_spot3"
 }
-// entity 807
+// entity 806
 {
 "classname" "info_notnull"
 "origin" "2240 2320 -28"
 "targetname" "nazi5b_fire"
 }
-// entity 808
+// entity 807
 {
 "classname" "ai_marker"
 "targetname" "nazi5a_spot1"
 "origin" "2240 1760 -56"
 "angle" "90"
 }
-// entity 809
+// entity 808
 {
 "classname" "ai_marker"
 "targetname" "nazi4a_spot1"
 "origin" "2384 2280 -72"
 }
-// entity 810
+// entity 809
 {
 "classname" "info_notnull"
 "targetname" "nazi4a_fire"
 "origin" "2240 2144 -28"
 }
-// entity 811
+// entity 810
 {
 "classname" "ai_marker"
 "origin" "2432 2464 -72"
 "targetname" "nazi4b_spot1"
 }
-// entity 812
+// entity 811
 {
 "classname" "ai_marker"
 "targetname" "nazi4b_spot2"
 "origin" "2656 2464 -72"
 }
-// entity 813
+// entity 812
 {
 "classname" "ai_trigger"
 "target" "action4c"
@@ -98353,21 +98342,21 @@ brushDef
 }
 }
 }
-// entity 814
+// entity 813
 {
 "classname" "ai_marker"
 "angle" "90"
 "targetname" "nazi5c_spot1"
 "origin" "2592 1354 217"
 }
-// entity 815
+// entity 814
 {
 "classname" "ai_marker"
 "targetname" "nazi6a_spot2"
 "origin" "1792 2830 -128"
 "angle" "315"
 }
-// entity 816
+// entity 815
 {
 "classname" "misc_model"
 "modelscale_vec" "1 1.7 1"
@@ -98375,7 +98364,7 @@ brushDef
 "origin" "356 1540 -80"
 "angle" "360"
 }
-// entity 817
+// entity 816
 {
 "classname" "misc_model"
 "angle" "360"
@@ -98383,20 +98372,20 @@ brushDef
 "model" "models/mapobjects/tw/wood_desk2.obj"
 "modelscale_vec" "0.6 1.7 0.9"
 }
-// entity 818
+// entity 817
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/wood_desk2.obj"
 "origin" "2836 2440 -96"
 }
-// entity 819
+// entity 818
 {
 "classname" "misc_model"
 "origin" "3104 2308 -96"
 "model" "models/mapobjects/tw/wood_desk2.obj"
 "angle" "90"
 }
-// entity 820
+// entity 819
 {
 "classname" "misc_model"
 "angle" "360"
@@ -98404,7 +98393,7 @@ brushDef
 "model" "models/mapobjects/tw/wood_desk2.obj"
 "modelscale_vec" "1 1.7 1"
 }
-// entity 821
+// entity 820
 {
 "classname" "misc_model"
 "modelscale_vec" "1 1.7 1"
@@ -98412,19 +98401,19 @@ brushDef
 "origin" "2732 2466 -96"
 "angle" "360"
 }
-// entity 822
+// entity 821
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/wood_bench.obj"
 "origin" "2144 2866 -96"
 }
-// entity 823
+// entity 822
 {
 "classname" "misc_model"
 "origin" "1792 3659 -152"
 "model" "models/mapobjects/tw/wood_bench.obj"
 }
-// entity 824
+// entity 823
 {
 "classname" "misc_model"
 "modelscale_vec" "1 1.7 1"
@@ -98432,7 +98421,7 @@ brushDef
 "origin" "3308 1696 96"
 "angle" "360"
 }
-// entity 825
+// entity 824
 {
 "classname" "misc_model"
 "angle" "90"
@@ -98440,55 +98429,55 @@ brushDef
 "model" "models/mapobjects/tw/wood_desk2.obj"
 "modelscale_vec" "1 1.7 1"
 }
-// entity 826
+// entity 825
 {
 "classname" "misc_model"
 "origin" "960 1375 64"
 "model" "models/mapobjects/tw/wood_desk.obj"
 "angle" "90"
 }
-// entity 827
+// entity 826
 {
 "classname" "misc_model"
 "angle" "90"
 "origin" "-1136 1665 32"
 "model" "models/mapobjects/tw/wood_bench.obj"
 }
-// entity 828
+// entity 827
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/wood_bench.obj"
 "origin" "2670 722 -24"
 }
-// entity 829
+// entity 828
 {
 "classname" "ai_marker"
 "origin" "2410 418 -8"
 "targetname" "agent1_spot0"
 "angle" "360"
 }
-// entity 830
+// entity 829
 {
 "classname" "misc_model"
 "model" "models/mapobjects/tw/stone_bench.obj"
 "angle" "180"
 "origin" "2112 1376 -96"
 }
-// entity 831
+// entity 830
 {
 "classname" "misc_model"
 "origin" "2096 1696 -96"
 "angle" "270"
 "model" "models/mapobjects/tw/stone_bench.obj"
 }
-// entity 832
+// entity 831
 {
 "classname" "lightJunior"
 "origin" "1792 3024 16"
 "light" "200"
 "_color" "1.000000 0.792157 0.584314"
 }
-// entity 833
+// entity 832
 {
 "classname" "lightJunior"
 "light" "150"
@@ -98496,7 +98485,7 @@ brushDef
 "origin" "1280 1984 0"
 "fade" "0.5"
 }
-// entity 834
+// entity 833
 {
 "classname" "lightJunior"
 "fade" "0.5"
@@ -98504,7 +98493,7 @@ brushDef
 "_color" "0.873877 0.955595 1.000000"
 "light" "150"
 }
-// entity 835
+// entity 834
 {
 "classname" "light"
 "spawnflags" "0"
@@ -98513,7 +98502,7 @@ brushDef
 "light" "20"
 "_color" "0.756863 0.839216 1.000000"
 }
-// entity 836
+// entity 835
 {
 "classname" "lightJunior"
 "fade" "0.5"
@@ -98521,7 +98510,7 @@ brushDef
 "_color" "0.894426 0.919315 1.000000"
 "light" "150"
 }
-// entity 837
+// entity 836
 {
 "classname" "lightJunior"
 "light" "150"
@@ -98529,7 +98518,7 @@ brushDef
 "origin" "250 2362 0"
 "fade" "0.5"
 }
-// entity 838
+// entity 837
 {
 "classname" "lightJunior"
 "fade" "0.5"
@@ -98537,21 +98526,21 @@ brushDef
 "_color" "0.894426 0.919315 1.000000"
 "light" "150"
 }
-// entity 839
+// entity 838
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "192 2056 12"
 }
-// entity 840
+// entity 839
 {
 "classname" "lightJunior"
 "origin" "246 1878 -36"
 "light" "200"
 "_color" "1.000000 0.792157 0.584314"
 }
-// entity 841
+// entity 840
 {
 "classname" "func_button"
 "targetname" "usedat"
@@ -98572,19 +98561,19 @@ brushDef
 }
 }
 }
-// entity 842
+// entity 841
 {
 "classname" "item_armor_body"
 "angle" "270"
 "origin" "2651 2576 -62"
 }
-// entity 843
+// entity 842
 {
 "classname" "ammo_9mm"
 "angle" "250"
 "origin" "2660 2576 -16"
 }
-// entity 844
+// entity 843
 {
 "classname" "script_mover"
 "scriptname" "secret3door"
@@ -98615,7 +98604,7 @@ brushDef
 }
 }
 }
-// entity 845
+// entity 844
 {
 "classname" "script_mover"
 "scriptname" "secret3door2"
@@ -98646,19 +98635,19 @@ brushDef
 }
 }
 }
-// entity 846
+// entity 845
 {
 "classname" "path_corner"
 "targetname" "sbooks1_spot2"
 "origin" "2560 2552 -32"
 }
-// entity 847
+// entity 846
 {
 "classname" "path_corner"
 "targetname" "sbooks2_spot2"
 "origin" "2752 2552 -32"
 }
-// entity 848
+// entity 847
 {
 "classname" "func_explosive"
 "spawnflags" "20"
@@ -98724,12 +98713,12 @@ brushDef
 }
 }
 }
-// entity 849
+// entity 848
 {
 "classname" "ammo_792mm_small"
 "origin" "2144 676 -14"
 }
-// entity 850
+// entity 849
 {
 "classname" "target_script_trigger"
 "origin" "2112 632 39"
@@ -98737,7 +98726,7 @@ brushDef
 "ainame" "player"
 "targetname" "t2126"
 }
-// entity 851
+// entity 850
 {
 "classname" "script_mover"
 "scriptname" "dsound"
@@ -98766,20 +98755,20 @@ brushDef
 }
 }
 }
-// entity 852
+// entity 851
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "2104 2236 20"
 }
-// entity 853
+// entity 852
 {
 "classname" "info_null"
 "targetname" "dw_first"
 "origin" "2256 2096 12"
 }
-// entity 854
+// entity 853
 {
 "classname" "func_explosive"
 "type" "metal"
@@ -98801,7 +98790,7 @@ brushDef
 }
 }
 }
-// entity 855
+// entity 854
 {
 "classname" "ai_trigger"
 "target" "action1a"
@@ -98819,14 +98808,14 @@ brushDef
 }
 }
 }
-// entity 856
+// entity 855
 {
 "classname" "target_relay"
 "origin" "2320 1968 40"
 "targetname" "wagon_enable"
 "target" "flipwagon_e"
 }
-// entity 857
+// entity 856
 {
 "classname" "script_mover"
 "model2" "models/mapobjects/vehicles/wagon/wagon3.md3"
@@ -98906,27 +98895,27 @@ brushDef
 }
 }
 }
-// entity 858
+// entity 857
 {
 "classname" "path_corner"
 "targetname" "wagon_spot1"
 "origin" "2516 1644 -64"
 }
-// entity 859
+// entity 858
 {
 "classname" "ai_marker"
 "angle" "90"
 "targetname" "nazi1b_spot4"
 "origin" "784 1136 88"
 }
-// entity 860
+// entity 859
 {
 "classname" "ai_marker"
 "angle" "360"
 "origin" "335 850 -8"
 "targetname" "nazi1b_spot1b"
 }
-// entity 861
+// entity 860
 {
 "classname" "item_clipboard"
 "origin" "938 1390 114"
@@ -98935,14 +98924,14 @@ brushDef
 "angle" "180"
 "spawnflags" "4"
 }
-// entity 862
+// entity 861
 {
 "classname" "target_kill"
 "origin" "2640 2512 -32"
 "target" "t2119"
 "targetname" "usedat"
 }
-// entity 863
+// entity 862
 {
 "classname" "func_invisible_user"
 "cursorhint" "hint_door_locked"
@@ -98960,7 +98949,7 @@ brushDef
 }
 }
 }
-// entity 864
+// entity 863
 {
 "classname" "func_invisible_user"
 "cursorhint" "hint_door_locked"
@@ -98978,32 +98967,32 @@ brushDef
 }
 }
 }
-// entity 865
+// entity 864
 {
 "classname" "misc_vis_dummy"
 "target" "t900"
 "origin" "200 2168 8"
 }
-// entity 866
+// entity 865
 {
 "classname" "misc_vis_dummy"
 "origin" "232 1496 8"
 "target" "t900"
 }
-// entity 867
+// entity 866
 {
 "classname" "info_notnull"
 "targetname" "nazi5b_fire3"
 "origin" "2240 2016 -12"
 }
-// entity 868
+// entity 867
 {
 "classname" "misc_model"
 "origin" "310 2406 20"
 "angle" "360"
 "model" "models/mapobjects/light/bel_lamp_arm.md3"
 }
-// entity 869
+// entity 868
 {
 "classname" "misc_model"
 "modelscale" "0.5"
@@ -99011,14 +99000,14 @@ brushDef
 "model" "models/mapobjects/light/bel_lamp_2k.md3"
 "origin" "310 2406 18"
 }
-// entity 870
+// entity 869
 {
 "classname" "corona"
 "scale" "2"
 "_color" "1.000000 0.666667 0.329412"
 "origin" "310 2407 24"
 }
-// entity 871
+// entity 870
 {
 "classname" "light"
 "light" "75"
@@ -99027,20 +99016,20 @@ brushDef
 "spawnflags" "0"
 "target" "t2122"
 }
-// entity 872
+// entity 871
 {
 "classname" "info_null"
 "targetname" "t2122"
 "origin" "310 2406 -92"
 }
-// entity 873
+// entity 872
 {
 "classname" "misc_model"
 "angle" "135"
-"model" "models/mapobjects/sky/dome_sunsetsky.md3"
+"model" "models/mapobjects/sky/dome_sunsetsky.obj"
 "origin" "2432 -480 -480"
 }
-// entity 874
+// entity 873
 {
 "classname" "props_skyportal"
 "fov" "90"
@@ -99049,73 +99038,73 @@ brushDef
 "fognear" "40"
 "fogfar" "300"
 }
-// entity 875
+// entity 874
 {
 "classname" "ai_marker"
 "angle" "90"
 "targetname" "agent1b_spot3"
 "origin" "2508 1314 217"
 }
-// entity 876
+// entity 875
 {
 "classname" "lightJunior"
 "origin" "2112 744 84"
 "light" "200"
 "_color" "1.000000 0.792157 0.584314"
 }
-// entity 877
+// entity 876
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "1856 704 84"
 }
-// entity 878
+// entity 877
 {
 "classname" "misc_model"
 "model" "models/mapobjects/light/bel_lamp_top40.md3"
 "angle" "45"
 "origin" "3000 1713 32"
 }
-// entity 879
+// entity 878
 {
 "classname" "lightJunior"
 "origin" "3000 1712 20"
 "light" "200"
 "_color" "1.000000 0.792157 0.584314"
 }
-// entity 880
+// entity 879
 {
 "classname" "misc_model"
 "origin" "3008 1485 32"
 "angle" "45"
 "model" "models/mapobjects/light/bel_lamp_top40.md3"
 }
-// entity 881
+// entity 880
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "3008 1484 20"
 }
-// entity 882
+// entity 881
 {
 "classname" "item_health_breadandmeat"
 "origin" "2988 1700 -24"
 }
-// entity 883
+// entity 882
 {
 "classname" "ai_marker"
 "targetname" "nrv_spot2"
 "origin" "2674 1668 -48"
 }
-// entity 884
+// entity 883
 {
 "classname" "ai_marker"
 "origin" "2674 1490 -64"
 "targetname" "nrv_spot3"
 }
-// entity 885
+// entity 884
 {
 "classname" "light"
 "fade" "0.2"
@@ -99124,7 +99113,7 @@ brushDef
 "_color" "1.000000 0.731183 0.505376"
 "spawnflags" "0"
 }
-// entity 886
+// entity 885
 {
 "classname" "light"
 "spawnflags" "0"
@@ -99133,19 +99122,19 @@ brushDef
 "light" "40"
 "fade" "0.2"
 }
-// entity 887
+// entity 886
 {
 "classname" "lightJunior"
 "_color" "1.000000 0.792157 0.584314"
 "light" "200"
 "origin" "2880 1600 20"
 }
-// entity 888
+// entity 887
 {
 "classname" "ai_marker"
 "origin" "2930 1594 -40"
 }
-// entity 889
+// entity 888
 {
 "classname" "ai_trigger"
 "target" "checkpoint"
@@ -99163,7 +99152,7 @@ brushDef
 }
 }
 }
-// entity 890
+// entity 889
 {
 "classname" "func_explosive"
 "health" "10"
@@ -99207,7 +99196,7 @@ brushDef
 }
 }
 }
-// entity 891
+// entity 890
 {
 "classname" "target_effect"
 "origin" "2312 1346 -14"
@@ -99218,13 +99207,13 @@ brushDef
 "targetname" "t2103"
 "target" "t2104"
 }
-// entity 892
+// entity 891
 {
 "classname" "info_notnull"
 "origin" "2313 1368 -16"
 "targetname" "t2104"
 }
-// entity 893
+// entity 892
 {
 "classname" "target_effect"
 "target" "t2107"
@@ -99235,13 +99224,13 @@ brushDef
 "spawnflags" "8"
 "origin" "2593 1394 210"
 }
-// entity 894
+// entity 893
 {
 "classname" "info_notnull"
 "targetname" "t2107"
 "origin" "2593 1416 208"
 }
-// entity 895
+// entity 894
 {
 "classname" "func_explosive"
 "type" "metal"
@@ -99273,7 +99262,7 @@ brushDef
 }
 }
 }
-// entity 896
+// entity 895
 {
 "classname" "func_explosive"
 "targetname" "t2103"
@@ -99341,7 +99330,7 @@ brushDef
 }
 }
 }
-// entity 897
+// entity 896
 {
 "classname" "trigger_deathCheck"
 "target" "t1213"
@@ -99360,7 +99349,7 @@ brushDef
 }
 }
 }
-// entity 898
+// entity 897
 {
 "classname" "trigger_deathCheck"
 "targetname" "nazi1c_deathcheck"
@@ -99379,7 +99368,7 @@ brushDef
 }
 }
 }
-// entity 899
+// entity 898
 {
 "classname" "trigger_deathCheck"
 "targetname" "nazi2c_deathcheck"
@@ -99398,7 +99387,7 @@ brushDef
 }
 }
 }
-// entity 900
+// entity 899
 {
 "classname" "trigger_deathCheck"
 "target" "t2105"
@@ -99417,42 +99406,42 @@ brushDef
 }
 }
 }
-// entity 901
+// entity 900
 {
 "classname" "misc_model"
 "model" "models/mapobjects/plants/flowers2.obj"
 "angle" "90"
 "origin" "1980 2908 -152"
 }
-// entity 902
+// entity 901
 {
 "classname" "target_relay"
 "target" "t1214"
 "origin" "804 1588 88"
 "targetname" "t1213"
 }
-// entity 903
+// entity 902
 {
 "classname" "target_relay"
 "targetname" "t2099"
 "origin" "460 1312 88"
 "target" "t2025"
 }
-// entity 904
+// entity 903
 {
 "classname" "target_relay"
 "targetname" "t2102"
 "origin" "2312 1380 -8"
 "target" "t2103"
 }
-// entity 905
+// entity 904
 {
 "classname" "target_relay"
 "targetname" "t2105"
 "origin" "2592 1428 216"
 "target" "t2106"
 }
-// entity 906
+// entity 905
 {
 "classname" "ai_trigger"
 "target" "action4_boom"
@@ -99482,109 +99471,113 @@ brushDef
 }
 }
 }
-// entity 907
 {
-"classname" "ai_mercenary"
-"head" "red"
-"origin" "2536 1592 -72"
-"spawnflags" "1"
-"targetname" "nazi5f"
-"ainame" "nazi5f"
-"angle" "135"
-"skin" "merc/red"
+	"classname" "ai_soldier"
+	"ainame" "nazi3a"
+	"targetname" "nazi3a"
+	"origin" "2856 1408 136"
+	"angle" "180"
+	"skin" "infantryss/prologue1"
+	"head" "prologue4"
+	"spawnflags" "1"
 }
-// entity 908
 {
-"classname" "ai_mercenary"
-"skin" "merc/black"
-"angle" "135"
-"ainame" "nazi5e"
-"targetname" "nazi5e"
-"spawnflags" "1"
-"origin" "2592 1616 -72"
-"head" "black"
+	"classname" "ai_mercenary"
+	"head" "red"
+	"origin" "2536 1592 -72"
+	"spawnflags" "1"
+	"targetname" "nazi5f"
+	"ainame" "nazi5f"
+	"angle" "135"
+	"skin" "merc/red"
 }
-// entity 909
 {
-"classname" "ai_mercenary"
-"head" "black"
-"origin" "2240 1656 -56"
-"spawnflags" "1"
-"targetname" "nazi5a"
-"ainame" "nazi5a"
-"angle" "90"
-"skin" "merc/black"
+	"classname" "ai_mercenary"
+	"skin" "merc/black"
+	"angle" "135"
+	"ainame" "nazi5e"
+	"targetname" "nazi5e"
+	"spawnflags" "1"
+	"origin" "2592 1616 -72"
+	"head" "black"
 }
-// entity 910
 {
-"classname" "ai_mercenary"
-"head" "red"
-"angle" "90"
-"ainame" "nazi5b"
-"targetname" "nazi5b"
-"spawnflags" "1"
-"origin" "2240 1880 -72"
-"skin" "merc/red"
+	"classname" "ai_mercenary"
+	"head" "black"
+	"origin" "2240 1656 -56"
+	"spawnflags" "1"
+	"targetname" "nazi5a"
+	"ainame" "nazi5a"
+	"angle" "90"
+	"skin" "merc/black"
 }
-// entity 911
 {
-"classname" "ai_mercenary"
-"head" "black"
-"angle" "90"
-"ainame" "nazi5c"
-"targetname" "nazi5c"
-"spawnflags" "1"
-"origin" "2592 1222 217"
-"skin" "merc/black"
+	"classname" "ai_mercenary"
+	"head" "red"
+	"angle" "90"
+	"ainame" "nazi5b"
+	"targetname" "nazi5b"
+	"spawnflags" "1"
+	"origin" "2240 1880 -72"
+	"skin" "merc/red"
 }
-// entity 912
 {
-"classname" "ai_mercenary"
-"head" "black"
-"origin" "2918 1600 -52"
-"spawnflags" "1"
-"targetname" "nrv_nazi5e"
-"ainame" "nrv_nazi5e"
-"angle" "180"
-"skin" "merc/black"
+	"classname" "ai_mercenary"
+	"head" "black"
+	"angle" "90"
+	"ainame" "nazi5c"
+	"targetname" "nazi5c"
+	"spawnflags" "1"
+	"origin" "2592 1222 217"
+	"skin" "merc/black"
 }
-// entity 913
 {
-"classname" "ai_mercenary"
-"skin" "merc/red"
-"angle" "180"
-"ainame" "nrv_nazi5f"
-"targetname" "nrv_nazi5f"
-"spawnflags" "1"
-"origin" "2986 1620 -52"
-"head" "red"
+	"classname" "ai_mercenary"
+	"head" "black"
+	"origin" "2918 1600 -52"
+	"spawnflags" "1"
+	"targetname" "nrv_nazi5e"
+	"ainame" "nrv_nazi5e"
+	"angle" "180"
+	"skin" "merc/black"
 }
-// entity 914
 {
-"classname" "ai_mercenary"
-"skin" "merc/black"
-"angle" "135"
-"ainame" "nrv_nazi5a"
-"targetname" "nrv_nazi5a"
-"spawnflags" "1"
-"origin" "2978 1536 -52"
-"head" "black"
+	"classname" "ai_mercenary"
+	"skin" "merc/red"
+	"angle" "180"
+	"ainame" "nrv_nazi5f"
+	"targetname" "nrv_nazi5f"
+	"spawnflags" "1"
+	"origin" "2986 1620 -52"
+	"head" "red"
 }
-// entity 915
+{
+	"classname" "ai_mercenary"
+	"skin" "merc/black"
+	"angle" "135"
+	"ainame" "nrv_nazi5a"
+	"targetname" "nrv_nazi5a"
+	"spawnflags" "1"
+	"origin" "2978 1536 -52"
+	"head" "black"
+}
+
+//@$& layerdef "0" -1 0 0 0
+// entity 0
 {
 "classname" "target_kill"
 "targetname" "t2127"
 "target" "rbutton"
 "origin" "192 912 96"
 }
-// entity 916
+// entity 1
 {
 "classname" "target_relay"
 "origin" "192 936 96"
 "target" "t2127"
 "targetname" "ag1_play"
 }
-// entity 917
+// entity 2
 {
 "classname" "script_mover"
 "scriptname" "rbutton"
@@ -99614,20 +99607,20 @@ brushDef
 }
 }
 }
-// entity 918
+// entity 3
 {
 "classname" "path_corner"
 "targetname" "rbutton_spot1"
 "origin" "164 870 8"
 }
-// entity 919
+// entity 4
 {
 "classname" "target_kill"
 "target" "t2022"
 "targetname" "t2020"
 "origin" "136 900 58"
 }
-// entity 920
+// entity 5
 {
 "classname" "target_speaker"
 "spawnflags" "1"
@@ -99635,7 +99628,7 @@ brushDef
 "targetname" "t2022"
 "origin" "136 864 26"
 }
-// entity 921
+// entity 6
 {
 "classname" "target_effect"
 "spawnflags" "2"
@@ -99643,7 +99636,7 @@ brushDef
 "origin" "132 840 14"
 "dmg" "5"
 }
-// entity 922
+// entity 7
 {
 "classname" "target_effect"
 "dmg" "5"
@@ -99651,14 +99644,14 @@ brushDef
 "targetname" "t2021"
 "spawnflags" "2"
 }
-// entity 923
+// entity 8
 {
 "classname" "target_kill"
 "origin" "198 890 58"
 "targetname" "t2021"
 "target" "t2023"
 }
-// entity 924
+// entity 9
 {
 "classname" "target_speaker"
 "origin" "198 846 26"
@@ -99666,7 +99659,7 @@ brushDef
 "noise" "sound/world/amb_radio_01.wav"
 "spawnflags" "1"
 }
-// entity 925
+// entity 10
 {
 "classname" "func_invisible_user"
 "target" "radio_c"
@@ -99685,14 +99678,14 @@ brushDef
 }
 }
 }
-// entity 926
+// entity 11
 {
 "classname" "light"
 "_color" "1.000000 0.000000 0.000000"
 "light" "5"
 "origin" "164 873 15"
 }
-// entity 927
+// entity 12
 {
 "classname" "func_static"
 "targetname" "t2127"
@@ -99886,7 +99879,7 @@ brushDef
 }
 }
 }
-// entity 928
+// entity 13
 {
 "classname" "func_explosive"
 "spawnflags" "1"
@@ -99983,7 +99976,7 @@ brushDef
 }
 }
 }
-// entity 929
+// entity 14
 {
 "classname" "func_explosive"
 "spawnflags" "17"
@@ -100057,7 +100050,7 @@ brushDef
 }
 }
 }
-// entity 930
+// entity 15
 {
 "classname" "func_explosive"
 "target" "t2020"
@@ -100102,7 +100095,7 @@ brushDef
 }
 }
 }
-// entity 931
+// entity 16
 {
 "classname" "func_explosive"
 "target" "t2021"
@@ -100123,7 +100116,7 @@ brushDef
 }
 }
 }
-// entity 932
+// entity 17
 {
 "classname" "target_script_trigger"
 "origin" "96 920 36"
@@ -100131,7 +100124,7 @@ brushDef
 "target" "radio_conversation"
 "ainame" "player"
 }
-// entity 933
+// entity 18
 {
 "classname" "target_speaker"
 "origin" "144 816 56"
@@ -100139,14 +100132,14 @@ brushDef
 "spawnflags" "36"
 "noise" "sound/scenaric/ee/ee2_radio_huh.wav"
 }
-// entity 934
+// entity 19
 {
 "classname" "target_relay"
 "origin" "120 816 56"
 "target" "t2116"
 "targetname" "radio2_talk5"
 }
-// entity 935
+// entity 20
 {
 "classname" "target_kill"
 "origin" "168 816 56"

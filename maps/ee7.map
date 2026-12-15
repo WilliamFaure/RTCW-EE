@@ -34234,8 +34234,8 @@ brushDef
 {
 brushDef
 {
-( -2700 1076 16 ) ( -2700 1076 0 ) ( -2700 1108 0 ) ( ( 0.015625 0 -0.1875 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
-( -2636 1108 16 ) ( -2636 1108 0 ) ( -2636 1076 0 ) ( ( -0.015625 0 -0.1875 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -2700 1076 16 ) ( -2700 1076 0 ) ( -2700 1108 0 ) ( ( 0.03125 0 0.625 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -2636 1108 16 ) ( -2636 1108 0 ) ( -2636 1076 0 ) ( ( -0.03125 0 0.625 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
 ( -2636 1076 0 ) ( -2700 1076 0 ) ( -2700 1076 16 ) ( ( -0.015625 0 0.8125 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -2636 1108 16 ) ( -2700 1108 16 ) ( -2700 1108 0 ) ( ( 0.015625 0 0.8125 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -2700 1108 0 ) ( -2700 1076 0 ) ( -2636 1076 0 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/caulk 134217728 0 0
@@ -34249,9 +34249,9 @@ brushDef
 ( -2703 1089 16 ) ( -2642 1072 16 ) ( -2632.599 1102.888 16 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) common/caulk 134217728 0 0
 ( -2632.599 1102.888 32 ) ( -2642 1072 32 ) ( -2703 1089 32 ) ( ( -0.0040436499 0.0150912302 0.2030715942 ) ( -0.0301936306 -0.0080903703 0.9999685287 ) ) tw_ext/siwa_box5 134217728 0 0
 ( -2632.599 1102.888 32 ) ( -2695.169 1120.326 32 ) ( -2695.169 1120.326 16 ) ( ( 0.0153899798 0 0.4107170105 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
-( -2632.599 1102.888 16 ) ( -2642 1072 16 ) ( -2642 1072 32 ) ( ( -0.0154861324 0 -0.03125 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -2632.599 1102.888 16 ) ( -2642 1072 16 ) ( -2642 1072 32 ) ( ( -0.03097222 0 0.9375543594 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
 ( -2642 1072 16 ) ( -2703 1089 16 ) ( -2703 1089 32 ) ( ( -0.0157914795 0 0.2643241882 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
-( -2703 1089 16 ) ( -2695.169 1120.326 16 ) ( -2695.169 1120.326 32 ) ( ( 0.0154846823 0 0.2086718678 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -2703 1089 16 ) ( -2695.169 1120.326 16 ) ( -2695.169 1120.326 32 ) ( ( 0.0309693646 0 0.4173145294 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
 }
 }
 // brush 2858
@@ -47071,8 +47071,8 @@ brushDef
 {
 ( -1772 712 16 ) ( -1772 712 0 ) ( -1772 776 0 ) ( ( 0.015625 0 0.125 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -1740 776 16 ) ( -1740 776 0 ) ( -1740 712 0 ) ( ( -0.015625 0 0.125 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
-( -1740 712 0 ) ( -1772 712 0 ) ( -1772 712 16 ) ( ( -0.015625 0 0.3125 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
-( -1740 776 16 ) ( -1772 776 16 ) ( -1772 776 0 ) ( ( 0.015625 0 0.3125 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -1740 712 0 ) ( -1772 712 0 ) ( -1772 712 16 ) ( ( -0.03125 0 0.625 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -1740 776 16 ) ( -1772 776 16 ) ( -1772 776 0 ) ( ( 0.03125 0 0.625 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
 ( -1772 776 0 ) ( -1772 712 0 ) ( -1740 712 0 ) ( ( 0.0625 0 0 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -1740 776 16 ) ( -1740 712 16 ) ( -1772 712 16 ) ( ( 0.015625 0 0.875 ) ( 0 0.03125 0.375 ) ) tw_ext/siwa_box5 134217728 0 0
 }
@@ -47083,8 +47083,8 @@ brushDef
 {
 ( -1776 716 32 ) ( -1776 716 16 ) ( -1776 780 16 ) ( ( 0.015625 0 0.1875 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -1744 780 32 ) ( -1744 780 16 ) ( -1744 716 16 ) ( ( -0.015625 0 0.1875 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box6 134217728 0 0
-( -1744 716 16 ) ( -1776 716 16 ) ( -1776 716 32 ) ( ( -0.015625 0 0.25 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
-( -1744 780 32 ) ( -1776 780 32 ) ( -1776 780 16 ) ( ( 0.015625 0 0.25 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -1744 716 16 ) ( -1776 716 16 ) ( -1776 716 32 ) ( ( -0.03125 0 0.5 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
+( -1744 780 32 ) ( -1776 780 32 ) ( -1776 780 16 ) ( ( 0.03125 0 0.5 ) ( 0 0.0625 0 ) ) tw_ext/siwa_box7 134217728 0 0
 ( -1776 780 16 ) ( -1776 716 16 ) ( -1744 716 16 ) ( ( 0 0.03125 0.5 ) ( -0.015625 0 0.1875 ) ) tw_ext/siwa_box6 134217728 0 0
 ( -1744 780 32 ) ( -1744 716 32 ) ( -1776 716 32 ) ( ( 0.015625 0 0.8125 ) ( 0 0.03125 0.5 ) ) tw_ext/siwa_box5 134217728 0 0
 }
@@ -68394,7 +68394,7 @@ brushDef
 // entity 1446
 {
 "classname" "misc_model"
-"model" "models/mapobjects/sky/dome_sunsetsky.md3"
+"model" "models/mapobjects/sky/dome_sunsetsky.obj"
 "origin" "-3568 544 -480"
 "angle" "135"
 }
@@ -68451,246 +68451,224 @@ brushDef
 }
 }
 }
-// entity 1451
 {
-"classname" "ai_eliteguard"
-"head" "desert2"
-"skin" "eliteguard/desert"
-"angle" "180"
-"origin" "-1560 544 24"
-"targetname" "leet1"
-"ainame" "leet1"
-"spawnflags" "1"
+	"classname" "ai_eliteguard"
+	"head" "desert2"
+	"skin" "eliteguard/desert"
+	"angle" "180"
+	"origin" "-1560 544 24"
+	"targetname" "leet1"
+	"ainame" "leet1"
+	"spawnflags" "1"
 }
-// entity 1452
 {
-"classname" "ai_eliteguard"
-"head" "desert4"
-"skin" "eliteguard/desert"
-"angle" "180"
-"origin" "-1600 480 24"
-"ainame" "leet2"
-"spawnflags" "1"
-"targetname" "t911"
+	"classname" "ai_eliteguard"
+	"head" "desert4"
+	"skin" "eliteguard/desert"
+	"angle" "180"
+	"origin" "-1600 480 24"
+	"ainame" "leet2"
+	"spawnflags" "1"
+	"targetname" "t911"
 }
-// entity 1453
 {
-"classname" "ai_soldier"
-"ainame" "nazi4b"
-"targetname" "nazi4b"
-"spawnflags" "1"
-"origin" "160 352 152"
-"angle" "90"
-"skin" "infantryss/prologue1"
-"head" "prologue2"
+	"classname" "ai_soldier"
+	"ainame" "nazi4b"
+	"targetname" "nazi4b"
+	"spawnflags" "1"
+	"origin" "160 352 152"
+	"angle" "90"
+	"skin" "infantryss/prologue1"
+	"head" "prologue2"
 }
-// entity 1454
 {
-"classname" "ai_eliteguard"
-"spawnflags" "1"
-"ainame" "nazi4c"
-"targetname" "nazi4c"
-"origin" "1040 624 -16"
-"head" "desert4"
-"skin" "eliteguard/desert"
-"angle" "180"
+	"classname" "ai_eliteguard"
+	"spawnflags" "1"
+	"ainame" "nazi4c"
+	"targetname" "nazi4c"
+	"origin" "1040 624 -16"
+	"head" "desert4"
+	"skin" "eliteguard/desert"
+	"angle" "180"
 }
-// entity 1455
 {
-"classname" "ai_eliteguard"
-"spawnflags" "1"
-"ainame" "nazi4d"
-"targetname" "nazi4d"
-"origin" "1064 440 -16"
-"skin" "eliteguard/desert"
-"head" "desert2"
-"angle" "180"
+	"classname" "ai_eliteguard"
+	"spawnflags" "1"
+	"ainame" "nazi4d"
+	"targetname" "nazi4d"
+	"origin" "1064 440 -16"
+	"skin" "eliteguard/desert"
+	"head" "desert2"
+	"angle" "180"
 }
-// entity 1456
 {
-"classname" "ai_eliteguard"
-"targetname" "nazi5a"
-"spawnflags" "1"
-"ainame" "nazi5a"
-"angle" "270"
-"origin" "1552 656 -168"
-"skin" "eliteguard/desert"
-"head" "desert5"
+	"classname" "ai_eliteguard"
+	"targetname" "nazi5a"
+	"spawnflags" "1"
+	"ainame" "nazi5a"
+	"angle" "270"
+	"origin" "1552 656 -168"
+	"skin" "eliteguard/desert"
+	"head" "desert5"
 }
-// entity 1457
 {
-"classname" "ai_eliteguard"
-"ainame" "nazi5b"
-"targetname" "nazi5b"
-"skin" "eliteguard/desert"
-"head" "desert6"
-"angle" "90"
-"origin" "1552 368 -168"
-"spawnflags" "1"
+	"classname" "ai_eliteguard" // CGC
+	"ainame" "nazi5b"
+	"targetname" "nazi5b"
+	"skin" "eliteguard/desert"
+	"head" "desert6"
+	"angle" "90"
+	"origin" "1552 368 -168"
+	"spawnflags" "1"
 }
-// entity 1458
 {
-"classname" "ai_mercenary"
-"targetname" "nazi3b"
-"ainame" "nazi3b"
-"spawnflags" "1"
-"angle" "90"
-"origin" "-1120 1104 248"
-"head" "red"
-"skin" "merc/red"
+	"classname" "ai_mercenary"
+	"targetname" "nazi3b"
+	"ainame" "nazi3b"
+	"spawnflags" "1"
+	"angle" "90"
+	"origin" "-1120 1104 248"
+	"head" "red"
+	"skin" "merc/red"
 }
-// entity 1459
 {
-"classname" "ai_mercenary"
-"ainame" "nazi3c"
-"targetname" "nazi3c"
-"spawnflags" "1"
-"origin" "-2184 944 248"
-"angle" "360"
-"skin" "merc/black"
-"head" "black"
+	"classname" "ai_mercenary"
+	"ainame" "nazi3c"
+	"targetname" "nazi3c"
+	"spawnflags" "1"
+	"origin" "-2184 944 248"
+	"angle" "360"
+	"skin" "merc/black"
+	"head" "black"
 }
-// entity 1460
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"spawnflags" "1"
-"origin" "776 128 88"
-"angle" "135"
-"ainame" "zombie4c"
-"targetname" "zombie4c"
-"aiteam" "0"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt5"
+	"head" "crypt5"
+	"spawnflags" "1"
+	"origin" "776 128 88"
+	"angle" "135"
+	"ainame" "zombie4c"
+	"targetname" "zombie4c"
+	"aiteam" "0" // edit by William Faure, reinforcements compatibility
 }
-// entity 1461
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"origin" "-1856 592 24"
-"ainame" "zombie1bb"
-"targetname" "zombie1bb"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt3"
+	"head" "crypt3"
+	"origin" "-1856 592 24"
+	"ainame" "zombie1bb"
+	"targetname" "zombie1bb"
 }
-// entity 1462
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"origin" "-1952 480 24"
-"ainame" "zombie1b"
-"targetname" "zombie1b"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt5"
+	"head" "crypt5"
+	"origin" "-1952 480 24"
+	"ainame" "zombie1b"
+	"targetname" "zombie1b"
 }
-// entity 1463
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"origin" "-904 512 -104"
-"targetname" "zombie2a"
-"ainame" "zombie2a"
-"spawnflags" "1"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt3"
+	"head" "crypt3"
+	"origin" "-904 512 -104"
+	"targetname" "zombie2a"
+	"ainame" "zombie2a"
+	"spawnflags" "1"
 }
-// entity 1464
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"angle" "270"
-"origin" "-384 24 -104"
-"targetname" "zombie2b"
-"ainame" "zombie2b"
-"spawnflags" "1"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt5"
+	"head" "crypt5"
+	"angle" "270"
+	"origin" "-384 24 -104"
+	"targetname" "zombie2b"
+	"ainame" "zombie2b"
+	"spawnflags" "1"
 }
-// entity 1465
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"ainame" "zombie3a"
-"targetname" "zombie3a"
-"spawnflags" "1"
-"origin" "-2272 704 248"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt3"
+	"head" "crypt3"
+	"ainame" "zombie3a"
+	"targetname" "zombie3a"
+	"spawnflags" "1"
+	"origin" "-2272 704 248"
 }
-// entity 1466
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"ainame" "zombie3b"
-"targetname" "zombie3b"
-"spawnflags" "1"
-"origin" "-2272 320 248"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt5"
+	"head" "crypt5"
+	"ainame" "zombie3b"
+	"targetname" "zombie3b"
+	"spawnflags" "1"
+	"origin" "-2272 320 248"
 }
-// entity 1467
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"targetname" "zombie2c"
-"ainame" "zombie2c"
-"spawnflags" "1"
-"angle" "270"
-"origin" "-384 40 56"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt3"
+	"head" "crypt3"
+	"targetname" "zombie2c"
+	"ainame" "zombie2c"
+	"spawnflags" "1"
+	"angle" "270"
+	"origin" "-384 40 56"
 }
-// entity 1468
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"targetname" "zombie4a"
-"ainame" "zombie4a"
-"spawnflags" "1"
-"origin" "896 896 88"
-"angle" "180"
-"aiteam" "0"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt5"
+	"head" "crypt5"
+	"targetname" "zombie4a"
+	"ainame" "zombie4a"
+	"spawnflags" "1"
+	"origin" "896 896 88"
+	"angle" "180"
+	"aiteam" "0" // edit by William Faure, reinforcements compatibility
 }
-// entity 1469
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt3"
-"head" "crypt3"
-"angle" "90"
-"origin" "-2064 1168 -40"
-"targetname" "zombie1a"
-"ainame" "zombie1a"
-"spawnflags" "1"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt3"
+	"head" "crypt3"
+	"angle" "90"
+	"origin" "-2064 1168 -40"
+	"targetname" "zombie1a"
+	"ainame" "zombie1a"
+	"spawnflags" "1"
 }
-// entity 1470
 {
-"classname" "ai_zombie"
-"skin" "zombie/crypt5"
-"head" "crypt5"
-"angle" "180"
-"spawnflags" "1"
-"ainame" "zombie4aa"
-"targetname" "zombie4aa"
-"origin" "-704 544 216"
+	"classname" "ai_zombie"
+	"skin" "zombie/crypt5"
+	"head" "crypt5"
+	"angle" "180"
+	"spawnflags" "1"
+	"ainame" "zombie4aa"
+	"targetname" "zombie4aa"
+	"origin" "-704 544 216"
 }
-// entity 1471
 {
-"classname" "target_relay"
-"targetname" "kill_leet"
-"target" "t910"
-"origin" "-1712 528 120"
+	"classname" "target_relay"
+	"targetname" "kill_leet"
+	"target" "t910"
+	"origin" "-1712 528 120"
 }
-// entity 1472
 {
-"classname" "target_kill"
-"origin" "-1688 552 120"
-"targetname" "t910"
-"target" "leet1"
+	"classname" "target_kill"
+	"origin" "-1688 552 120"
+	"targetname" "t910"
+	"target" "leet1"
 }
-// entity 1473
 {
-"classname" "target_kill"
-"origin" "-1688 504 120"
-"targetname" "t910"
-"target" "t911"
+	"classname" "target_kill"
+	"origin" "-1688 504 120"
+	"targetname" "t910"
+	"target" "t911"
 }
-// entity 1474
+
+//@$& layerdef "0" -1 0 0 0
+// entity 0
 {
 "classname" "func_static"
-"0" "{"
 "targetname" "portcullis1_clip"
 // brush 0
 {
@@ -68705,7 +68683,7 @@ brushDef
 }
 }
 }
-// entity 1475
+// entity 1
 {
 "classname" "target_relay"
 "origin" "-1528 512 87"
