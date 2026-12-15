@@ -8,7 +8,7 @@ newmtl models/mapobjects/vehicles/r_truckside2a
 	Ks 0.0 0.0 0.0
 	Ka 0.2 0.2 0.2
 
-newmtl models/mapobjects/vehicles/r_truckside2
+newmtl models/mapobjects/vehicles/r_truckside2_vtx
 	Ns 0
 	d 1
 	illum 2

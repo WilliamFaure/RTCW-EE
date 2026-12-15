@@ -4503,7 +4503,7 @@ f 364/805/805 365/806/806 366/807/807
 f 365/808/808 367/809/809 366/810/810
 # BoxCab, 305 grouped triangles
 
-usemtl models/mapobjects/vehicles/r_truckside2
+usemtl models/mapobjects/vehicles/r_truckside2_vtx
 o BoxCab
 g BoxCab
 
